@@ -46,7 +46,7 @@ N = int(hr(now))                        # only whole hours that have finished
 path = os.path.join(ROOT, 'recent.json')
 old = json.load(open(path)) if os.path.exists(path) else None
 end = old['n'] if old else BASE
-if N <= end: stop('no new hours yet')
+if N <= end: print('No new hours yet, nothing to add'); sys.exit(0)
 W0 = max(RS, end - DAYS * 24)           # rewrite from here
 F0 = W0 - 48; A, B = tm(F0), now        # fetch a little earlier so the checks have neighbors
 n2 = N - F0
