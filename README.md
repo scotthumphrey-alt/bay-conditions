@@ -2,12 +2,14 @@
 Fun tool for analyzing extremes.
 
 
-A phone-friendly web page that searches NOAA wind, wave, tide and current records for San Francisco Bay and the Delta, from January 2010 through December 23, 2026. It finds the worst conditions at each place, shows what past tsunamis did to the water level, and maps where a ship could go aground.
+A phone-friendly web page that searches NOAA wind, wave, tide and current records for San Francisco Bay and the Delta, from January 2010 to last week. It finds the worst conditions at each place, shows what past tsunamis did to the water level, and maps where a ship could go aground.
 
 **For planning and teaching. Not for navigation or for clearing a ship.**
 
 - `index.html` is the whole app.
-- `data` holds the saved records. The page does not update by itself.
+- `data` holds the saved records. `data/recent.json` and `data/summary.json` change every Monday; the rest is fixed history.
+- `.github/workflows/weekly.yml` runs the Monday update. It gets new NOAA readings, checks them for false readings, and changes nothing if a download fails or a result looks wrong. GitHub emails the account owner when a run fails.
+- `radar` saves NOAA's high-frequency radar surface currents for the Bay, which NOAA keeps for only about 91 days. The page does not use them yet.
 - No database or server program is needed.
 
 Data: NOAA Tides and Currents, NOAA National Data Buoy Center, NOAA National Centers for Environmental Information (tsunami database), NOAA S-102 bathymetry, U.S. Census Bureau shorelines. Currents are NOAA predictions. Some 1964 tsunami figures are estimates, and the page marks them.

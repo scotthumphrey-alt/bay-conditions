@@ -1,0 +1,40 @@
+name: Weekly data update
+on:
+  schedule:
+    - cron: '23 11 * * 1'   # Mondays, 11:23 UTC (3:23 AM Pacific standard time)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: weekly
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3 numpy==2.1.3
+      - name: Add new readings
+        run: python tools/update.py
+      - name: Rebuild the worst cases
+        run: node tools/summary.js
+      - name: Save radar currents
+        id: radar
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python tools/radar.py
+      - name: Update the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Weekly data update"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/recent.json data/summary.json radar
+          git commit -m "Weekly data update"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Report a radar problem
+        if: steps.radar.outcome == 'failure'
+        run: echo "The site updated, but the radar currents did not save. NOAA keeps them about 91 days, so next week's run can catch up." && exit 1
