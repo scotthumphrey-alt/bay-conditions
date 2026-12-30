@@ -22,6 +22,9 @@ jobs:
       - name: Update the search index
         if: always()
         run: python tools/index.py
+      - name: Pull out the Coast Guard cases
+        if: always()
+        run: python tools/cases.py
       - name: Save and update the site
         if: always()
         env:

@@ -12,6 +12,7 @@ A phone-friendly web page that searches NOAA wind, wave, tide and current record
 - `radar` saves NOAA's high-frequency radar surface currents for the Bay, which NOAA keeps for only about 91 days. The page does not use them yet.
 - `minutes` holds the text of Harbor Safety Committee minutes and Board of Pilot Commissioners reports, for searching. `.github/workflows/minutes.yml` adds new ones every Monday, after removing personal details (`tools/clean_text.py`).
 - `minutes.html` searches that text and lists incidents. `minutes/index` is its search index, made by `tools/index.py`. The weekly job indexes only new files.
+- `dates.html` looks up a month or a date. It uses `data/days.json` (the extremes of each day, from `tools/days.py`) and `minutes/hsc/cases.json` (dated Coast Guard cases, from `tools/cases.py`). The weekly jobs update both.
 - `tools/compare.py` compares events from the minutes with the sensors. `.github/workflows/compare.yml` runs it when the event list changes.
 - No database or server program is needed.
 
