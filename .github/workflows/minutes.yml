@@ -19,6 +19,9 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr
       - name: Add new minutes and reports
         run: python tools/minutes.py
+      - name: Update the search index
+        if: always()
+        run: python tools/index.py
       - name: Save and update the site
         if: always()
         env:
