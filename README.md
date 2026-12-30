@@ -10,7 +10,7 @@ A phone-friendly web page that searches NOAA wind, wave, tide and current record
 - `data` holds the saved records. `data/recent.json` and `data/summary.json` change every Monday; the rest is fixed history.
 - `.github/workflows/weekly.yml` runs the Monday update. It gets new NOAA readings, checks them for false readings, and changes nothing if a download fails or a result looks wrong. GitHub emails the account owner when a run fails.
 - `radar` saves NOAA's high-frequency radar surface currents for the Bay, which NOAA keeps for only about 91 days. The page does not use them yet.
-- `minutes` holds the text of Harbor Safety Committee minutes and Board of Pilot Commissioners reports, for searching. The page does not use it yet.
+- `minutes` holds the text of Harbor Safety Committee minutes and Board of Pilot Commissioners reports, for searching. `.github/workflows/minutes.yml` adds new ones every Monday, after removing personal details (`tools/clean_text.py`).
 - No database or server program is needed.
 
 Data: NOAA Tides and Currents, NOAA National Data Buoy Center, NOAA National Centers for Environmental Information (tsunami database), NOAA S-102 bathymetry, U.S. Census Bureau shorelines. Currents are NOAA predictions. Some 1964 tsunami figures are estimates, and the page marks them.
