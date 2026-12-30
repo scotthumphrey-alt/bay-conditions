@@ -13,11 +13,11 @@ def get(u,**k):
   e=None
   for i in range(3):
     try:
-      r=S.get(u,timeout=90,**k);time.sleep(1)
+      r=S.get(u,timeout=90,**k);time.sleep(1.5)
       if r.status_code<500 and r.status_code!=429:return r
       e=f'{r.status_code} from {u}'
     except requests.RequestException as x:e=x
-    time.sleep(10*(i+1))
+    time.sleep(30*(i+1))
   raise RuntimeError(e)
 def pages(b):
   with tempfile.TemporaryDirectory() as d:
@@ -94,10 +94,11 @@ def bopc():
     for u,t in links(pg) or []:
       if 'bopc.ca.gov' in u and re.search(r'/uploads/.*\.pdf$',u,re.I) and u not in by:new.setdefault(u,(t,pg))
   todo=[(u,t,pg,None) for u,(t,pg) in new.items()]
-  for r in I:  # files that the Board had taken offline
-    if r['Status']!=HELD:continue
-    q=S.head(r['Source'],timeout=60,allow_redirects=True);time.sleep(.3)
-    if q.status_code in(403,429):raise RuntimeError(f'{q.status_code} from bopc.ca.gov')
+  # Files that the Board had taken offline: check a quarter of them each week, slowly, and stop if the site asks us to
+  wk=dt.date.today().isocalendar()[1]%4;H=[r for r in I if r['Status']==HELD and int(hashlib.md5(r['Source'].encode()).hexdigest(),16)%4==wk]
+  for c,r in enumerate(H):
+    q=S.head(r['Source'],timeout=60,allow_redirects=True);time.sleep(2.5)
+    if q.status_code in(403,429):log.append(f'BOPC: site asked us to slow down; checked {c} of {len(H)} offline files, the rest wait');time.sleep(60);break
     if q.status_code==200 and 'pdf' in q.headers.get('content-type',''):todo.append((r['Source'],r['Title'],r['Found on'],r))
   log.append(f'BOPC: {len(new)} new links, {len(todo)-len(new)} withheld files now open')
   if DRY:log.extend(f'would add {x[0]}' for x in todo[:40]);return
