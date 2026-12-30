@@ -29,6 +29,7 @@ jobs:
           git add data/recent.json data/summary.json
           git diff --cached --quiet && echo "Nothing new" && exit 0
           git commit -m "Weekly data update"
+          git pull -q --rebase
           git push
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
       - name: Save radar currents (a failure here does not affect the site)
@@ -38,4 +39,5 @@ jobs:
           git add radar
           git diff --cached --quiet && echo "No new radar" && exit 0
           git commit -m "Save radar currents"
+          git pull -q --rebase
           git push
