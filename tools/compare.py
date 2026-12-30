@@ -8,6 +8,7 @@ From 2010 on, readings come from the data folder. Before that, they come from NO
 "Area" picks the sensors: central bay, oakland, richmond, carquinez, delta, offshore, golden gate, fog, tsunami.
 "Causes": wind, waves, current, ebb, flood, high-water, low-tide, surge, with spaces between. Leave blank for fog and tsunami.
 "Date certainty": exact, range, or from sensors.
+"Likely date": when the sensors show that the minutes have the wrong date, the date they point to.
 "Fixed rating" and "Fixed sensor text" replace the computed ones; fog events need both.
 """
 import array, base64, bisect, csv, datetime as d, gzip, json, os, re, sys, time
@@ -181,8 +182,8 @@ def main():
     for e in L:
         v, x = ('', '') if e['Area'] == 'fog' or e['Fixed sensor text'] else tsunami(e) if e['Area'] == 'tsunami' else check(e)
         r = idx[e['Minutes month']]; sure = {'exact': 'Within a day or so' if e['End date'] else 'Exact', 'range': 'Range only', 'from sensors': 'From records'}[e['Date certainty']]
-        O.append([e['Date'], e['End date'], e['Place'], e['Kind'], e['What happened'], e['Fixed rating'] or v or 'No sensor', e['Fixed sensor text'] or x, e['Note'], e['Quote'], e['Minutes month'], e['PDF page'], sure, r['Text file'], r['Source']])
+        O.append([e['Date'], e['End date'], e['Place'], e['Kind'], e['What happened'], e['Fixed rating'] or v or 'No sensor', e['Fixed sensor text'] or x, e['Note'], e['Quote'], e['Minutes month'], e['PDF page'], sure, r['Text file'], r['Source'], e.get('Likely date') or ''])
     with open(HSC + 'events.csv.tmp', 'w', newline='', encoding='utf-8') as f:
-        w = csv.writer(f, lineterminator='\n'); w.writerow(['Date', 'End date', 'Place', 'Kind', 'What happened', 'Sensors agree', 'What the sensors showed', 'Note', 'Quote', 'Minutes month', 'PDF page', 'Date certainty', 'Text file', 'Source']); w.writerows(O)
+        w = csv.writer(f, lineterminator='\n'); w.writerow(['Date', 'End date', 'Place', 'Kind', 'What happened', 'Sensors agree', 'What the sensors showed', 'Note', 'Quote', 'Minutes month', 'PDF page', 'Date certainty', 'Text file', 'Source', 'Likely date']); w.writerows(O)
     os.replace(HSC + 'events.csv.tmp', HSC + 'events.csv'); print(len(O), 'events compared')
 if __name__ == '__main__': main()
