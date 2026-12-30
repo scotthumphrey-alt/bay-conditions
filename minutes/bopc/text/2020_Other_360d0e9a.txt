@@ -1,0 +1,940 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/12/6A-01-PMSA-Report-November-2020-R.pdf
+TITLE: 6A-01 PMSA Report November 2020
+
+=== PAGE 1 ===
+                                 West Coast Trade Report
+                                                                                                                   November 2020
+
+
+A First Glimpse at October’s TEU Counts
+Note: The ports we survey take anywhere from a few days          ports won’t be winding down until December. After that,
+to a few weeks to report their container trade statistics. The   it’s an epidemiologist’s best guess as to how things go.
+Port of Oakland is normally the first to post these numbers,
+                                                                 Up the coast, the Port of Oakland posted a 10.4% bump
+while the Port of New York/New Jersey is nearly always the
+                                                                 in inbound loads over last October but a 7.6% decline
+last. Because West Coast ports are generally much quicker
+                                                                 from September. Outbound loads at the San Francisco
+in releasing their monthly TEU tallies than their rival ports
+                                                                 Bay Area port slipped by 0.5% from a year earlier. Further
+elsewhere in the country, these “First Glimpse” numbers are
+                                                                 north at the Northwest Seaport Alliance (NWSA) Ports of
+necessarily incomplete and may give a misleading indication
+                                                                 Tacoma and Seattle, import loads were up 4.7% year-over-
+of the latest trends.
+                                                                 year but down 6.5% from September. Export loads were
+Let’s start with what the usual pollsters pundits have           off sharply from last October by 19.0%.
+been forecasting about container traffic in October. In a
+                                                                 Back East, the Port of Virginia saw a 6.1% bounce in
+November 9 press release, the National Retail Federation
+                                                                 inbound loads over October 2019, an even brisker 8.8%
+and the Global Port Tracker estimated that inbound
+                                                                 gain over September, and a slender 0.2% year-over-year
+loaded TEUs in October would total 2.0 million, which it
+                                                                 increase in outbound loads. At Charleston, inbound loads
+said would be a 6.5% increase over the same month last
+                                                                 edged up by 1.3% from last October but were up by 6.8%
+year. Of course, a month earlier (October 8), the Global
+                                                                 from September. Outbound loaded TEUs from Charleston
+Port Tracker had expected October to be down 1.1% from
+                                                                 declined by 1.2% from a year earlier.
+a year earlier. Somewhat more optimistic is Panjiva, the
+London-based box-counter, which believes October’s               Along the Gulf Coast, Houston’s inbound loads soared by
+final tally of 2.9 million TEUs would represent a 16.3%          22.2% over last October, while posting an 11.2% gain over
+jump in U.S. container import traffic from last October.         September. Outbound loads were off, however, by 11.1%
+Meanwhile, the October outlook from the Port Import              from the same month last year.
+Export Reporting Service (PIERS) -- as passed along in a
+November 10 article in the Journal of Commerce -- avers
+that total U.S. container imports would be “up 20.2
+percent year over year.” Sorry to be so helpful.
+Moving along now to more concrete numbers thus far
+published by individual ports, the Port of Long Beach
+recorded a 19.4% year-over-year leap in inbound loads in
+October but sustained a 12.9% drop in outbound loads.
+Next door, the Port of Los Angeles did even better, posting
+a 29.0% jump in inbound loads from last October. Even
+the number of outbound loads rose at LA by 2.6%.
+Importantly, there was scant evidence of an import
+slowdown in San Pedro Bay. Although inbound laden
+TEUs at Long Beach were off slightly (-0.8%), LA saw
+a 7.4% increase from the preceding month. Advance                 Photo courtesy of the Port of Los Angeles
+indicators suggest the recent import surge at the two
+
+
+
+
+Pacific Merchant Shipping Association
+70 Washington Street, Suite 305, Oakland, CA 94607
+                                                                                                              pmsaship.com
+[removed: contact detail] [removed: contact detail]
+
+=== PAGE 2 ===
+                                                                                        West Coast Trade Report
+
+
+
+
+Parsing the September 2020 TEU Numbers
+Please note: The numbers here are not
+                                            Exhibit 1        September 2020 - Inbound Loaded TEUs at Selected Ports
+derived from forecasting algorithms or
+the partial information available from                         Sep 2020     Sep 2019      %      Sep 2020       Sep 2019       %
+U.S. Customs and Border Protection but                                                  Change     YTD            YTD        Change
+instead represent the actual TEU counts
+                                           Los Angeles           471,731      402,320    17.3%    3,394,743      3,576,638     -5.1%
+as reported by the major North American
+seaports we survey each month. The U.S.    Long Beach            405,618      354,910    14.3%    2,807,183      2,804,859      0.1%
+mainland ports we monitor collectively
+                                           San Pedro Bay
+handle over 90% of the container                                 877,349      757,230    15.9%    6,201,926      6,381,497     -2.8%
+                                           Totals
+movements at continental U.S. ports.
+                                           Oakland                 93,916      84,901    10.6%      740,964        737,967      0.4%
+September 2020 Import Traffic
+Apart from the Northwest Seaport           NWSA                  122,543      131,451    -6.8%      899,629      1,058,981    -15.0%
+Alliance ports (Seattle and Tacoma),       USWC Totals          1,093,808     973,582    12.3%    7,842,519      8,178,445     -4.1%
+inbound loads along the U.S. West
+Coast saw double-digit year-over-year      Boston                  13,208      11,608    13.8%     102,870         111,567     -7.8%
+jumps in September. The Port of Los        NYNJ                  374,649      315,866    18.6%    2,776,346      2,841,441     -2.3%
+Angeles handled 69,411 more loaded
+inbound TEUs than it had a year earlier,   Maryland                46,057      45,051     2.2%     379,490         399,757     -5.1%
+an increase of 17.3%. Next door at the
+                                           Virginia              121,115      114,643     5.6%     936,774       1,035,121     -9.5%
+Port of Long Beach, inbound loads were
+up 14.3% (+50,708 TEUs), while the Port    South Carolina          90,399      90,111     0.3%     749,502         806,448     -7.1%
+of Oakland posted a 10.6% gain (+9,015
+                                           Georgia               212,517      183,466    15.8%    1,614,176      1,673,466     -3.5%
+TEUs) over September 2019. Much less
+positive were the numbers from the         Jaxport                 27,736      27,309     1.6%     231,473         267,100    -13.3%
+two big Washington State ports, where
+                                           Port Everglades         24,835      25,594    -3.0%     218,606         239,790     -8.8%
+inbound loads were down 6.8% (-8,908
+TEUs) from a year earlier.                 Miami                   39,291      35,085    12.0%     304,043         326,202     -6.8%
+
+It wasn’t as though the Canadian ports     USEC Totals           949,807      848,733    11.9%    7,313,280      7,700,892     -5.0%
+in British Columbia ate the NWSA’s
+                                           New Orleans             12,565      11,225    11.9%     103,968         104,065     -0.1%
+lunch in September. Vancouver
+reported inbound loads were off, albeit    Houston               121,508      106,270    14.3%      910,279        932,437     -2.4%
+by a very slender 100 TEUs (-0.1%).
+                                           USGC Totals           134,073      117,495    14.1%    1,014,247      1,036,502     -2.1%
+Prince Rupert, though, recorded a
+deeper decline, with import loads down     Vancouver             156,189      156,289    -0.1%    1,274,462      1,308,784     -2.6%
+5.3% (-3,469 TEUs).
+                                           Prince Rupert           60,601      63,970    -5.3%      465,555        501,078     -7.1%
+Along the storm-lashed Gulf Coast,
+                                           BC Totals             216,790      220,259    -1.6%    1,740,017      1,809,862     -3.9%
+the Port of Houston and the Port of
+New Orleans both posted impressive         US/BC Totals         2,394,478   2,160,069    10.9%   17,910,063    18,725,701      -4.4%
+year-over-year bumps in inbound loads.
+                                           US Total             2,177,688   1,939,810    12.3%   16,170,046    16,915,839      -4.4%
+Houston’s inbound traffic was up 14.3%
+(+15,238 TEUs), while New Orleans saw      USWC/BC              1,310,598   1,193,841     9.8%    9,582,536      9,988,307     -4.1%
+an 11.9% increase (+1,340 TEUs).                                                                              Source Individual Ports
+
+
+
+
+                                                                                                   November 2020              Page 2
+
+=== PAGE 3 ===
+                                                                                                    West Coast Trade Report
+
+
+
+
+Parsing the September 2020 TEU Numbers Continued
+
+ Exhibit 2         September 2020 - Outbound Loaded TEUs at                                     Exhibit 3        September Year-to-Date
+                   Selected Ports                                                                                Total TEUs (Loaded and
+                                                                                                                 Empty) Handled at Selected
+                     Sep 2020    Sep 2019      %       Sep 2020     Sep 2019        %
+                                                                                                                 Ports
+                                             Change      YTD          YTD         Change
+
+Los Angeles           130,397     130,769     -0.3%    1,136,289    1,347,073     -15.6%      Los Angeles                                                                                                   -8.9%
+
+Long Beach            112,556     123,215     -8.7%    1,111,553    1,092,069       1.8%       Long Beach                                                                                                    0.5%
+
+San Pedro Bay                                                                                        NYNJ                                                                                                   -4.2%
+                      242,953     253,984     -4.3%   2,247,842    2,439,142       -7.8%
+Totals
+                                                                                                   Georgia                                                                                                  -4.1%
+Oakland                75,674      72,058      5.0%     685,771       687,203      -0.2%
+                                                                                                Vancouver                                                                                                   -4.8%
+NWSA                   66,939      82,148    -18.5%     589,711       684,556     -13.9%
+                                                                                                    NWSA                                                                                                  -16.8%
+USWC Totals           385,566     408,190     -5.5%   3,523,324    3,810,901       -7.5%
+                                                                                                  Houston                                                                                                   -3.0%
+Boston                  8,053       6,892    16.8%       57,577        61,729      -6.7%
+
+                                                                                                Manzanillo                                                                                                  -8.6%
+NYNJ                  114,690     116,231     -1.3%     980,109     1,103,001     -11.1%
+
+                                                                                                   Virginia                                                                                                 -9.9%
+Maryland               17,214      20,320    -15.3%     159,884       174,712      -8.5%
+
+Virginia               75,526      71,561      5.5%     685,277       727,021      -5.7%          Oakland                                                                                                   -3.5%
+
+South Carolina         60,245      61,494     -2.0%     574,033       622,275      -7.8%        S. Carolina                                                                                                 -9.1%
+
+Georgia               105,229     107,972     -2.5%    1,078,592    1,111,952      -3.0%          Montreal                                                                                                -11.2%
+
+Jaxport                46,324      37,470    23.6%      372,990       369,848       0.8%                                                                                                                    -5.9%
+                                                                                                  Jax Port
+Port Everglades        27,686      35,404    -21.8%     246,433       317,605     -22.4%                                                                                                                    -9.1%
+                                                                                             Prince Rupert
+Miami                  23,010      33,964    -32.3%     263,008       308,149     -14.6%
+                                                                                               L Cardenas                                                                                                 -23.5%
+USEC Totals           477,977     491,308     -2.7%   4,417,903    4,796,292       -7.9%
+                                                                                                 Maryland                                                                                                   -6.7%
+New Orleans            22,267      25,049    -11.1%     209,633       225,249      -6.9%
+                                                                                                    Miami                                                                                                   -9.7%
+Houston                92,415     102,309     -9.7%     924,065       938,659      -1.6%
+                                                                                                Everglades                                                                                                -11.2%
+USGC Totals           114,682     127,358    -10.0%   1,133,698    1,163,908       -2.6%
+                                                                                              Philadelphia                                                                                                   4.7%
+Vancouver              89,442      90,304     -1.0%     782,883       856,013      -8.5%
+                                                                                              New Orleans                                                                                                 -11.8%
+Prince Rupert          13,687      13,370      2.4%     146,608       145,557       0.7%
+                                                                                                   Boston                                                                                                 -10.2%
+British Columbia
+                      103,129     103,674     -0.5%     929,491    1,001,570       -7.2%
+Totals
+                                                                                                                 1,000,000
+
+                                                                                                                             2,000,000
+
+                                                                                                                                         3,000,000
+
+                                                                                                                                                     4,000,000
+
+                                                                                                                                                                 5,000,000
+
+                                                                                                                                                                             6,000,000
+
+                                                                                                                                                                                         7,000,000
+
+                                                                                                                                                                                                     8,000,000
+
+
+
+
+US/Canada Total      1,081,354   1,130,530    -4.3%   10,004,416   10,772,671      -7.1%
+
+US Total              978,225    1,026,856    -4.7%    9,074,925    9,771,101      -7.1%        2020 YTD
+
+USWC/BC               488,695     511,864     -4.5%    4,452,815    4,812,471      -7.5%        2019 YTD
+                                                                                             Source: Individual Ports
+                                                                   Source Individual Ports
+
+
+
+
+                                                                                                                        November 2020                                                                Page 3
+
+=== PAGE 4 ===
+                                                                                              West Coast Trade Report
+
+
+
+
+Parsing the September 2020 TEU Numbers Continued
+
+  Exhibit 4      USWC Ports Shares of Worldwide U.S.                      Exhibit 5     USWC Ports Shares of U.S. Mainland
+                 Mainland, September 2020                                               Trade With East Asia, September 2020
+
+
+                     Sep 2020           Aug 2020             Sep 2019                       Sep 2020          Aug 2020          Sep 2019
+
+Shares of U.S. Mainland Ports Containerized Import Tonnage              Shares of U.S. Mainland Ports’ East Asian Container Import Tonnage
+        LA/LB          29.7%             29.6%                28.0%             LA/LB         47.6%             45.7%             43.7%
+      Oakland           3.9%              4.1%                4.0%            Oakland          4.3%              4.3%             4.6%
+        NWSA            4.5%              4.5%                5.3%             NWSA            6.2%              6.4%             7.8%
+
+Shares of U.S. Mainland Ports Containerized Import Value                Shares of U.S. Mainland Ports’ East Asian Container Import Value
+        LA/LB          37.5%             36.8%                35.6%             LA/LB         53.9%             52.3%             50.6%
+      Oakland           3.6%              3.9%                3.9%            Oakland          4.3%              4.4%             4.3%
+        NWSA            5.9%              5.8%                7.0%             NWSA            8.1%              8.0%             9.9%
+
+Shares of U.S. Mainland Containerized Export Tonnage                    Shares of U.S. Mainland Ports’ East Asian Container Export Tonnage
+        LA/LB          22.2%             22.2%                20.1%             LA/LB         35.1%             35.5%             34.7%
+      Oakland           6.9%              6.5%                6.2%            Oakland          8.9%              8.9%             9.5%
+        NWSA            7.1%              7.0%                8.3%             NWSA           10.5%             10.7%             14.1%
+
+Shares of U.S. Mainland Conatainerized Export Value                     Shares of U.S. Mainland Ports’ East Asian Container Export Value
+        LA/LB          20.4%             21.7%                21.1%             LA/LB         39.0%             41.2%             42.9%
+      Oakland           7.3%              6.9%                6.1%            Oakland         11.6%             12.0%             10.5%
+        NWSA            4.0%              4.2%                4.6%             NWSA            7.6%              8.1%             9.3%
+
+Source: U.S. Commerce Department.                                       Source: U.S. Commerce Department.
+
+
+
+Overall, the nine Atlantic Coast ports we monitor saw                   but by just 0.8% (+8.576 TEUs). Meanwhile, our nine East
+their inbound loads in September increase by 11.9%                      Coast ports collectively saw their inbound loads slip by
+(+101,074 TEUs) from last year, with the Port of New                    0.7% (-6,698 TEUs). The biggest month-to-month increase
+York/New Jersey and the Port of Savannah seeing the                     occurred in the Gulf Coast, with inbound loads growing
+briskest year-over-year growth. At PNYNJ, discharged                    by 5.6% (+7,120 TEUs). However, the sharpest month-to-
+loads were up 18.6% (+58,783 TEUs) over last September,                 month fall-off was in British Columbia, where Vancouver
+while Savannah grew its inbound trade by 29,051 laden                   and Prince Rupert together recorded an 8.1% drop
+TEUs (+15.8%). The Port of Miami (+12.0%) was the only                  (-18,369 TEUs) from August to September. As a result, the
+other East Coast port to show an appreciable year-over-                 import surge through the North American ports tracked by
+year gain. Port Everglades even posted a 3.0% decline in                this newsletter faltered in September, falling shy by 9,371
+inbound loads from a year earlier.                                      loaded TEUs (-0.4%) of August.
+
+Surge or no surge?                                                      September 2020 Outbound Traffic
+                                                                        Containerized exports have been weak all year, and
+Looking for clues about the sustainability of the late                  September offered no exception. Only Jaxport (+23.6%)
+summer import surge? Inbound loads through the five                     Oakland (+5.0%), Boston (+16.8%), Virginia (+5.5%), and
+USWC gateways did increase from August to September,                    Prince Rupert (2.4%) posted year-over-year increases in
+
+                                                                                                            November 2020            Page 4
+
+=== PAGE 5 ===
+                                                                                  West Coast Trade Report
+
+
+
+
+Parsing the September TEU Numbers Continued
+
+outbound loads. The export loads through the two San          in August and from its 3.9% share last September. Further
+Pedro Bay ports were down by 4.3% from last September.        north, the two NWSA ports saw their combined share of
+Oakland recorded a 5.0% gain, but export loads through        import tonnage remain unchanged at 4.5% from August
+the NWSA ports plummeted by 18.5%. In total, outbound         but fall 5.3% a year earlier. In value terms, the NWSA ports’
+loads through the five major USWC ports were down by          share improved to 5.9% from 5.8% in August but was still
+5.5% (-22,624 TEUs) from a year earlier.                      much lower than their 7.0% share in September 2019.
+Container exports were also off along the U.S. East Coast,    On the export side, the Southern California ports gained
+but by just 2.7% (-13,331 TEUs). Along the hurricane-         market share in terms of tonnage but not in value terms.
+plagued Gulf Coast, New Orleans and Houston reported a        Oakland fared better with significant year-over-year gains
+10.0% (-12,676 TEUs) year-over-year fall-off in outbound      in both export value and export tonnage. Much less
+loads.                                                        positive were the numbers for the NWSA ports, which
+The two British Columbia ports fared better, with a slight    saw their combined share of U.S. containerized export
+decline of 0.6% (-545 TEUs) from last September.              tonnage and value plunge in September from a year ago.
+
+Altogether, export loads from the North American ports        Exhibit 5: USWC Ports and the East Asia Trade. The
+we track were down 4.3% (-49,176 TEUs) from September         numbers on containerized imports arriving at U.S.
+2019.                                                         mainland ports from East Asia in September reflected
+                                                              shippers’ hasty, if perhaps temporary, abandonment of
+Weights and Values                                            the Four Corners Strategy. The Ports of Los Angeles and
+Even though the TEU is the shipping industry’s preferred      Long Beach saw their combined share of the nation’s
+unit of measurement, we offer two alternative metrics         containerized import tonnage from East Asia jump to
+– the declared weight and value of the goods contained        47.6% in September from 45.7% a month earlier and
+in those TEUs – in hopes of further illuminating recent       from 43.7% last September. The two Southern California
+trends in the container trade along the USWC. While
+                                                              gateways also enjoyed a substantial bump in their
+these numbers often contain little good news for USWC
+                                                              shares of the declared value of those imports. Elsewhere
+port officials, for the month of September, things were
+                                                              along the coast, Oakland’s share of containerized import
+very much different at the San Pedro Bay ports. The
+                                                              tonnage from East Asia was unchanged at 4.3% from
+percentages in the following two exhibits are derived from
+                                                              August but was down from its 4.6% share last September.
+data compiled by the U.S. Commerce Department.
+                                                              Oakland’s 4.3% value share was off slightly from August
+Exhibit 4: USWC Ports and the Worldwide Container             but was identical to its share in September 2019.
+Trade. Given the import surge of this summer and early        Meanwhile, the two NWSA ports sustained declines in
+fall, Exhibit 4 features a few interesting but unsurprising   their import tonnage shares both from August and from
+numbers on containerized imports (regardless of point         the previous September. And, although the NWSA ports’
+of origin) entering mainland U.S ports. The two San           collective share of the value of containerized imports
+Pedro Bay ports saw their combined percentage of              from East Asia did nudge up to 8.1% from August,
+containerized import tonnage in September edge up to          September’s share was significantly below the 9.9% share
+29.7% from 29.6% in August while also remaining higher        the ports held a year earlier.
+than the 28.0% share recorded in September 2019. Those
+numbers were mirrored by the two ports’ combined share        September export shares, both in terms of tonnage and
+of the value of the nation’s containerized import trade,      dollars, were almost uniformly down both from August
+with a 37.5% share in September up from a 36.8% share         and last September at the main USWC gateways. Oakland
+in August and well ahead of their 35.6% share of last         was the anomaly: its export tonnage share remained
+September. Meanwhile, the Port of Oakland’s September         unchanged from August, and its 11.6% share of the
+share of import tonnage declined to 3.9% from 4.1% in         declared value of the nation’s containerized exports to
+August and from 4.0% a year ago. Oakland’s share of           East Asia in September was more than a point higher than
+import value edged lower in September to 3.6% from 3.9%       its 10.5% share a year earlier.
+
+
+                                                                                             November 2020         Page 5
+
+=== PAGE 6 ===
+                                                                                   West Coast Trade Report
+
+
+
+
+Parsing the September TEU Numbers Continued
+
+Soybeans                                                       not expect was this one reported in the esteemed
+We’re always perplexed by media reports that make a big        and venerable Journal of Commerce (November 16):
+deal about containerized exports of soybeans, specifically     “‘Demurrage charges are out of control,’ Peter Friedmann,
+about the difficulties that soybean merchants seem to          executive director of the Agriculture Transportation
+have about finding just the right kind of container in just    Coalition, said at the press conference. The charges, he
+the right location. While we sympathize with the aggrieved     said, can wipe out the profits of agricultural exporters,
+exporters, what seldom gets mentioned in these reports is      many of which ship low-margin farm goods to their
+that marine containers carry less than ten percent of the      overseas customers.” [Feel free to indulge in head-
+nation’s soybean exports. Oh well. Maybe it’s because the      scratching here.]
+Ports of Los Angeles and Long Beach handled about half
+of all containerized soybean export tonnage that some
+                                                               Who’s #1?
+folks find the role of containers in the soybean trade to be
+                                                               September is currently the most recent month for which
+a compelling topic of journalistic conversation.
+                                                               comparable statistics are available for ranking the
+Anyway, U.S. soybean exports through the first three           nation’s three busiest ports. So, for the record, the Port
+quarters of 2020 were running 8.7% behind last year’s first    of Los Angeles was the nation’s busiest container port in
+three quarters. That was in large part because exports         September with total traffic (loaded + empty) amounting
+to China were down about one-third from 2019, despite          to 883,625 TEUs. The Port of Long Beach ran second with
+commitments the White House assumed it had received            795,580 TEUs, while the Port of New York/New Jersey
+from Beijing.                                                  (PNYNJ) placed far behind in third place with 720,969
+                                                               TEUs. (Trailing far behind was the Port of Savannah with
+Last year’s U.S. soybean export trade with China was up        412,138 TEUs.)
+from 2018 but was 18.6% below the volume of shipments
+in 2017, the benchmark year for gauging the value of           For the zealots who think empty boxes should not count,
+Chinese purchase commitments. Although the Louisiana           the rank order remains unchanged. Los Angeles handled
+Ports of New Orleans and Gramercy handled 48.3% of             602,192 loaded TEUs as opposed to 518,174 laden TEUs
+last year’s soybean exports to China, five Washington          at Long Beach. Trailing behind in third was PNYNJ with
+State ports played an almost equally substantial role with     just 489,339 laden TEUs.
+a combined 46.7% share. The Port of Kalama along the           The YTD totals (loads + empties) for the first nine months
+Columbia River was the nation’s third largest terminal         of the year showed Los Angeles in the lead with 6,463,735
+for soybean shipments to China followed by Seattle,            TEUs. Long Beach with 5,707,306 TEUs bested PNYNJ’s
+Vancouver, Tacoma, and Longview.                               total of 5,382,422 TEUs. Strictly in terms of loads, LA
+Globally, Kalama was also the nation’s third largest           has handled 4,531,034 laden TEUs this year through
+                                                               September, with Long Beach (3,919,340 TEUs) topping
+exporter of soybeans, leading six other USWC ports
+                                                               PNYNJ (3,756,455 TEUs).
+that figured among the top ten soybean export ports. In
+addition to the aforementioned Washington State ports,         Logistical History
+the Ports of Los Angeles and Long Beach held a 4.5%            Let’s close this segment on a patriotic note in honor
+share of all U.S. soybean exports from mainland U.S.           of Veterans Day earlier this month. We happened to be
+ports.                                                         reading Embattled Dream: California in War and Peace 1940-
+                                                               1950 by the late California State Librarian Kevin Starr. The
+What challenges are agricultural exporters encountering?
+                                                               book provides an intriguing description of the enormous
+Maybe the most acute issue right now is that the
+                                                               scale of California’s role in World War II. It was, in many
+enormous demand for empty TEUs in Asia is vacuuming
+                                                               respects, a garrison state from San Diego’s sprawling
+up available empties here, despite the pleas of farm
+                                                               naval and Marine bases to a remote early warning radar
+exporters.
+                                                               site disguised as a farmhouse on the coast near the
+But one problem facing ag exporters that we did                Oregon border in Del Norte County. The principal focus
+
+
+                                                                                              November 2020         Page 6
+
+=== PAGE 7 ===
+                                                                                  West Coast Trade Report
+
+
+
+
+Parsing the September TEU Numbers Continued
+of the state’s contribution to the war against Japan          hundreds of thousands, while the Army Air Corps could
+centered, however, on the San Francisco Bay Area.             assault Japan with 1000 B-29s by the spring of 1945.
+
+“Even now,” Starr wrote in 2001, “it is difficult to          The logistics were obviously daunting, and nearly all of
+comprehend the millions of men and women and the              it passed under the Golden Gate Bridge. As 1945 began,
+mega-tons of equipment and supplies the San Francisco         Starr related, “just about every man, woman, weapon,
+Port of Embarkation processed and sent across the             bullet, torpedo, vehicle, foodstuff, medical supply, and
+Pacific.” Equally difficult to comprehend is the scale of     piece of mail intended for the Pacific passed through the
+the American military effort in the Pacific that had to be    San Francisco Port of Embarkation….If they were to face
+continuously sustained and replenished. By war’s end          combat in the Pacific, their port of Embarkation was San
+in 1945, the United States Navy had deployed a fleet          Francisco. Throughout the war, convoys of troopships and
+in the Pacific numbering nearly 1,200 major combat            freighters, an increasing number of them Liberty ships
+ships, including twenty-seven aircraft carriers, eight        built in Richmond and Marin shipyards, embarked on a
+“fast” battleships, and ten prewar “old” battleships, over    weekly, daily, hourly basis from Fort Mason or any of the
+350 destroyers and destroyer escorts, and scores of           other 272 wharves and piers ringing the Bay.”
+submarines and patrol torpedo boats. The Third Fleet
+                                                              Next time you’re in San Francisco, go down to Pier 45
+alone comprised seventeen aircraft carriers and eight
+                                                              and gaze on the SS Jeremiah O’Brien, the last unaltered
+battleships. According to historian Ian Toll, this armada
+                                                              Liberty Ship built during the war to carry troops and
+constituted “the most powerful naval striking force
+                                                              supplies to distant fields of battle. If it’s late afternoon
+ever assembled in history.” Far more numerous than
+                                                              and fog is drifting in across the bay, you can easily
+the combat vessels were various types of supply ships,
+                                                              imagine hundreds of anxious young soldiers lining up to
+tankers, troop transports, landing craft, and hospital
+                                                              board the ship on which they would sail off to their fates.
+ships. American ground forces in the Pacific, under
+the command of Douglas MacArthur, numbered in the
+
+
+
+
+Jock O’Connell’s Commentary:
+What U.S. West Coast Ports Export
+Most of us succumb at least periodically to the               of TEUs, especially on the inbound trades. And we’re
+urge to elevate the significance of our occupations           not alone in dramatizing the role of containerized trade.
+or preoccupations to the highest reaches of what              Hardly a media outlet reports on the nation’s foreign trade
+metaphysicians might call “the whole scheme of things.”       without displaying an image of towering cranes perched
+Back when coffee shops were open, baristas would do           over gargantuan vessels laden with thousands of metal
+this all the time. Turning out a proper macchiato was         boxes. So, at least the public can be excused for thinking
+thought, at least on their side of the counter, to require    that the business of importing and exporting is pretty
+so much more skill than brain surgery that even the           much confined to the waterfront.
+most generous tip would not deter them from flashing a
+haughty sneer.                                                A problem, however, arises when those who should know
+                                                              better begin to think the same way.
+Like a host of other periodicals devoted to maritime trade,
+this newsletter admittedly obsesses about the movement        Take, for example, the chatter we’ve been hearing lately
+
+
+
+                                                                                              November 2020         Page 7
+
+=== PAGE 8 ===
+                                                                                  West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+from maritime leaders about the desirability of a national     agree that too much traffic moving in one direction
+export strategy. In the past, calls for the federales to       strains their capabilities and prevents them from
+promote U.S. exports more aggressively have customarily        providing their services as expeditiously as possible.
+had the goal of creating more manufacturing jobs to
+                                                               Whether a national export strategy would have a salutary
+counter the hollowing-out of the nation’s middle-class
+                                                               impact in boosting exports of the kinds of goods that
+or at least winnowing down the nation’s worrisome but
+                                                               typically get stuffed into containers is another question.
+chronic foreign trade deficit. By contrast, the current talk
+                                                               (I am consciously leap-frogging the more fundamental
+about a national export development program seems
+                                                               issue of whether, given the fractured political climate in
+to be driven chiefly by a desire to better balance the
+                                                               Washington, devising such a strategy is even remotely
+demands being placed on the nation’s goods movement
+                                                               possible.)
+infrastructure, especially at U.S. seaports. The notion
+that a more equitable balance can also be achieved by          But let’s step back and look at what we’re talking about
+reducing America’s dependence on foreign manufacturers         here with the aid of a few relevant if impertinent numbers.
+is apparently not on the current agenda.                       In a more congenial, bipartisan climate, politics would
+                                                               demand that a national export strategy would have
+Last month’s PMSA newsletter addressed the very
+                                                               to boost overseas shipments from more than a few
+sizable imbalances between the number of loaded import
+                                                               industrial constituencies. But the talk we’re hearing
+containers and loaded outbound. At the Port of Long Beach,
+                                                               seems limited to bolstering exports of the kinds of goods
+inbound loaded TEUs exceeded outbound loads by a 3.5-1
+                                                               that normally fill containers.
+ratio in September. The situation is not much different next
+door at the Port of Los Angeles. At the Port of New York/      But before even identifying those commodities and
+New Jersey, the ratio in September was about 3.3-1.            how closely they comport with a countrywide economic
+                                                               agenda, the first order of business is to recognize that,
+Let’s stipulate that this is not a universal issue. Of the
+                                                               frankly, America’s foreign trade is not all about goods
+sixteen U.S. ports this newsletter routinely tracks, the
+                                                               shipped by sea in metal boxes.
+ratio of inbound loads to outbound loads in September
+was 2.2-1. And some ports – Oakland, Port Everglades,          The state of a national economy is not measured in
+JaxPort, and New Orleans – actually shipped more loaded        TEUs. Rather, gross domestic product – the standard, if
+containers than they received that month.                      deeply flawed, calculation of economic robustness -- is
+                                                               expressed in terms of a nation’s currency. For the United
+However, let’s also stipulate that trade in TEUs has
+                                                               States, GDP in 2019 totaled $21.73 trillion, according to
+seldom been as imbalanced as it has been lately. A
+                                                               the Bureau of Economic Analysis in the U.S. Commerce
+year ago, in October 2019, Long Beach handled about
+                                                               Department. (BEA is the official scorekeeper with respect
+2.6 inbound loaded TEU to every outbound load. At Los
+                                                               to GDP.) No doubt the final number for 2020 will be rather
+Angeles, the ratio was 2.8 to 1. This October, the ratio
+                                                               lower owing to the pox.
+for both ports was 3.5-1. It is therefore not unreasonable
+to expect that, once the import surge subsides, the            U.S. merchandise exports, meanwhile, totaled $1.74
+imbalances at the San Pedro Bay ports will revert to levels    trillion in 2019, up from $1.67 trillion the year before.
+they had long been accustomed to. Momentary crises do          (Through the first three quarters of 2020, merchandise
+not always require massive intervention by the federal         exports are running 10.7% behind last year.) Those
+government, and I would expect that today’s fervent            numbers represent about eight percent of U.S. GDP. If
+demands for a national export initiative will be muted as      that relatively modest percentage seems low, we need to
+soon as a semblance of normality returns.                      appreciate that services account for roughly two-thirds of
+                                                               America’s economic output.
+Still, most everyone associated with supply chain
+management thinks the current imbalances are not               Next up to ponder is the question of how those tangible
+healthy. Terminal operators, truckers, and railroads all       goods we do export are transported.
+
+
+
+                                                                                              November 2020        Page 8
+
+=== PAGE 9 ===
+                                                                                                 West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+Let’s look at the last fairly normal   Exhibit A      Container Share of USWC Ports’ Export Tonnage, 2019
+year for U.S. trade, 2017. That
+was before President Trump
+got around to imposing tariffs         Rank   HS     Description                                      Total Exports   Container Exports        %
+                                              Code
+on friends and not-so-friends
+alike. The first thing to realize is                 TOTAL ALL COMMODITIES                         118,313,737,252      47,485,717,317      40.1%
+that, even before the outbreak of
+                                       1      1201   Soybeans, Whether Or Not Broken                14,362,442,036       2,621,649,411      18.3%
+bilateral trade hostilities, China
+was not America’s chief export         2      1001   Wheat And Meslin                               13,419,856,475         561,197,060       4.2%
+market. That status went to            3      1005   Corn (Maize)                                    8,132,027,200         890,304,276      10.9%
+Canada and Mexico. Together,
+                                       4      4707   Waste And Scrap Of Paper Or Paperboard          7,651,312,697       7,516,869,103      98.2%
+the two accounted for 34.0%
+                                       5      2710   Oil (Not Crude) From Petrol & Bitum Mineral     7,404,700,178         565,999,489       7.6%
+($526.38 billion) of the $1,547.20                   Etc.
+billion in U.S. merchandise
+                                       6      2713   Petroleum Coke, Petroleum Bitumen & Other       6,680,279,859           3,417,630       0.1%
+exports that year. All but around                    Residues
+five percent of our exports to
+                                       7      7204   Ferrous Waste & Scrap; Remelt Scr Iron/         6,254,055,058       2,869,103,431      45.9%
+Mexico and Canada went by                            Steel Ingot
+road, rail, or pipeline. Meanwhile,
+                                       8      2836   Carbonates; Peroxocarbonates; Comm              4,962,634,117          47,441,623       1.0%
+airborne shipments accounted for                     Amm Carbonate
+another $462.52 billion (29.9%)        9      1214   Rutabagas, Hay, Clover & Other Forage           4,752,291,937       4,137,185,585      87.1%
+of the nation’s overall export                       Products
+trade, while non-containerized         10     2701   Coal; Briquettes, Ovoids Etc. Mfr From Coal     3,788,240,275           3,456,864       0.1%
+oceanborne shipments were
+                                       11     3104   Mineral Or Chemical Fertilizers, Potassic       3,205,705,966           5,729,813       0.2%
+valued at $581.08 billion (37.6%).
+                                       12     2303   Residues Of Starch Mfr Or Sugar Mfr Or          2,968,617,712       2,656,128,488      89.5%
+That leaves the $264.94 billion                      Brewing Etc
+(17.1%) in merchandise exports
+                                       13     4403   Wood In The Rough, Stripped Or Not Of           2,409,325,910         587,516,216      24.4%
+that sailed from U.S. ports in                       Sapwood Etc
+containers. That’s a meager share
+                                       14     1208   Flour & Meal Of Oil Seed & Olea Fruit (No       2,155,983,913         361,766,646      16.8%
+for a trade that is often offered up                 Mustard)
+as the be-all and end-all of global
+                                       15     5201   Cotton, Not Carded Or Combed                    1,645,133,426       1,606,794,335      97.7%
+trade.
+                                       16     0802   Nuts Nesoi, Fresh Or Dried                      1,274,338,254       1,027,654,303      80.6%
+By 2019, the value of America’s
+                                       17     2004   Vegetables Nesoi Prepared Or Preserv              932,917,661         932,571,679     100.0%
+merchandise export trade had                         Nesoi, Frozen
+grown to $1,643.16 billion of          18     2304   Soybean Oilcake & Oth Solid Residue, Wh/          867,935,318         476,806,071      54.9%
+which $549.20 billion (33.4%)                        Not Ground
+went to Canada and Mexico.             19     2503   Sulfur Of All Kinds Nesoi                         857,869,688          27,220,982       3.2%
+Airborne exports ($495.81
+                                       20     8703   Motor Cars & Vehicles For Transporting            819,350,345         393,404,449      48.0%
+billion) accounted for 30.2% of                      Persons
+all merchandise exports last           21     1006   Rice                                              797,238,807         424,223,738      53.2%
+year, while non-containerized
+                                       22     0203   Meat Of Swine (Pork), Fresh, Chilled Or           766,132,103         757,112,465      98.8%
+oceanborne shipments accounted                       Frozen
+for $301.29 billion (18.4%).
+                                       23     3901   Polymers Of Ethylene, In Primary Forms            745,844,450         741,967,048      99.5%
+Containerized exports amounted
+to $284.99 billion, a 17.3% share.     24     2309   Preparations Used In Animal Feeding               741,952,627         692,426,437      93.3%
+
+                                       25     7602   Aluminum Waste And Scrap                          732,705,796         637,275,367      87.0%
+
+
+
+
+                                                                                                            November 2020                 Page 9
+
+=== PAGE 10 ===
+                                                                                               West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+There is, to be sure, no question
+that maritime shipping does           Exhibit B      Top 25 Containerized Exports from USWC Ports, 2019
+                                                     By Tonnage (Kilograms) and Dollar Value
+the heavy-lifting in supporting
+the nation’s export trade. The
+                                      Rank   HS     Description                                   Tonnage (kgs.)             Value    Value
+tonnage involved in airborne                 Code                                                                                    per kg.
+exports last year was barely
+2.5% of the tonnage shipped                         TOTAL ALL COMMODITIES                         47,485,717,317   $89,441,984,586    $1.88
+
+overseas by container. But, even      1      4707   Waste And Scrap Of Paper Or Paperboard         7,516,869,103    $1,192,408,646    $0.16
+excluding exports of petroleum
+                                      2      1214   Rutabagas, Hay, Clover & Other Forage          4,137,185,585    $1,319,813,357    $0.32
+and coal, which generally have                      Products
+represented nearly half of
+                                      3      7204   Ferrous Waste & Scrap; Remelt Scr Iron/        2,869,103,431    $1,067,145,345    $0.37
+America’s oceanborne exports                        Steel Ingot
+by tonnage, much of what we
+                                      4      2303   Residues Of Starch Mfr Or Sugar Mfr Or         2,656,128,488      $596,303,608    $0.22
+export by sea falls into the                        Brewing Etc
+category of relatively low-margin     5      1201   Soybeans, Whether Or Not Broken                2,621,649,411    $1,014,955,437    $0.39
+merchandise. Goods that boast
+                                      6      5201   Cotton, Not Carded Or Combed                   1,606,794,335    $2,819,071,080    $1.75
+high value-to-weight ratios or
+which just simply have to be          7      0802   Nuts Nesoi, Fresh Or Dried                     1,027,654,303    $6,021,329,481    $5.86
+
+there tomorrow generally fly to       8      2004   Vegetables Nesoi Prepared Or Preserv             932,571,679    $1,024,459,593    $1.10
+market.                                             Nesoi, Frozen
+
+                                      9      1005   Corn (Maize)                                     890,304,276      $198,820,494    $0.22
+Any plan to grow the number of
+                                      10     0203   Meat Of Swine (Pork), Fresh, Chilled Or          757,112,465    $2,350,578,592    $3.10
+laden export containers leaving                     Frozen
+USWC ports has to reckon
+                                      11     3901   Polymers Of Ethylene, In Primary Forms           741,967,048      $840,750,777    $1.13
+with two realities. The first is
+the disconnect between the            12     2309   Preparations Used In Animal Feeding              692,426,437      $745,223,853    $1.08
+
+national and regional goods-          13     7602   Aluminum Waste And Scrap                         637,275,367      $740,963,466    $1.16
+producing sectors and the types
+                                      14     4403   Wood In The Rough, Stripped Or Not Of            587,516,216      $205,877,606    $0.35
+of commodities that typically are                   Sapwood Etc
+shipped abroad in containers.         15     2710   Oil (Not Crude) From Petrol & Bitum Mineral      565,999,489      $475,924,950    $0.84
+The other is that filling otherwise                 Etc.
+empty outbound TEUs with new          16     1001   Wheat And Meslin                                 561,197,060      $130,557,460    $0.23
+cargo could drive up shipping
+                                      17     2304   Soybean Oilcake & Oth Solid Residue, Wh/         476,806,071      $194,665,901    $0.41
+rates to the extent many of the                     Not Ground
+low-value commodities we now          18     0202   Meat Of Bovine Animals, Frozen                   475,341,767    $2,849,731,430    $6.00
+export would be priced out of
+                                      19     2840   Borates; Peroxoborates                           459,004,351      $220,590,784    $0.48
+foreign markets.
+                                      20     0805   Citrus Fruit, Fresh Or Dried                     458,866,577      $558,570,501    $1.22
+For USWC ports, the challenge
+                                      21     0808   Apples, Pears And Quinces, Fresh                 451,878,816      $515,238,198    $1.14
+of filling outbound TEUs with
+the output of local industry          22     1006   Rice                                             424,223,738      $355,090,634    $0.84
+
+is especially daunting. With          23     4407   Wood Sawn Or Chipped Length, Sliced Etc,         423,129,902      $360,193,586    $0.85
+its proliferation of high-tech                      Ov6mm Th
+
+companies, nearly half (46.8%)        24     0713   Leguminous Vegetables, Dried Shelled             395,107,462      $254,878,582    $0.65
+of California’s $174.03 billion       25     8703   Motor Cars & Vehicles For Transporting           393,404,449    $3,472,923,302    $8.83
+merchandise export trade last                       Persons
+
+
+
+
+                                                                                                        November 2020            Page 10
+
+=== PAGE 11 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+year went by air. The role of containerized trade to the       worth noting is the fairly negligible shares of the heaviest
+economies of three West Coast states varies by Customs         commodities that were containerized.
+District. The presence of the huge maritime trade complex
+                                                               Exhibit B shows the average dollar value per kilo for the
+in Southern California helped boost the containerized
+                                                               25 leading containerized exports from USWC ports last
+export share of all exports from the Los Angeles Customs
+                                                               year. The fact that so few of these commodities report a
+District to 47.5% (2019). At the opposite end of the scale,
+                                                               value of more than a buck-and-a-quarter a kilo points to a
+with Boeing as the region’s dominant exporter, only
+                                                               potential dilemma: would an aggressive export promotion
+16.1% of all exports from the Pacific Northwest Customs
+                                                               strategy, by driving up demand for outbound containers,
+Districts were shipped in marine containers. As for the
+                                                               cause future shipping rates to be unaffordable for those
+high-tech San Francisco Customs District, the $30.99
+                                                               exporters now accustomed to stuffing outbound TEUs
+billion in airborne exports easily eclipsed the district’s
+                                                               with low-value stuff?
+$18.51 billion in containerized shipments.
+                                                               Happy Thanksgiving.
+Exhibit A lists the Top 25 export commodities (by weight
+in kilograms) from USWC ports in 2019 along with the           Disclaimer: The views expressed in Jock’s commentaries
+portion of those shipments that were transported in            are his own and may not reflect the positions of the Pacific
+containers. Overall, 40.1% of the tonnage exported from        Merchant Shipping Association.
+USWC ports last year traveled in containers. What may be
+
+
+
+
+The Supply Chain Patience Demanded by An Economic Tsunami
+By Mike Jacob
+Vice President & General Counsel, Pacific Merchant Shipping Association
+
+
+In the old adage to describe the ebb and flow of the           the pandemic as an essential component of the global
+economy, it is taken as a fundamental truth that a rising      economy, demand for goods movement across-the-board
+tide raises all boats. But in these extraordinary times, the   began to drop precipitously. Vessels were laid up, trucks
+analogy truly fails to capture what happens when the tidal     were idled and the rail network slowed.
+forces at work in the economy are a literal tsunami.
+                                                               One of the most disturbing trends of the broken pandemic
+And there is no doubt that we have experienced an              supply chain manifested itself in a personnel crisis where
+unprecedented economy-wide shock of tsunami                    crewmembers were stranded on ships for months with no
+proportions in 2020: the US GDP contracted by 5% in            reasonable way to get home because there were few ports
+Q1 and by an additional 31.4% GDP contraction in Q2,           to take the vessels and no obvious way to restaff these
+followed by a 33.1% growth in GDP in Q3. The whiplash          ships. It was an absolute low point which characterized
+is truly seismic in nature when compared to the regular        the dramatic reduction in demand for the services of
+quarterly growth over the last several years, as shown by      vessels.
+this chart from the US Bureau of Economic Analysis:
+                                                               The economic contraction was a retreat from normalcy
+As the COVID crisis first unfolded in the early months of      and regular workings of the supply chain – just as the
+2020 and then intensified, the severity of the contraction     first sign of a tsunami draws a tidal retreat of water
+was replicated in the supply chain. Even as we were            dramatically away from the shore and dramatically laying
+being called upon to move critical goods in the face of        bare the seafloor.
+
+
+
+                                                                                               November 2020         Page 11
+
+=== PAGE 12 ===
+                                                                                            West Coast Trade Report
+
+
+
+
+The Supply Chain Continued
+
+                                      Real GDP: Percent change from preceding quarter
+     35
+
+     25
+
+     15
+
+       5
+
+      -5
+
+     -15
+
+     -25
+
+     -35
+             Q4      Q1      Q2        Q3   Q4      Q1     Q2      Q3       Q4     Q1     Q2     Q3      Q4      Q1      Q2      Q3
+            2016                2017                            2018                           2019                      2020
+   U.S. Bureau of Economic Analysis                                                               Seasonally adjusted at annual rates
+
+
+
+And, then just as dramatically, when the water comes                    while chassis are also unavailable and significantly
+rushing back there is no way to constrain the inundation                constrained. The demand for waterfront labor is so great
+resulting from the shockwave. This whipsaw growth                       that it needs to be metered and ships are waiting for berth
+and demand we are experiencing now is just as clearly                   availability. This is a surge like no other, a literal tidal
+creating a similar inundation. We are trying desperately                wave of business.
+to keep up with short-term demand spikes across the
+                                                                        When this wave passes and we begin to find our way to
+globe while simultaneously trying to get ships back up
+                                                                        a new baseline of normalcy, PMSA members are working
+and running, re-establishing supply chains, and getting
+                                                                        overtime trying to expedite as many transactions as
+equipment, chassis, and containers to the places where
+                                                                        possible for as many customers as possible. However
+they are in highest demand while also minimizing the
+                                                                        unprecedented and unmanageable, we are all better off
+effects of a lack of equipment, chassis, and containers.
+                                                                        with the swift growth of the economy after the initial
+In short, we are overwhelmed by the dramatic reduction                  downturn. We may not know how, when, and where the
+of business followed by a dramatic increase of business.                extent of the inundation will last, but when it does finally
+While our annual volumes for 2020 are likely going to                   subside it will be incumbent on all of us to rebuild a
+be on par with previous years, this same year saw the                   resilient supply chain together, to facilitate the very best
+slowest and busiest months ever at our west coast                       of global intermodalism, and create a new baseline in
+ports. We are running out of space for containers on-                   support of West Coast port competitiveness.
+terminal but container demand has never been higher,
+
+
+
+                                            Interested in membership in PMSA?
+                  Contact Laura Germany for details at: [removed: contact detail] or [removed: contact detail].
+
+PMSA Copyright © 2020
+It is prohibited by law to forward this publication to any other person or persons. This material may not be re-published, broadcast,
+rewritten or distributed without written permission from PMSA.
+
+Follow PMSA on Twitter @PMSAShip and Facebook.
+
+
+
+                                                                                                       November 2020            Page 12
+
+=== PAGE 13 ===
+                                                                                                                       West Coast Trade Report
+
+
+
+
+Dwell Time Is Up for October
+
+                            San Pedro Bay Weighted Average Inbound Laden Container Dwell Time in Days
+
+ DAYS                                                                                                                                                   TEUs
+
+ 5.0                                                                                                                                                    1,800,000
+
+ 4.5
+                                                                                                                                                        1,600,000
+
+ 4.0
+                                                                                                                                                        1,400,000
+
+ 3.5
+                                                                                                                                                        1,200,000
+ 3.0
+                                                                                                                                                        1,000,000
+ 2.5
+                                                                                                                                                        800,000
+ 2.0
+                                                                                                                                                        600,000
+ 1.5
+
+                                                                                                                                                        400,000
+ 1.0
+
+ 0.5                                                                                                                                                    200,000
+
+
+ 0.0                                                                                                                                                    0
+                 Oct      Nov        Dec       Jan        Feb          Mar            Apr     May     June   July       Aug     Sep        Oct
+                2019      2019       2019     2020       2020          2020          2020     2020    2020   2020       2020    2020      2020
+                                                                         Rolling 12 months
+            Weighted Average Dwell Time in Days            San Pedro Bay Container Throughput in TEUs (Ports)
+
+
+
+
+                                                                 Dwell Time in Days % > 5 Days
+
+                                                                                                                                                            25.8%
+  25%
+
+
+                                                                                                                                             21.2%
+
+  20%
+
+
+
+
+  15%
+
+
+
+
+                                                                                                                                 10.1%
+  10%
+
+
+
+                                                                                                                        5.7%
+       5%                                                                                   4.0%
+             3.4%                    3.4%                                                            3.3%
+                         2.9%                               2.7%                                             2.4%
+                                                  2.2%                        2.1%
+
+
+        0
+              Oct         Nov         Dec         Jan           Feb           Mar           Apr      May     June        July      Aug           Sep         Oct
+             2019        2019        2019         2020          2019          2020          2020     2020       2020     2020      2020          2020       2020
+
+
+
+
+                                                                                                                                 November 2020                     Page 13

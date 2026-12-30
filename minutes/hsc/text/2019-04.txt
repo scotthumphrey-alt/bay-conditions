@@ -1,0 +1,2425 @@
+SOURCE: https://assets-002.noviams.com/novi-file-uploads/sfmx/HSC_Documents/HSC_Minutes/2019/2019-04_HSCMinutes_FINAL.pdf
+TITLE: Harbor Safety Committee minutes and attachments, 2019-04
+
+=== PAGE 1 ===
+Harbor Safety Committee of the San Francisco Bay Region
+Thursday, April 11, 2019
+California Maritime Academy, Richmond Maritime Safety & Security Center
+756 West Gertrude Street, Richmond, CA
+
+Capt. Lynn Korwatch (M), Marine Exchange of the San Francisco Bay Region (Marine Exchange), Chair of
+the Harbor Safety Committee (HSC); called the meeting to order at 10:01.
+
+Marcus Freeling (A), Marine Exchange, confirmed the presence of a quorum of the HSC.
+
+Committee members (M) and alternates (A) in attendance with a vote: John Berge (M), Pacific Merchant
+Shipping Association; Ted Blanckenburg (A), AmNav Maritime Services; Capt. Marie Byrd (M), United
+States Coast Guard; Capt. Bob Carr (M), San Francisco Bar Pilots; Brandon Chapman (A), Port of San
+Francisco; Ben Eichenberg (A), San Francisco Baykeeper; Jeff Ferguson (M), NOAA; Scott Grindy (M), San
+Francisco Small Craft Harbor; Chris Hendry (M), Chevron Shipping Company; Capt. Thomas Kirsch (M),
+Blue and Gold Fleet; Duncan McFarlane (A), Shell Martinez; Jim McGrath (M), Bay Conservation and
+Development Commission; Lt.Col. Travis Rayfield (M), US Army Corps of Engineers; Justin Taschek (A),
+Port of Oakland; Jeff Vine (M), Port of Stockton.
+
+The meetings are always open to the public.
+
+
+
+Approval of the Minutes-
+
+A motion to accept the minutes of the March 14, 2019 meeting was made and seconded. The minutes
+were approved without dissent.
+
+Comments by Chair- Capt. Lynn Korwatch
+
+Welcomed the committee members and audience.
+
+Coast Guard Report- Capt. Marie Byrd
+
+       Advised that USCG Sector San Francisco Change of Command took place two weeks ago. Capt.
+        Ceraolo has taken a position with the DHS in Washington DC.
+       Advised that Sail GP will be held on May 4-5 in San Francisco. The USCG has published a Notice
+        of Proposed Rulemaking for the event and the comment period is open until April 17th. Scott
+        Grindy advised of permit approval for the race and asked for an organizational meeting with
+        the USCG.
+                            Harbor Safety Committee of the SF Bay Region
+                                           April 11, 2019
+                                              Page 1
+
+=== PAGE 2 ===
+       Advised that VTS updated their Ports and Waterways Safety System on March 26th and the
+        transition was fairly seamless.
+       Advised that Operation Safe Salmon will take place April 23-25. Vessel inspection and safety
+        checks will be conducted throughout Northern California.
+       LTJG Jennae Cotton read from the March- 2019 Prevention/Response Report (attached).
+
+Army Corps of Engineers Report- Lt.Col. Travis Rayfield
+
+       Advised that national dredging assets have been deployed to the Mississippi River following
+        extensive flooding. Dredge availability may be affected.
+       Read from the US Army Corps of Engineers, San Francisco District Report (attached). The dredge
+        Essayons has been undergoing maintenance in Hawaii but should be available for Main Ship
+        Channel dredging in June. Beneficial reuse of dredge material from Redwood City dredging is
+        being approved. Debris removal numbers were near average. The Dillard is now operational
+        after being out for maintenance.
+
+Clearinghouse Report- Marcus Freeling (report attached)
+
+OSPR Report- Mike Zamora
+
+       Advised that an announcement has been sent out regarding several HSC membership openings
+        (attached). Committee members whose terms have expired are welcome to re-apply. Contact
+        Mike Zamora regarding the application process.
+       Announced that Steve West, Amports, has been appointed as HSC member representing the
+        Port of Benicia.
+       Capt. Korwatch advised that the HSC does not have term limits.
+
+NOAA Report- Jeff Ferguson
+
+       Advised that there are open positions on NOAA’s Hydrographic Services Review Panel, a federal
+        advisory committee which informs NOAA on maritime issues. Applications are due by May 1st.
+       Advised that all US Coast Pilot volumes now contain the USCG Rules of the Road.
+       Advised that Christopher DiVeglio is the new NOAA PORTS manager.
+       Advised that the National Marine Sanctuaries Voluntary Vessel Speed Reduction Program will be
+        in effect from May 1st through November 15th. Vessels are asked reduce speed to 10 knots while
+        in the TSS to help protect whales from ship strikes. Whales have been sighted recently and
+        sightings can be reported with NOAA’s Whale Alert app.
+
+                             Harbor Safety Committee of the SF Bay Region
+                                            April 11, 2019
+                                               Page 2
+
+=== PAGE 3 ===
+      Advised that the NWS El Nino Advisory is still in effect. Rainfall is expected to taper off.
+      Advised of changes to raster charts. Only project depths will be shown on the charts although
+       the ENCs will still provide survey depths.
+
+State Lands Commission Report- Mike Melin (report attached)
+
+Report on CeNCOOS- Henry Ruhl, CeNCOOS
+
+      Henry Ruhl, Central and Northern California Ocean Observing System (CeNCOOS), gave a
+       presentation to the committee on his organization (slides attached). CeNCOOS is focused on
+       ocean observing and maritime support in state and federal waters and is part of IOOS hosted by
+       NOAA. CeNCOOS maintains a 26 station HF radar network measuring surface currents, two
+       gliders measuring temperature, 15 water quality analysis shore stations and several wave
+       measurement buoys. Biodiversity data is also collected and an animal telemetry network is used
+       to monitor marine mammals. Stakeholder outreach is a primary function along with
+       observations, data management and information products. CeNCOOS is a trusted source for
+       marine data which can be accessed by the public at: https://data.cencoos.org. Data modeling
+       and forecasting is also conducted including the West Coast Ocean Forecast System.
+       Development of the Bay Currents App is a priority. HF radar current data supports ocean rescue
+       and trajectory analysis. Water quality stations support aquaculture. A tide station is being
+       considered in Pinole Shoal to support shipping. An acoustic sensor in Monterey is deployed to
+       help mitigate whale ship strikes.
+      Capt. Korwatch is a member of the CeNCOOS Governing Council and advised that CeNCOOS
+       wants to reach out to the maritime community for feedback on their operations. Comments are
+       welcome.
+      Henry Ruhl advised that all CeNCOOS data is integrated and undergoes varying layers of quality
+       assurance.
+
+
+Report on Drone Delivery to Anchorage- Michael Bender, Code42 Air
+
+      Michael Bender, Code42 Air, gave a presentation to the committee on a proposed drone
+       delivery pilot program (slides attached). The pilot program will use drones to deliver small
+       packages from the Port of Oakland to ships in Anchorage 9 and is a first step towards
+       commercial service in the future. Planned drone delivery will be highly automated and both
+       cheaper and safer than boat delivery. Deliveries will be scheduled using a mobile app and
+       skilled drone operators will not be required. Only one drone will be in the air at a time during
+                            Harbor Safety Committee of the SF Bay Region
+                                           April 11, 2019
+                                              Page 3
+
+=== PAGE 4 ===
+       the pilot program. Delivery distance will average approximately 5 miles with a 2 kg payload.
+       Two drones will be used for the program each capable of 20-30 minute flights. Flight altitude
+       will remain below 400 feet complying with FAA regulations. The timeline for the project gives
+       three months for FAA and partner approval to be obtained, several months of testing and start
+       of the pilot program in about a year. Test fights will be conducted at the Northern Plains UAS
+       Test Site which is FAA authorized to review operations and issue project approval. Safety is
+       primary concern. Drone safety features include flight control redundancy, automatic emergency
+       landing and ballistic parachutes. Visual observers will be watching the drones at all times and
+       have the ability to take over controls if required. Small package drone delivery has recently
+       been deployed in Singapore. Feedback from the maritime community is welcome. Concerns
+       regarding port security and labor impacts have been expressed.
+      Capt. Korwatch advised of possible impacts to tender services and highlighted the risk of
+       hydrostatic electricity when landing on a ship. Justin Taschek advised of drone regulations being
+       developed for regulated facilities. Capt. Korwatch suggested that San Francisco might be a
+       better base location than Oakland in order to avoid conflict with facilities. CMD Rivera, USCG,
+       advised that hydrostatic electricity is a concern as well as environmental issues. The USCG
+       should be consulted on the project.
+      In response to other questions, Michael Bender advised that the drones will have transponders
+       similar to AIS. Drone cameras will be used for flying only, not surveillance. Drones will use GPS
+       satellite communication. Eventual payloads between 150 – 200 kg are possible for commercial
+       service. Drones will only be operated during daylight hours.
+
+
+Report on National Maritime Day 2019 – Mariner Memorial- Capt. Margaret Reasoner
+
+      Capt. Margaret Reasoner gave a presentation to the committee on the International Maritime
+       Center (IMC) in Oakland (slides attached). The IMC provides hospitality services to seafarers.
+       Mariners, many who are foreign and unfamiliar with our region, are given access to
+       transportation, counseling and worship services. 6528 crewmembers were served in 2018. The
+       IMC also provides internet access and recreational facilities including a pool table. A Swedish
+       pancake breakfast will be held on April 27th. National Maritime Day 2019 will be celebrated at
+       the IMC on May 22nd, 10:00 – 11:30. The theme of this year’s event is empowering women. The
+       IMC is raising funds for Mariner Memorial and artist Bosun James Allen King’s sculptures
+       commemorating seafarers lost at sea. Donations are appreciated.
+
+
+
+                            Harbor Safety Committee of the SF Bay Region
+                                           April 11, 2019
+                                              Page 4
+
+=== PAGE 5 ===
+Report on CDIP Funding- Jim Behrens, UC San Diego
+
+       Jim Behrens, UC San Diego, gave a presentation to the committee on the Coastal Data
+        Information Program (CDIP) which measures and monitors waves in California (slides attached).
+        Waverider buoys located offshore provide data on wave energy, direction, temperature and
+        current. The first buoy was installed in 1975 by Scripps and there are currently 70 buoys
+        worldwide. CDIP partners with NOAA and maintains the San Francisco Bar wave buoy funded by
+        the Army Corps. Wave data is updated every 30 minutes and undergoes quality control. Data is
+        used for forecasting and modeling and can also help mariners determine under-keel clearance.
+        CDIP funding is provided by the CA Department of Parks and Recreation Oceanography Program.
+        Budget cuts have impacted CDIP and a funding increase from $1.5 million to $3 million is being
+        requested. Letters from stakeholders in support of increased CDIP funding are appreciated
+        (support request letter attached). Several legislators have signed on to the proposal.
+
+Work Group Reports-
+
+Tug Work Group- Ted Blanckenburg advised that there was nothing to report.
+
+Navigation Work Group- Capt. Bob Carr advised that the Work Group met on March 21st. Harbor Safety
+Plan CMAs were reviewed in addition to a proposal to use virtual AIS notifications to inform mariners
+about NOAA’s Voluntary Vessel Speed Reduction Program. The use of cameras and visibility sensors to
+monitor CMAs was discussed.
+
+Ferry Operations Work Group- Capt. Thomas Kirsch advised that the Work Group met on March 27th to
+address ferry radio traffic congestion issues and electronic VTS reporting. More ferries are working in
+the bay which has increased radio traffic. Shortening radio call length by using codes was proposed.
+
+Dredge Issues Work Group- Duncan McFarlane advised that there was nothing to report.
+
+PORTS Work Group- Justin Taschek advised that there was nothing to report.
+
+Prevention through People Work Group- Scott Grindy thanked the Army Corps for debris removal.
+
+PORTS Report- Marcus Freeling
+
+       Advised that bi-annual service of the three PORTS buoy-mounted current sensors will take place
+        next week. Equipment will be swapped out at South Hampton Shoal LB6, Oakland Outer Harbor
+        LB3 and Oakland Inner Harbor LB4.
+
+
+                            Harbor Safety Committee of the SF Bay Region
+                                           April 11, 2019
+                                              Page 5
+
+=== PAGE 6 ===
+      Advised of a recent computer glitch affecting GPS at several PORTS stations. Stations using
+       older SatLinks will need firmware upgrades and eventual replacement.
+      Advised that equipment associated with the Pier 17 visibility sensor will need to be rearranged
+       due to a conflict with USGS equipment at the location.
+      Advised that PORTS IP modem upgrades are almost complete.
+      Advised that PORTS data is publicly available through NOAA’s Tides and Currents website.
+
+Public Comment- None
+
+Old Business- None
+
+New Business-
+
+      Jim McGrath advised that the HSC should consider sending a letter in support of CDIP funding.
+       Capt. Korwatch agreed and advised that a letter template will be provided.
+      Capt. Korwatch announced that the biennial National HSC Meeting will be held June 25-27, 2019
+       in Huston, Texas. HSCs throughout the country participate.
+      Capt. Korwatch announced that the Marine Exchange will be moving to a new office in
+       Emeryville on May 1st.
+
+Next Meeting-
+
+1000-1200, May 9, 2019
+Port of San Francisco, Pier 1, Bayside Conference Room
+The Embarcadero, San Francisco, CA
+
+
+Adjournment-
+
+A motion to adjourn was made and seconded. The motion passed without dissent and the meeting
+adjourned at 12:01.
+
+Respectfully submitted:
+
+
+
+
+Capt. Lynn Korwatch
+
+                            Harbor Safety Committee of the SF Bay Region
+                                           April 11, 2019
+                                              Page 6
+
+=== PAGE 7 ===
+                   PREVENTION / RESPONSE - SAN FRANCISCO HARBOR SAFETY STATISTICS
+                                                              March 2019
+                               PORT SAFETY CATEGORIES*                                            Mar-2019       Mar-2018        **3yr Avg
+Total Number of Port State Control Detentions:                                                         0              0               0.33
+SOLAS (0), STCW (0), MARPOL (0), ISM (0), ISPS (0)
+Total Number of COTP Orders:                                                                           3              4               3.44
+Navigation Safety (1), Port Safety & Security (2), ANOA (0)
+Marine Casualties (reportable CG 2692) within SF Bay:                                                  5              9               9.58
+Allision (0), Collision (0), Fire (0), Capsize (0), Grounding (0), Sinking (1)
+Steering (0), Propulsion (3), Personnel (1), Other (0), Power (0)
+Total Number of (routine) Navigation Safety issues/Letters of Deviation:                               1              0               2.03
+Radar (1), Gyro (0), Steering (0), Echo Sounder (0), AIS (0)
+ARPA (0), Speed Log (0), R.C. (0), Other (0)
+Reported or Verified "Rule 9" or other Navigational Rule Violations:                                   0              2               0.42
+Significant Waterway events/Navigation related Cases:                                                  0              1               0.31
+                         Total Port Safety (PS) Cases opened                                           9             16               16.11
+                                                    MARINE POLLUTION RESPONSE
+                    Pollution Discharge Sources (Vessels)                                         Mar-2019       Mar-2018        **3yr Avg
+U.S. Commercial Vessels                                                                                1              1               0.78
+Foreign Freight Vessels                                                                                0              1               0.08
+Public Vessels                                                                                         2              0               0.67
+Commercial Fishing Vessels                                                                             1              1               0.50
+Recreational Vessels                                                                                  11              1               3.72
+                     Pollution Discharge Sources (Facilities)
+Regulated Waterfront Facilities                                                                        1              0               0.31
+Regulated Waterfront Facilities - Fuel Transfer                                                        1              0               0.03
+Other Land Sources                                                                                     6              1               2.22
+Mystery Spills - Unknown Sources                                                                       5             10               4.44
+             Number of Pollution Incidents within San Francisco Bay
+Spills < 10 gallons                                                                                   24              3                4.86
+Spills 10 - 100 gallons                                                                                1              1                1.00
+Spills 100 - 1000 gallons                                                                              0              0                0.14
+Spills > 1000 gallons                                                                                  0              0                0.00
+Spills - Unknown Size                                                                                  3             11                6.72
+                          Total Pollution Incidents                                                   28             15               12.72
+     Oil Discharge/Hazardous Materials Release Volumes by Spill Size
+Estimated spill amount from U.S. Commercial Vessels                                                  1.00           20.00             17.05
+Estimated spill amount from Foreign Freight Vessels                                                  0.00            5.00              0.14
+Estimated spill amount from Public Vessels                                                           1.50            0.00              2.88
+Estimated spill amount from Commercial Fishing Vessels                                               2.00            0.50              7.57
+Estimated spill amount from Recreational Vessels                                                    17.00            0.00             23.49
+Estimated spill amount from Regulated Waterfront Facilities                                          1.00            0.00              1.56
+Estimated spill amount from Regulated Waterfront Facilities - Fuel Transfer                          2.00            0.00              0.06
+Estimated spill amount from Other Land Sources                                                       2.00            2.00             11.36
+Estimated spill amount from Unknown Sources (Mystery Sheens)                                         unk             unk               0.00
+      Total Oil Discharge and/or Hazardous Materials Release (Gallons)                              26.50           27.50             64.11
+                              Penalty Actions
+Civil Penalty Cases                                                                                    0              0               0.00
+Notice of Violations                                                                                   1              0               0.28
+Letters of Warning                                                                                    11              2               2.69
+                                  Total Penalty Actions                                               12              2               2.97
+* NOTE: Values represent all cases within the HSC jurisdiction during the period. Significant cases are detailed in the narrativ e.
+
+* * NOTE: Values represent an av erage month ov er a 36 month period for the specified category of information.
+
+=== PAGE 8 ===
+                     SIGNIFICANT PORT SAFETY AND SECURITY CASES (MAR 2019)
+                                       MARINE CASUALTIES
+Loss of propulsion (25MAR19): A foreign flag container vessel experienced a fuel oil leak which resulted in the vessel's crew
+securing the main engines while approaching the San Francisco Pilot Station. The causative factor was determined to be an
+expired "O" ring on the fuel line. The vessel's crew effected permanent repairs. Class and Coast Guard attended the vessel
+and witnessed successful repair and satisfactory operation of the vessel's propulsion system. Coast Guard received and
+reviewed the Class Report. Case closed.
+Loss of propulsion (30MAR19): While south of the Golden Gate Bridge, a foreign flag bulk freight vessel's main engine
+overheated due to a deficient low temperature control valve, and the crew secured the vessel's main engines and auxiliary
+generators as a result. It was determined that the low temperature control valve was stuck which caused the rise in
+temperature. The vessel's crew effected permanent repairs. Class and Coast Guard attended the vessel and witnessed
+successful repair and satisfactory operation of the vessel's propulsion system. Coast Guard received and reviewed the Class
+Report. Case closed.
+                                               NAVIGATIONAL SAFETY
+Letter of Deviation, S-Band Radar (06MAR19): Vessel was issued an inbound LOD due to an inoperable S-band radar. A
+technician attended the vessel while at anchorage and effected repairs. Coast Guard reviewed and approved final report.
+Case closed.
+                          SIGNIFICANT INCIDENT MANAGEMENT DIVISION CASES
+Letter of Warning (22MAR19): A recreational vessel sank south of Capitola, CA and was sheening. The owner of the vessel was
+unable to secure funding for the removal of fuel and the Coast Guard federally assumed responsibility for the vessel. A
+salvage company was hired to remove the fuel, HAZMAT, and batteries. The vessel was then turned over to NOAA to be
+removed as marine debris. Case closed.
+Letters of Warning (02MAR19-28MAR19): 10 Letters of Warning were issued to recreational vessels that had sheened while
+tied up at their respective marinas. The total amount of product discharged in each case was 1-2 gallons and the product
+dissipated naturally. Cases closed.
+
+=== PAGE 9 ===
+                                      Harbor Safety Committee
+                                   Of the San Francisco Bay Region
+
+                                           Report of the
+                        U.S. Army Corps of Engineers, San Francisco District
+                                          April 11, 2019
+
+
+
+1. CORPS O&M DREDGING PROGRAM
+The following report covers the planned FY 2019 dredging program for San Francisco Bay. While this
+program is subject to change based on a number of variables, it is based on actual FY 19 appropriations
+including the FY 2019 Work Plan. Please refer to the Local Notice to Mariners for details of dredge
+operations.
+
+FY 2019 DREDGING
+
+  a. SF Main Ship Channel – FY 19 dredging is being planned with expected work originally forecast
+     to be completed in June by Essayons. Maintenance and repairs have required Essayons to remain in
+     dry-dock for longer than anticipated. Current scheduling uncertain.
+
+  b. Richmond Inner Harbor – FY19 planning for the Richmond Inner is underway with expected
+     award in May of 2019. Dredging anticipated to commence mid-June.
+
+  c. Richmond Outer Harbor (and Richmond Long Wharf) –In alignment with last year’s proposal
+     to alternate Hopper dredging between Pinole Shoals and Richmond Outer, dredging for Richmond
+     Outer dredging was conducted with the Essayons and completed in November 2018. Richmond
+     Outer is expected to be deferred in FY19.
+
+  d. Oakland Harbor –The FY 19 Dredging contract is being accelerated to allow for additional
+     placement time. Award is being planned for mid-May. Target start date is June 1 pending final
+     Biological Opinion issuance from USFWS.
+
+  e. Redwood City Harbor – The 2019 dredging contract is being planned for award in late May. In
+     partnership with the Coastal Conservancy placement at a beneficial reuse site is being evaluated.
+     Confirmatory sediment testing and analysis for suitability of planned placement location is ongoing.
+     District Engineer has authority to enter into a Memorandum of Agreement with Coastal
+     Conservancy to use cost-share funds for placement at a beneficial reuse site.
+
+  f.   San Pablo Bay (Pinole Shoal) –In alignment with last year’s proposal to alternate Gov’t Hopper
+       dredging Pinole will be dredged in 2019. Action is planned for June.
+
+  g. Suisun Bay Channel (and New York Slough) – 2019 Clamshell award is being planned for July.
+
+=== PAGE 10 ===
+2. DEBRIS REMOVAL – Debris removal for March 2019 was 84.5 tons. Dillard: 29.5 tons,
+including 1 abandoned vessel; Raccoon: 40 tons; other boats: 15 tons, including 5 abandoned
+vessels. Average for March from 2009 to 2018 is 78.3 tons (Range: 11-231.5 tons).
+
+
+BASEYARD DEBRIS COLLECTION TOTALS:
+
+
+  MONTH            RACCOON        DILLARD         MISC          TOTAL
+
+ 2019                 TONS          TONS          TONS           TONS
+
+ JAN                      55          0             78            133
+
+ FEB                      40          0             50            90
+
+ MAR                      40         29.5           15            84.5
+
+ APR                      0           0              0             0
+
+ MAY                      0           0              0             0
+
+ JUN                      0           0              0             0
+
+ JUL                      0           0              0             0
+
+ AUG                      0           0              0             0
+
+ SEP                      0           0              0             0
+
+ OCT                      0           0              0             0
+
+ NOV                      0           0              0             0
+
+ DEC                      0           0              0             0
+
+
+
+                                                             YR TOTAL
+
+                                                                 307.5
+
+
+3. UNDERWAY OR UPCOMING HARBOR IMPROVEMENTS
+
+        None to report.
+
+
+4. EMERGENCY (URGENT & COMPELLING) DREDGING
+
+        None to report.
+
+=== PAGE 11 ===
+5. OTHER WORK
+San Francisco Bay to Stockton – The study is now being conducted by the Wilmington District to more
+efficiently match the study with available resources. The Tentatively Selected Plan (TSP) milestone for
+Phase I (Western Reach) of the project was held on 29 June 2016 with a recommended plan to deepen the
+Phase I reach of the project from a depth of -35 feet to -38 feet MLLW. The Draft report is being
+scheduled for public release in April of 2019.
+
+HYDROGRAPHIC SURVEY UPDATE
+
+Address of Corps’ web site for completed hydrographic surveys:
+
+http://www.spn.usace.army.mil/Missions/Surveys,StudiesStrategy/HydroSurvey.aspx
+
+
+The following surveys are posted:
+
+Alameda Point Navigation Chanel: Condition survey of May 23, 2018.
+Berkeley Marina (Entrance Channel): Condition survey of July 9, 2018.
+Islais Creek Channel: Condition survey of July 17, 2018.
+Larkspur Ferry Channel: Condition survey of July 9, 2018.
+Main Ship Channel: Condition survey of April 5, 2018.
+Mare Island Strait: Condition survey of July 10, 2018.
+Marinship Channel (Richardson Bay): Condition survey of December 7, 2017.
+Napa River: Condition survey of May 9-10, 2018.
+Northship Channel: Condition survey of June 29, 2018.
+Oakland Inner Harbor: Condition survey of March 19, 2019.
+Oakland Outer Harbor: Condition survey of March 18, 2019.
+Petaluma River (Across-the-Flats): Condition survey of December 19, 2017.
+Petaluma River (Main Channel): Condition survey of December 12-13, 2017.
+Petaluma River (Extended Channel): Condition survey of March 19-26, 2018.
+Pinole Shoal Channel: Condition survey of February 6-7, 12 & 21, 2019.
+Redwood City Harbor: Condition survey of March 19, 2019.
+Richmond Inner Harbor: Condition survey of February 26, 2019.
+Richmond Inner Harbor (Santa Fe Channel): Condition survey of December 20, 2016.
+Richmond Outer Harbor (Longwharf): Condition survey of February 28, 2019.
+Richmond Outer Harbor (Southampton Shoal): Condition survey of March 14, 2019.
+Sacramento River Deep Water Ship Channel: Condition survey of January 16-21, 2019.
+San Bruno Shoal: Condition survey of July 11, 2018.
+San Leandro Marina (and Channel): Condition survey of March 30 and April 1, 2015.
+San Rafael (Across-the-Flats): Condition survey of September 24, 2018.
+San Rafael (Creek): Condition survey of September 24, 2018.
+Stockton Ship Channel: Condition survey of January 26-30, 2019.
+Suisun Bay Channel: Condition survey of March 7, 2019.
+Suisun Bay Channel (Bullshead Reach): Condition survey of March 7, 2019.
+Suisun Bay Channel (New York Slough): Condition survey of March 4, 2019.
+
+=== PAGE 12 ===
+Disposal Site Condition Surveys:
+
+SF-08 (Main Ship Channel Disposal Site): Condition survey of October 31, 2018.
+SF-09 (Carquinez): Condition survey of December 28, 2018.
+SF-10 (San Pablo Bay): Condition survey of December 28, 2018.
+SF-11 (Alcatraz Island): Condition survey of February 5, 2019.
+SF-16 (Suisun Bay Disposal Site): Condition survey of July 3, 2018.
+SF-17 (Ocean Beach Disposal Site): Condition survey of November 7, 2018.
+
+
+Requested Surveys:
+
+Pre/Post-dredge and condition surveys are scheduled to occur throughout the year for all of San Francisco
+District’s in-bay projects which are planned to be dredged in FY19.
+
+
+NEW WEB ADDRESS – USACE WORK PLAN:
+
+http://www.usace.army.mil/Missions/Civil-Works/Budget/
+
+=== PAGE 13 ===
+                                           O&M DREDGING PLAN FOR FY19*
+                                                                  11-Apr-19
+                                     Bid Opening     MAR APR      MAY    JUN   JUL   AUG    SEP   OCT    NOV DEC     Estimated      Planned
+               Project               Award Date                                                         FY 2020          CY      Placement Site
+                                                                                                                                     OBDS/
+SF Main Ship Channel                     N/A                                                                          350kcy          SF-8
+Pinole Shoal                             N/A                                                                          300kcy     SF-11/SF-10
+                                                                                                                                 DODS/upland
+Richmond Inner Harbor               24 Apr/8 May                                                                      350kcy      least cost
+Redwood City Harbor                16 May/28 May                                                                      300kcy        SF-11
+                                                                                                                                 DODS/upland
+Oakland Harbor                      2 May/15 May                                                                      750kcy      least cost
+Combined Sac/San Joaquin           13 May/31 May                                                                      350kcy     Various Upland
+Suisun Bay Channel                  26 Jun/10 Jul                                                                     175kcy         SF-16
+
+
+
+
+                                  Ongoing Contracts                                                                 Environmental Window
+                                  New SPN Contract including Mobilization
+                                  West Coast Hopper Contract                               Bid Opening              Contract Award
+                                  Government Dredge
+
+* Program execution is based on the FY19 President's Budget, Workplan and Federal Standard plan for each project.
+
+=== PAGE 14 ===
+         San Francisco Clearinghouse Report
+                             April 11, 2019
+
+In March the clearinghouse did not contact OSPR regarding any possible
+escort violations.
+
+In March the clearinghouse did not receive any notifications of vessels
+arriving at the Pilot Station without escort paperwork.
+
+The clearinghouse has not contacted OSPR in 2019 regarding possible escort
+violations. The clearinghouse contacted OSPR 1 time in 2018 about a
+possible escort violation. The clearinghouse did not contact OSPR in 2017
+about possible escort violations. The clearinghouse contacted OSPR 1 time
+in 2016 about a possible escort violation. The clearinghouse contacted OSPR
+3 times in 2015 about possible escort violations. The clearinghouse
+contacted OSPR 5 times regarding possible escort violations in 2014. The
+clearinghouse contacted OSPR 1 time in 2013. The clearinghouse contacted
+OSPR 3 times in 2012 regarding possible escort violations, 3 times in 2011,
+6 times in 2010, 8 time 2009; 4 times 2008; 9 times in 2007; 9 times in
+2006; 16 times in 2005; 24 times in 2004; twice in 2003; twice in 2002; 6
+times in 2001; 5 times in 2000.
+
+In March there were 109 tank vessel arrivals; 20 ATBs, 9 Chemical Tankers,
+23 Chemical/Oil Tankers, 26 Crude Oil Tankers, 1 LPG, 18 Product
+Tankers, and 12 Tugs with Barges.
+
+In March there were 274 total vessel arrivals.
+
+=== PAGE 15 ===
+             San Francisco Bay Clearinghouse Report For March 2019
+
+                                              San Francisco Bay Region Totals
+                                                                                                                    2019                             2018
+                                              Tanker arrivals to San Francisco Bay                                    77                               69
+                                              ATB arrivals                                                            20                               15
+                                              Barge arrivals to San Francisco Bay                                     12                               15
+                                              Total Tanker and Barge Arrivals                                        109                               99
+
+                                              Tank ship movements & escorted barge movements                         360                             311
+                                                Tank ship movements                                                  179       49.72%                167     53.70%
+                                                  Escorted tank ship movements                                       142       39.44%                123     39.55%
+                                                  Unescorted tank ship movements                                      37       10.28%                 44     14.15%
+                                                Tank barge movements                                                 181       50.28%                144     46.30%
+                                                  Escorted tank barge movements                                       19        5.28%                 17      5.47%
+                                                   Unescorted tank barge movements                                   162       45.00%                127     40.84%
+                                              Percentages above are percent of total tank ship movements & escorted barge movements for each item.
+
+                                              Escorts reported to OSPR                                                  0                              0
+
+       Movements by Zone                       Zone 1           %        Zone 2           %        Zone 4          %        Zone 6             %            Total      %
+Total movements                                       215                       354                         0                     141                          710
+
+Unescorted movements                                  116      53.95%           194       54.80%            0      0.00%           78          55.32%          388    54.65%
+  Tank ships                                           98      45.58%           158       44.63%            0      0.00%           71          50.35%          327    46.06%
+  Tank barges                                          18       8.37%            36       10.17%            0      0.00%            7           4.96%           61     8.59%
+
+Escorted movements                                     99      46.05%           160       45.20%            0      0.00%           63          44.68%          322    45.35%
+  Tank ships                                           94      43.72%           141       39.83%            0      0.00%           56          39.72%          291    40.99%
+  Tank barges                                           5       2.33%            19        5.37%            0      0.00%            7           4.96%           31     4.37%
+Notes:
+1. Information is only noted for zones where escorts are required.
+2. All percentages are percent of total movements for the zone.
+3. Every movement is counted in each zone transited during the movement.
+4. Total movements is the total of all unescorted movements and all escorted movements.
+
+=== PAGE 16 ===
+                     San Francisco Bay Clearinghouse Report For 2019
+                                              San Francisco Bay Region Totals
+                                                                                                                    2019                      2018
+                                              Tanker arrivals to San Francisco Bay                                   219                       787
+                                              ATB arrivals                                                            51                       123
+                                              Barge arrivals to San Francisco Bay                                     35                       143
+                                              Total Tanker and Barge Arrivals                                        254                     1,053
+
+                                              Tank ship movements & escorted barge movements                       1,002                     3,398
+                                                Tank ship movements                                                  530       52.89%        1,853        54.53%
+                                                  Escorted tank ship movements                                       422       42.12%        1,458        42.91%
+                                                  Unescorted tank ship movements                                     108       10.78%          395        11.62%
+                                                Tank barge movements                                                 472       47.11%        1,545        45.47%
+                                                  Escorted tank barge movements                                       53        5.29%          227         6.68%
+                                                   Unescorted tank barge movements                                   419       41.82%        1,318        38.79%
+                                              Percentages above are percent of total tank ship movements & escorted barge movements for each item.
+
+                                              Escorts reported to OSPR                                                  0                            0
+
+       Movements by Zone                       Zone 1           %        Zone 2           %        Zone 4          %        Zone 6           %           Total      %
+Total movements                                      604                       983                         0                       430                    2,017
+
+Unescorted movements                                 315      52.15%           518        52.70%           0       0.00%           210     48.84%         1,043    51.71%
+  Tank ships                                         260      43.05%           411        41.81%           0       0.00%           190     44.19%           861    42.69%
+  Tank barges                                         55       9.11%           107        10.89%           0       0.00%            20      4.65%           182     9.02%
+
+Escorted movements                                   289      47.85%           465        47.30%           0       0.00%           220     51.16%           974    48.29%
+  Tank ships                                         275      45.53%           415        42.22%           0       0.00%           197     45.81%           887    43.98%
+  Tank barges                                         14       2.32%            50         5.09%           0       0.00%            23      5.35%            87     4.31%
+Notes:
+1. Information is only noted for zones where escorts are required.
+2. All percentages are percent of total movements for the zone.
+3. Every movement is counted in each zone transited during the movement.
+4. Total movements is the total of all unescorted movements and all escorted movements.
+
+=== PAGE 17 ===
+                                  STATE OF CALIFORNIA
+                            THE NATURAL RESOURCES AGENCY
+
+                                          April 10, 2019
+
+
+                                    ANNOUNCEMENT FOR:
+
+         Harbor Safety Committee of the San Francisco Bay Region Membership
+
+The Office of Spill Prevention and Response (OSPR), is accepting applications for
+membership on the Harbor Safety Committee of the San Francisco Bay Region. The OSPR is
+seeking applicants for the following positions:
+
+                    Representative of Barge Operators (Primary Member)
+                    Representative of Barge Operators (Alternate Member)
+                    Representative of Ferry Operators (Alternate Member)
+                    Representative of Tug Operators (Alternate Member)
+              Representative of Dry Cargo Vessel Operators (1) (Primary Member)
+              Representative of Dry Cargo Vessel Operators (2) (Primary Member)
+              Representative of Non-Profit Environmental Org. (Primary Member)
+
+
+Qualified individuals who reside in the San Francisco Bay area are encouraged to apply. A
+Harbor Safety Committee application can be obtained at the following internet site:
+
+https://www.wildlife.ca.gov/OSPR/Marine-Safety/Harbor-Safety/Harbor-Safety-Application
+
+Please follow the instructions for e-mailing an electronic application along with a current
+resume as indicated in the online application. All applications must be received by
+May 25, 2019. The OSPR intends to appoint the new members in June 2019.
+
+If you have questions regarding the requirements for a position, or the application process,
+please contact Mr. Michael Zamora at e-mail address michael.zamora@wildlife.ca.gov, or by
+telephone at [removed: contact detail].
+
+
+
+
+                      Conserving California’s Wildlife Since 1870
+
+=== PAGE 18 ===
+            CALIFORNIA STATE LANDS COMMISSION
+
+          HARBOR SAFETY COMMITTEE MONTHLY REPORT - MARCH COMPARISON
+VESSEL TRANSFERS
+                              Total Transfers                Total Vessels                Total Transfers
+                                                             Monitored                    Percentage
+
+MARCH 1 - 31, 2018                  237                         79                         33.33
+
+MARCH 1 - 31, 2019                  230                         78                         33.91
+
+
+CRUDE OIL / PRODUCT TOTALS
+
+                              Crude Oil ( D )     Crude Oil ( L )       Overall Product ( D )       Overall Product ( L )    GRAND TOTAL
+
+MARCH 1 - 31, 2018               16,249,488                                  20,294,285               7,907,033                   28,201,318
+
+MARCH 1 - 31, 2019               14,588,000                                  19,842,190               9,057,145                   28,899,335
+
+
+OIL SPILL TOTAL
+                                                TERMINAL                     VESSEL                     Total                  Gallons Spilled
+MARCH 1 - 31, 2018                                     0                        0                         0                           0
+
+MARCH 1 - 31, 2019                                       1                       0                          1                  Other - 1 Gallon
+
+
+Disclaimer:
+Please understand that the data is provided to the California State Lands Commission from a variety of sources;
+the Commission cannot guarantee the validity of the data provided to it.
+
+
+                                                                                                                        Generated by: MRA 5/6/2019
+                                                                                                                                        CSLC NCFO
+
+=== PAGE 19 ===
+Central & Northern California Ocean Observing System
+Ocean information to underpin decisions
+Henry Ruhl and the CeNCOOS Community
+
+=== PAGE 20 ===
+Human Dimensions
+
+=== PAGE 21 ===
+Global Ocean Observing System
+•   text
+
+=== PAGE 22 ===
+U.S. IOOS: Program Overview
+Partnership effort that leverages dispersed national investments to deliver
+ocean, coastal and Great Lakes data relevant to decision-makers.
+Global Component
+– US contribution to Global Ocean
+  Observing System (GOOS)
+– 1 of 15 Regional Alliances of GOOS
+
+
+National Component
+– 17 Federal agencies
+
+
+
+
+Regional Component
+– 11 Regional Associations
+    – Stakeholder driven
+    – Academia, state/local/tribal
+      government, private industry
+
+=== PAGE 23 ===
+U.S. IOOS: Program Overview
+  Authorizing legislation
+  Integrated Coastal Ocean Observing System (ICOOS) Act (P.L. No
+    111-11, March 2009)
+
+
+  Mission Areas
+ • Predicting Weather & Climate
+   variability
+ • Safe and Efficient Transportation
+   and Commerce                        12
+
+
+
+ • Preparedness and Risk
+   Reduction for Coastal
+   Communities
+ • Healthy ecosystems and water
+   quality
+
+ Supporting Decisions Everyday
+
+=== PAGE 24 ===
+IOOS: Advancing Communities
+
+HF Radar:
+
+Gliders: 10%
+
+)
+
+Wave Measurements:
+
+Biological Data
+and Biological Variables:
+
+©BIS
+
+peoenAnoney we Hid
+
+Marine Biodiversity
+Observation Network (MBON):
+
+tae
+
+© IOOS | eves ow tHE ocean
+
+=== PAGE 25 ===
+IOOS regional and national approach
+
+Stakeholder
+outreach
+
+Information products Observations
+
+ny! ethTag
+
+Y ais y ? pa OF
+
+ay ey = ~f' 2-@
+
+WMO = G Ose ey
+Global C Pret CO)
+
+Telecommunication _— Bae 3
+
+System (GTS)
+
+ea a | R
+
+© IOOS | eves on tHe ocean
+
+=== PAGE 26 ===
+                             CeNCOOS
+Vision Statement
+CeNCOOS will be a leader within U.S. IOOS®, and be
+recognized and relied upon regionally and nationally as a
+trusted source of data, information, and expertise to inform
+wise use of the ocean off central and northern California.
+
+Mission Statement
+CeNCOOS is a collaborative that enables sustained and
+coordinated measurements, model nowcasts and forecasts,                    US Animal
+and integrated products to inform decisions about our                      Telemetry
+regional ocean.                                                             Network
+
+
+Teams
+4(5) Program Office Staff
+60 affiliate organizations     Alex Harper   Patrick Daniel               Megan McKinzie
+                                                              Fred Bahr
+Dozens of collaborators
+
+=== PAGE 27 ===
+                CeNCOOS
+
+
+
+
+Continuity for core operations and products
+Synchronising among stakeholders and contributors
+Evolving observing capability through demonstration
+Communication dialogue, dissemination and outreach
+
+
+
+                  And many more…
+
+=== PAGE 28 ===
+CeNCOOS Systems
+       CeNCOOS supports:
+       -26 HFR systems (surface currents)
+       -15 shore stations/moorings (water properties)
+       -4 models
+       -2 profiling gliders
+       -1 data portal
+       -Loads of integrated data
+
+=== PAGE 29 ===
+@ Legend
+é |
+
+Pet Mima
+
+a
+
+Palleio
+
+et
+a %
+
+o am
+
+a. ics
+
+Q Find Data
+
+https://data.cencoos
+
+
+=== PAGE 30 ===
+’
+
+Winds: Speed and Direction
+
+Martingr AMORCO Fier, CA (9415102)
+
+https://data.cencoos.or
+
+=== PAGE 31 ===
+                                  Modeling
+WCOFS - West Coast Ocean Forecast System (Kurapov)
+• Regional Ocean Modeling System (ROMS)
+• 2 km and 4 km horizontal resolutions
+• In development and testing phase at NOAA National
+  Ocean Service
+• NRT 4D-Var data-assimilative system started Jul 4, 2018
+  (4km)
+• Daily operation with 3-7 day forecasts
+
+California Harmful Algae Risk Mapping (C-HARM)
+• Particulate DA and pseudo-nitzschia probabilities
+
+CeNCOOS funded Models continue to be served.
+• West Coast ROMS (Edwards)
+• California ROMS (Chao)
+• Coupled Ocean/Atmosphere Mesoscale Prediction
+  System (Doyle)
+
+Bay Currents App in (re)development
+New particle/plume tracking capabilities in development
+
+=== PAGE 32 ===
+SETTINGS
+
+@ 25-hr Average © Hourly
+
+Station Placemarks
+
+Go-gle
+
+26 radar systems give near complete coverage
+along California coast, >60 sites in CA
+
+taster manne | US.NAVAL
+LABORATORY ESEARC
+
+LABORATORY
+
+=== PAGE 33 ===
+ie
+
+7
+ey Richmond
+
+yy
+ca
+POINT
+RICHMON.
+~ 7
+“*<o
+-<< we
+
+5 eee I | a of
+een ttt )
+ae Pe tas
+. eX k
+
+ze we a eS te
+Seu +t oir
+*% TREASURE
+\ >" NN y \y s EGRET ae | 1 t ISLAND © iy a
+cae eC SENNA
+ra lcs < : x ; A ‘ . i
+Groce 3 oti ine Arts ® * NORTH he + »? ; a
+| SONNY FE B45 see
+sores. 1 god ak s = DISTRICT
+VV VY YB Sisem 3 ‘
+; @..,- San Francisco
+eougue Golden va< > Tae 5” : :
+. . . . a ~rszGale ePark? : 2.
+
+=== PAGE 34 ===
+Date range
+
+onaniusteon
+
+Autharity
+
+D EHV HTLNTyOGAHNENY At terete vt OC RY wmv PTH A) My Sea Water Temperature
+
++ |i i ali i =
+
+ohle
+
+Lacaben
+
+UT
+
+" liane
+
+Wi
+
+Distance alongtrack (krn)
+Aragonite Saturation
+
+Aragonite Saturation. N.B This is an
+EXPERIMENTAL product; use with
+CAUTION. Created using Alin et. al.
+
+JGR 2012
+
+1292019
+
+o-2 Nw F
+
+=== PAGE 35 ===
+CeNCOOS
+
+@ Moss Landing Marine Laboratories (MUML
+
+Water Temperature
+
+= Faas aa ea
+
+A _ pa
+bate ap Lan Ls EN Vs Wo v—
+
+6
+Ou
+
+isn eerie Safinity
+Temporal Coverage Sep i. 2 Feb 2 2ots rasa erst —— —— = ae
+actorn
+Web ste c
+Metadate c
+ua
+wMo
+Affi
+O Mees Lancing Stare Laboratories (MLM) | CE sorce ns
+
+e c
+
+
+=== PAGE 36 ===
+     Specialized Products – Pinole Shoal
+Improve Tide Height Monitoring and Prediction
+• Pinole Shoal is of interest to maritime traffic through
+  San Pablo Bay.
+• The particular are of focus is 5 nm long and between
+  buoy 7 and 8 to light 15.
+• Potentially install a tide gauge and integrate with
+  model tools to help better forecast the water level for
+  the transit.
+• CeNCOOS and Harbor Safety Committee connections
+  helping to facilitate identify challenge and scope
+  solutions
+• Could improve confidence in safety margins for loading
+  via ‘Digital dredging’ with substantial economic value
+
+=== PAGE 37 ===
+ate range
+
+Coet rege
+
+Points
+
+Authority
+
+— ©
+’
+'
+
+Coser pateme Vieualiee
+
+New ATN Portal coming very soon!
+
+
+=== PAGE 38 ===
+https://youtu.be/w6zMKhy_F74
+
+Frequency (Hz)
+
+Frequency (Hz)
+
+}Oceah, Acoustics
+
+Live feed from MARS cabled observatory
+Machine learning classifiers being implemented
+
+September 2018
+te 2,314, 5, 6,7, 8, 9 10,14,12,13,14,15,16,17,18,19,20,21 ,22,23,24,25,26,27,28,29,30
+
+012 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 hour (PDT)
+
+10°
+
+-100
+
+-110
+
+-120
+130
+-140
+-150
+
+ee eae EI ho eae :
+
+1 eR eto Si NG's
+40' = Ai caesd tnahiidialaat
+E
+
+07 08 09 10,114,12,13 14, 15,16, 17,1819, 20,21 22, 23, 00,01, 02,03 04 05, 06 , hour (UTC)
+
+Spectrum Level (dB re V?/Hz)
+
+=== PAGE 39 ===
+Summary
+
+  • Realizing the power of ‘big data’ for
+    ocean safety, economy and stewardship
+
+  • Connecting local and regional internets to
+    national and global coordination.
+
+=== PAGE 40 ===
+Acknowledgements: P Daniel, A Harper, F Bahr, M McKinzie, J
+     Ryan, D Cline & CeNCOOS Members
+
+[removed: contact detail]
+www.cencoos.org
+
+=== PAGE 41 ===
+Drone Delivery Pilot Presentation
+Port of Oakland
+CODE42 Air
+
+Michael Bender
+Henk Goosen
+
+COD=42
+
+=== PAGE 42 ===
+Agenda
+●   Who we are
+●   What we do
+●   Value proposition to the Port of Oakland and commercial ship operators
+●   Pilot program details
+●   Regulatory and Safety
+●   Airbus / Wilhelmsen Ships Agency Deployment in Singapore
+●   Open questions
+Thank you for giving us the opportunity to talk to you about our
+pilot today. We are looking forward to starting a dialogue with
+experts in the commercial maritime field.
+
+=== PAGE 43 ===
+CODE42 Air: Who we are
+Henk Goosen - CEO
+   [removed: contact detail]
+
+Mike Bender - Senior Architect
+    [removed: contact detail]
+
+Team: Engineers, scientists, pilots, regulatory representatives, distributed around
+the globe. We pull in additional team members on an as-needed basis for pilot
+programs.
+
+=== PAGE 44 ===
+What we propose to do
+Mission: Create a small package delivery service between a land-based port
+facility and anchored commercial ships using UAVs (drones). The UAV operation
+is highly automated and does not require flying skills from operators.
+
+=== PAGE 45 ===
+Value proposition
+Value Proposition: Using UAVs to deliver small packages between a land facility
+such as the Port of Oakland and a commercial ship increases the safety and
+decreases the cost of such operations; estimates are:
+
+●   10x cheaper than a traditional tender for a small delivery
+●   Much safer than sending humans out on a tender
+
+A UAV can be dispatched on-demand by operators rather than waiting for a tender
+and crew to be available.
+
+=== PAGE 46 ===
+Pilot Program Details
+This pilot is a step towards offering package delivery as a commercial service.
+
+The service is envisioned to operate on an on-demand basis:
+
+     ●   Both the Port side and the ship side operators can request a vehicle
+         using an app on a mobile device.
+     ●   Operators are not required to be skilled UAV pilots.
+     ●   Initially we plan for only one UAV to be in the air at any time.
+
+Average flight distance 5 miles (between Port and ship).
+
+Maximum payload is 2 kg for the initial phase of the pilot.
+
+=== PAGE 47 ===
+Initial Vehicles for Pilot Program
+Initially we plan to fly multi-rotor vehicles (DJI M600 Pro / Inspired Flight IF750):
+
+●   Max vehicle speed: 40 MPH
+●   Max flight time: 20 minutes @ 5 kg payload
+●   Max payload: 5 kg (avionics plus package to be delivered)
+
+=== PAGE 48 ===
+Pilot Program at Port of Oakland
+Proposed flight areas       ●   Flight altitudes below 400 feet (or as
+                                specified in our COA from the FAA).
+                            ●   Flying up the Estuary / across
+                                Alameda.
+                            ●   No operations over or north of the Bay
+                                Bridge or near YBI.
+                            ●   No operations over or near San
+                                Francisco.
+
+=== PAGE 49 ===
+Indicative timeline
+(subject to change)
+
+
+
+
+    FAA approval               Test flights
+                                                  Delivery workflow
+                               between                                    Delivery pilot
+    Stakeholder agreement                         and system testing
+                               land and ship
+
+
+Start                       3 mo               6 mo                    9 mo
+
+=== PAGE 50 ===
+Pilot Program Regulatory
+A key component of our pilot program and eventual commercial operations is the
+requirement to obtain FAA approval to operate in the airspace we want to fly in,
+and to do so in a safe manner to minimize, to the extent possible, risk to human
+life, other aircraft and property.
+
+We are talking to the Northern Plains UAS Test Site, a public agency authorized by
+the FAA to work with us to review our operations, train our team and obtain
+approvals from all required agencies to allow our pilot program to proceed.
+
+FAA authorization is called a COA (Certificate of Authorization).
+
+=== PAGE 51 ===
+Pilot Program Safety
+Vehicles we fly have the following safety systems:
+
+     ●   Flight control redundancy
+          ○   Redundant autopilots.
+          ○   Ability to be manually controlled from multiple ground stations.
+     ●   Automatic emergency landing
+          ○   Vehicle automatically lands at a pre-programmed site in case of non-critical failure.
+     ●   Ballistic parachute
+          ○   Vehicle is equipped with a parachute that automatically deploys in the event of a system
+              failure and safely brings the vehicle down to the ground.
+
+=== PAGE 52 ===
+Pilot Program Visual Observers
+In order to maintain a safe flying environment, we use VOs (human visual
+observers) stationed on land to monitor every flight.
+
+●   Vehicles will always be in visual range of a VO.
+●   VOs will be in radio contact with each other and with the master control
+    operator that is based on land at the Port.
+●   The function of a VO is to monitor the flight and guide the master control
+    operator to take over manual control of the vehicle and land it safely.
+
+=== PAGE 53 ===
+Airbus Skyways Deployment in Singapore
+Airbus is partnering with the Port of Singapore and Wilhelmsen Ships Agency to
+trial shore to ship package delivery using UAVs.
+
+World Maritime News: WSS and Airbus Shore-to-Ship Drone Delivery Trials
+
+=== PAGE 54 ===
+Open Questions
+●   What aspects of the operation will the Port, Coast Guard and commercial ship
+    operators be concerned with?
+●   Labor issues - goal is to make people more efficient, what are the unionized
+    labor issues that need to be addressed?
+●   Is it common for commercial ships to have a helicopter landing area?
+●   What is the frequency of tender service today to move small packages
+    between the Port and the ship? (i.e. number of service trips per day, etc…)
+●   Any issues with US Customs when doing package transfers between the Port
+    and a ship?
+
+=== PAGE 55 ===
+Q&A
+
+(open discussion)
+
+COD=42
+
+=== PAGE 56 ===
+, ‘Hayy Seafarers mean Safe Harbors and Seas!
+
+INTERNATIONAL MARITIME CENTER
+HAKBOR SAFETY COMMITTEE MEETING
+
+1/19
+
+
+=== PAGE 57 ===
+  IMC
+  Create Recognition and Appreciation for
+  the contributions and work efforts of
+  International Seafarers and the Shipping
+  Industry to the Bay Area and to
+  California State economy and lifestyle.
+(Sea Blindness- the Maritime Industry- the best kept secret!)
+
+=== PAGE 58 ===
+HOSPITALITY TO THE SEAFARER
+
+=== PAGE 59 ===
+HELPING SEAFARERS FEEL SAFE
+
+
+
+
+                AND
+               WORK
+               SAFE!!
+
+=== PAGE 60 ===
+              2018 ACTIVITIES
+ACTIVITY                           2018 Metric
+Ship Visits                              353
+Ships Served                             824
+Seafarers Transported                    3481
+Seafarers who came to the center         1549
+Visitors who came to the center          1087
+Total Crew Population Serviced           6528
+Crew members counselled                  939
+Attended worship or services             1730
+Christmas Gifts to Seafarers             1514
+
+=== PAGE 61 ===
+• Resurfaced Pool Table
+• New Ping Pong Table
+• New Freezer and Drink
+Refrigerator
+• CISM Training
+• MLC Training
+• Pacific Sail and Power
+Boat Show
+• Speaking
+Engagements
+• Nautical
+Institute/CAMM at
+CMA                        2018 ACTIVITIES
+• Swedish Pancake
+Breakfast (4/27)
+• National Maritime Day
+
+=== PAGE 62 ===
+TIONAL MARITIME DAY
+
+This Year’s Theme:
+Empowering Women in the
+Maritime Community
+
+Unveiling: Mariner Memorial
+Sculpture- Sea Remembrance
+
+Special Guest Speakers,
+i oe Wreath Laying, Coffee/Pastries,
+International Maritime Center Networking...
+
+th
+Sy 4001 7 Street Join the fun and
+S Port View Park Salute the Maritime Industry!
+GS
+9 :
+
+~. Port of Oakland
+
+[removed: contact detail]
+RSVP call or email.
+
+[removed: contact detail] |
+
+
+=== PAGE 63 ===
+SEA REMEMBRANCE
+
+=== PAGE 64 ===
+            QUESTIONS?
+Happy Seafarers mean Safe Harbors and Seas!
+
+=== PAGE 65 ===
+CDIP:
+Measuring and Modeling California’s Waves
+
+
+
+
+                                                        James Behrens, Ph.D.
+Meeting of the Harbor Safety Committee                     Program Manager
+of the San Francisco Bay Region            Coastal Data Information Program
+                                         Scripps Institution of Oceanography
+April 11, 2019                                                   UC San Diego
+
+=== PAGE 66 ===
+COASTAL DATA INFORMATION PROGRAM
+
+
+    The Coastal Data Information Program
+    measures, analyzes,
+    archives and disseminates
+    coastal environment data
+    for use by coastal engineers, planners,
+    managers, scientists and mariners.
+
+=== PAGE 67 ===
+Waverider buoys
+• Wave Energy Spectrum
+• Directional Spectrum
+• XYZ (E,N,V) Displacements
+• Sea Surface Temperature
+• Sea Surface Currents
+• Air Temperature
+
+=== PAGE 68 ===
+COASTAL DATA INFORMATION PROGRAM
+
+   • Established 1975
+   • ~ 70 wave stations worldwide, 24 in California
+   • 15-person CDIP Waves operations team
+   • Major Fuding from:
+      • US Army Corps or Engineers
+      • California State Parks Division of Boating and Waterways
+      • Navy
+   • Partners:
+      • NOAA IOOS
+      • DOE National Renewable Energy Laboratory
+      • NASA
+      • Industry
+
+=== PAGE 69 ===
+aoe (@) Cook inlet
+236-Kodiak (e)
+
+166 - Ocean Station Papa
+
+‘
+205-Betton:
+Island
+Ketchikan
+
+MARSHALL
+ISLANDS
+
+163-Kalo, Majuro
+
+Northern
+Mariana
+Islands
+
+197-Tanapag,
+Saipan
+
+(*) 196-Ritidian Point
+
+Ont
+
+(2202 - Hanalei, Kauai
+
+aa)
+és
+
+106 - Waimea Bay
+
+* ) ~198 - Kaneohe Bay
+Sere 098 - Mokapu Point
+187 - Pauwela, Ma
+eu
+
+165- Barbers Point (7-55,
+
+233- Pearl Harbor Envance
+
+036 - Grays Harbor“
+
+162 Clatsop Spit
+5
+
+(+
+179 - Astoria Canyon Oa
+
+q
+f
+j
+139 - Umpqua Offshore
+
+‘+
+y
+
+§
+q
+
+q
+168 - Humboldt Bay North Spit ( D
+8
+
+094 - Cape Mendocino (¢)
+
+“CALIFORNIA
+
+029 - Point Reyes ( Se
+
+142 - San Francisco Ba? “
+SS
+185 - Monterey Bay West (
+158 - Cabrillo Point Nearshore|
+157-Point Sur
+
+076 - Diablo Canyon Cy
+
+222 - Santa Lucia Escarpment (e J
+071 - Harvest ©
+
+203- Santa Cruz Ba8iny =F
+234 - Santa Barbara Island Nort’ 3y3./saa
+067 - San Nicolas Island + Pedro South =
+045 “Oebanside Gifshore\y,
+100 - Torrey Pines Duter(
+220 - Mission Bay West \~’ J
+191 - Point Loma South
+
++) >
+
+146 - Kaumalapaul. L
+
+Southwest Lanai 2
+
+HAWAII
+
+Primary
+Sponsor:
+
+rari
+
+US Army Corps
+of Engineers «
+
+Perrone Wey te
+.
+
+? 160 - Jettreys
+(©) Ledge
+
+Cape Cod
+Bay
+
+154 - Block Island
+
+209 - Barnaget Bay Inlet
+
+224 - Wallops Istand
+
+240 - Thimble Shoat
+147 - Cape Henry
+
+[removed: contact detail]
+
+GEORGIA
+
+ee. FLORIDA
+
+214 - Egmont Channel
+Entrance
+
+\ (e
+has ances omen
+
+roy
+ie)
+226 - Pulley Ridge
+
+se )430 - Duck FRF
+
+ae 2/433 - Duck FRF
+
+NORTH BORN AAY, \)243- Nags Head
+
+CAROLINA xR \-7192- Oregon inlet
+mA
+
+217 - Onslow Bay Outer
+(e ) 150 - Masonboro inlet
+200 - Wilmington Harbor
+
+(©) coIP buoys: Active
+
+© corr suoys- Proposes
+
+230 - Isle Royale East
+
+© ) 143 - Cape Canaveral Nearshore
+
+© )134 - Fort Pierce
+
+\
+
+181 - Rincon
+SE” =
+
+PUERTO RICO.
+
+as
+~~
+
+|
+
+MARATHON
+
+© IOOS | Integrated Ocean Observing System
+
+
+=== PAGE 70 ===
+Coastal Data Information Program
+California Stations
+
+US Army Corps
+of Engineers «
+
+067 Pt Reyes (1996)
+
+© 142 SF Bar (2007)
+
+LY)
+- C)
+157 Pt Sur (2009)
+
+MARATHON
+
+
+=== PAGE 71 ===
+OM oS
+
+y 63
+“SRS f 76 m
+pe a SM we
+CDIP.142 °°
+~S
+i xy 67 ra
+
+8
+
+/- 50’.water depth:
+
+| 5
+/ a4 1 71 65 2
+WI OTTSNOr
+Su !
+83 H : s
+80 <
+R | ba 58 a 3 2B
+e $3 | / su a “a
+/ 2 ~ ‘37
+oe 26 26 _ on 39 Fi) R © bent ies NE
+57 sue “a BELL ’ 43)
+2 67 | 7 SM 2 f Pe a 35 a »
+86 75 i a 29 aI
+mF 0 s 22
+2 28 /
+SM te :* :
+85 i) Ps H s ca
+1 40
+20
+1 29 Me 40
+88 1 4 # ,
+81 1 7
+sot 36 32 39
+1 1S 48
+ca | 39
+88 a3 i 31 Eo) 4
+50 a Se
+7 : ! | * a
+85 7 5H , 55]
+3 2 A
+mn" vn km) 34 dagen
+“a « | oY AkimEepoint fm
+SM Priv |
+“0 a a y 53
+87 ? 43 re
+8 8 fx 7
+35 FIG2S5sBELL, 55 ox
+80 38 3 55
+e ae 62 +
+75
+ee notes Aa
+83 6
+”
+‘S64
+76 a
+\
+68
+79 \
+66
+\
+& &
+q
+
+4s 1241 18M
+I HORN MRASS (see note K)
+
+116
+
+71%
+
+Fibs 49it 14M
+
+159
+wi’ Ux 69 1
+MILE ROCKS LT ge
+9) os
+42
+
+05
+"6 sp \ 7
+
+ar Xhy
+
+9%. 2
+44/18 45
+
+cor
+
+cone
+
+rem o 41)
+a | / 1) | S Golden Gate Park
+Dies) | \s \ p= @ @
+(| wove :
+ag] ||, o™— Eincolngwiay,
+10
+(4
+Sunset
+
+oe
+an
+
+©}
+
+a Lands End wigs
+
+“TANK,
+Pt Lobos Ft Miley
+
+cf vee
+
+17
+
+Lincoin
+Opome, Park
+
+!
++376 |
+
+zy
+
+Military Reservation
+
+on
+
+m1
+
+thy | -
+: Big i
+v sep
+Curent meter
+(Cov 187 ft), THK
+
+SUSPENSION BR
+VERT CL 225 FI Cen
+VERT CL 213 FTNP
+VERT GL 211 FT SP
+The cantor of the
+
+marked by three wh
+vertically in line abou
+greon light on each s
+
+FRA
+
+vests
+
+Fico
+
+
+=== PAGE 72 ===
+CDIP 142
+San Francisco Bar
+March 2019 —
+
+
+=== PAGE 73 ===
+Data Dissemination
+
+Updates every 30 minutes ( > 99% reliable)
+
+CDIP Website (~17,000 unique visitors per day)
+
+National Data Buoy Center / NOAA (NWS)
+
+National Centers for Environmental Information
+
+Physical Oceanographic Real-Time System
+(PORTS®): Humboldt Bay, San Francisco, LA/LB
+
+
+Quality Control
+
+QARTOD compliant (national standards)
+
+Automated messaging
+
+Calibration verification
+
+=== PAGE 74 ===
+Station 629 Spectral Plot Time: @4-10-2019 18:33 UTC Station 029 crest -to-trough wave heights
+Ss aN i ARN OE ENE SCNREN ETI i ’ ; Start: 2019-04-10 17:56 UTC End: 2019-04-10 18:26 UTC
+Largest wave: 6.01 m Wave count: 243
+Tmax: 8.59s Htenth: 4.86m
+
+Energy density (n*2/Hz)
+
+0.1
+
+0.30 0.40 6 | a .
+‘~ Period
+Period (s)
+
+5.0 28) 2.5
+i 1 i 1 i
+
+j ~
+WA A genet Y
+
+awe N WN att
+im, wen \V |
+
+|
+
+|
+
+0 0.20
+Frequency (Hz)
+
+20.0 10.0
+rs i L
+
+range:
+\ 3-33 sec _
+
+Direction (deg)
+
+a.
+
+T ,
+0.50 0.60
+
+T T ,
+0.30 0.40
+
+Wave Energy Spectra
+(1 - 30 sec) Energy density, m*m/Hzi/deg
+
+0 .22 0.443
+
+Station 029 2019-04-10 19:33 UTC . a
+
+Directional Spectra
+
+Wave height (ft)
+
+
+=== PAGE 75 ===
+SAN FRANCISCO BAR, CA - 142
+
+Observed Data
+
+ signiicant Wave Height ETRE
+
+10.53 s
+
+=m >
+(EES 14.6 °C / 58.2 °F
+ed) 0.07 m/s / 0.14 kt
+
+Puree arecton Fae
+Apr 10, 20:56 ©
+
+Station Details
+
+Latitude: 37.78630 N
+
+Longitude: -122.63500 E
+Depth: 16 m / 51 ft
+
+SAN FRANCISCO BAR, CA - 142
+
+@ San Francisco
+
+rs
+PIAL,
+
+: 7 povee Sedmotint SanJ
+7
+
+Leaflet | Sources: Esri, GEBCO, NOAA, National Geographic,
+Garmin, HERE, Geonames.org, and other contributors
+
+Historic data
+
+Interactive WWS Summary
+
+Observations: CDIP buoy 142
+
+San Francisco Bar, CA Conditions + Forecast Forecast : NOAA WW3 46237
+
+Wave height - Station 142
+
+a ee a CUS an otnaennn CiRinaad ines CUCee
+
+1 ni 1 1 1 L 1 1 1 1
+
+2umc 1zuTc =6az UTC «az TC UTC tz Tez UTC az TC az Te az ue
+
+04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+Time (UTO)
+
+Peak period - Station 142
+
+Station 142
+
+_ Sealswell cutoff: 10s Wave height SEA
+
+HEIGHT
+
+¥
+
+0.0 L 1 1 1 L 1 1 L L
+
+00200 00:00 00:00 00:00 00:00 00:00 00200-00200 00200-00200
+Apr 1 Apr 4 Apr 7 Apr 10. Apr 43° Apr 16 Apr 19 Apr 22 Apr 25 Apr 28
+Time (UTC)
+
+00:00
+May 4
+
+2umc azuTc |= az TCC Az TC az TC Tez UTC az TC az Te a2 Te
+04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+Time (UTC)
+
+Peak direction - Station 142
+
+298
+
+28
+278 : |
+
+/ \ POPTOA
+Manas \
+
+268 3
+
+ap Le 1 1 A
+
+azure «642 UTC §«= a2 UTC, a TCC az Te az Te 2 Tea Te az Te az Te
+
+Sun 04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/14 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+Time (UTO)
+
+Average period - Station 142
+
+NN,
+
+ete ee en a ad
+
+ol 1 1 1 1 L 1 ni
+azure azuTc |= az TCC az TCC UTC az Taz UTC az TC az Te az Te
+Sun 04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/41 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+
+Time (UTO)
+
+DATA and FORECAST
+
+Peak period SWELL SEA
+
+PERIOD
+SEA vs
+
+SWELL
+
+mn
+
+°
+
+90:00 00:00 00:00 00:00 00:00 00:00 00200 00:00 00:00 0000
+
+Apr 1 Apr 4 Apr 7 Apr 10 Apr 43. Apr 16 Apr 19 Apr 22 Apr 25 Apr 28
+Time (UTC)
+
+00:00
+May 4
+
+Peak direction SWELL SEA
+
+y DIRECTION
+
++]
+
+158
+
+00:00 00:00 00:00 00:00 00:00 00:00 00200-00300 00:00 00:00
+
+Apri Apr 4 Apr 7 Apr 10 Apr 43° Apr 16 Apr 19 Apr 22 Apr 25 Apr 28
+Time (UTC)
+
+00:00
+May 4
+
+
+=== PAGE 76 ===
+SAN FRANCISCO BAR, CA - 142 Historic data
+
+iia Mad 142 SAN FRANCISCO BAR, CA
+
+San Francisco Bar, CA Conditions + Forecast Observations: CDi buoy 142 (BUOY)
+
+Forecast : NOAA WW3 46237
+| Significant Wave Height | PAR mi B.1bit Wave height - Station 142
+10.53 s APRIL 2019
+
+c=: > sv aeneadliien "came oes telin
+
+TD 14.6 °C / 58.2 °F f F ‘ F \ 1 1 1 ‘
+
+2umc 1zuTc =6az UTC «az TC UTC tz Tez UTC az TC az Te az ue
+
+04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+
+0.07 m/s / 0.14 kt Time (UTO,
+
+308 deg Peak period - Station 142
+
+Apr 10, 20:56 ©
+
+CURRENT SPEED, M/SEC
+
+Station Details 2uic azuTc =z TC «az TCA UTC tz TC Az UTC a2 TC az TCA TC
+04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Hon 04/15 Tue 04/16
+
+Time (UTC)
+
+Latitude: 37.78630 N Peak direction - Station 142
+
+Longitude: -122.63500 E
+Depth: 16 m / 51 ft ; i a :
+
+= _3- DIRECTION.
+
+\
+eet etete tne ettn yt” \
+ie
+wurc 12uTC = az TCA Tea Tet Taz Te az Tet Te
+Sun 04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+Time (UTO)
+
+Average period - Station 142
+
+SAN FRANCISCO BAR, CA-142 |
+
+se
+
+@ San Francisco
+
+CURRENT DIR, DEG TN
+
+ra 1
+azure azuTc |= az ue az TCA TC az Tez Tez Tea Taz Te
+Sun 04/07 Mon 04/08 Tue 04/09 Wed 04/10 Thu 04/11 Fri 04/12 Sat 04/13 Sun 04/14 Mon 04/15 Tue 04/16
+
+Time (UTC)
+
+mee = DATA and FORECAST
+Leaflet | Sources: Esri, GEBCO, NOAA, National Geographic, an
+
+Garmin, HERE, Geonames.org, and other contributors
+
+16
+Day of Month (UTC)
+
+
+=== PAGE 77 ===
+Coastal Waters Forecast for California
+National Weather Service San Francisco Bay Area
+
+
+.....SAN FRANCISCO BAR/FOURFATHOM BANK FORECAST.....
+
+IN THE DEEP WATER CHANNEL...Combined seas 6 to 8 ft with a
+dominant of 12 seconds.
+
+ACROSS THE BAR...Combined seas 7 to 9 ft with a dominant period of
+12 seconds. Maximum ebb current of 3.0 kt at 05:55 PM Thursday
+and 3.6 kt at 06:07 AM Friday.
+
+=== PAGE 78 ===
+CDIP California Wave Model
+
+
+“Nowcast” and hindcast
+(back to 2000) model driven
+by buoy data + bathymetry +
+physics
+
+
+Output points every 100 -
+200 m along the coast
+
+
+
+                              cdip.ucsd.edu
+
+=== PAGE 79 ===
+CDIP California Wave Model
+
+
+“Nowcast” and hindcast
+(back to 2000) model driven
+by buoy data + bathymetry +
+physics
+
+
+Output points every 100 -
+200 m along the coast
+
+
+
+                              cdip.ucsd.edu
+
+=== PAGE 80 ===
+                                  Coastal Flooding Index
+
+
+                                                           Parking Lot
+
+                          Hwy 1
+
+
+
+
+San Diego NWS office
+disseminates CDIP flood
+index warnings
+
+Automated warnings to
+San Elijo SP, Coastal
+Commission, city gov’t,
+lifeguards, businesses.
+
+=== PAGE 81 ===
+Pelican SB ¥%
+
+Tolowa Dunes SP
+
+Wie ss CA State Park
+é ‘} Coastal Inundation
+MacKerricher SP * Forecast Project
+Sonoma Coast SP 5 a 2 : 4 ie : ;
+
+PacificaSB pony
+Pillar Point Harbor % ee
+
+Pescadero SB vy
+New Brighton SB .
+
+. °e e
+Carpinteria SB “he .
+ee :
+s
+
+Santa Monica SB ®
+
+Bolsa Chica SB th
+Crystal Cove SP Axe ; %
+San Onofre SB ye ~ i
+Cardiff SB z .
+
+Silver Strand SB xe
+
+
+=== PAGE 82 ===
+Under-Keel Clearance: Port of Long Beach
+
+
+                                           In collaboration with
+                                           Marine Exchange of
+                                           Southern California, CDIP
+                                           buoy-driven 1-3 hour
+                                           forecast is used to make
+                                           final ”go / no-go” decision
+                                           on VLCC transits.
+
+                                           This project supports goals
+                                           of CDFW’s Office of Spill
+                                           Prevention and Response.
+
+=== PAGE 83 ===
+California Department of Parks and Recreation Oceanography program
+
+Currently funded through the Harbors and Watercraft Revolving Fund (HWRF)
+
+Budget was cut 12% from $1.7 million in FY17/18 to $1.5 million in FY18/19
+
+The Oceanography Program recently transferred from the Division of Boating and
+Waterways to State Parks Natural Resources Division as part of a new Parks Coastal
+Program
+
+Real-time wave monitoring and modeling
+
+Coastal and cliff erosion observations and modelling (Mexico to Bodega Head)
+
+=== PAGE 84 ===
+California Department of Parks and Recreation Oceanography program
+
+An effort is underway to generate support in the state legislature for a budget
+increase of $1.5 million, to $3 million total
+
+Letters of support from stakeholders to state-level elected officials have a strong
+impact!
+
+• Maintain or expand the buoy program = Navigation safety
+• Continue and expand coastal erosion surveys
+• Coastal inundation studies: shoreline characterization
+• and more...
+
+=== PAGE 85 ===
+March 28, 2019
+The Honorable Chairs Mitchell, Ting, Wieckowski, and Bloom
+
+California Legislature ae
+
+We very much appreciate your attention to this request and for your continued leadership on
+
+March 28, 2019 California coastal, ocean, and climate issues.
+The Honorable Holly J. Mitchell The Honorable Philip Y. Ting Sincerely,
+Chair, Senate Budget Comr Chair, Assembly Budget Committee
+State Capitol, Room 5019 State Capitol, Room 6026
+Sacramento, CA 95814 Sacramento, CA, 95814
+
+ce: The Honorable Senate Pro Tem Toni Atkins
+The Honorable Bob Wieckowski The Honorable Richard Bloom The Honorable Speaker of the Assembly Anthony Rendon
+Chair, Senate Budget Subcomr Chair, Assembly Budget Subcommittee 3
+State Capitol, Room 4085 Capitol Office, Room 2003
+Sacramento, CA 95814 Sacramento, CA 95814
+
+.
+
+RE: Oceanography Program, Budget Request, Department of Parks and Recreation raH Fe } 2 fe p
+Dear Chairs Mitchell, Ting, Wieckowski, and Bloom,
+
+TODD GLORIA TASHA BOERNER HORVATH
+We request your Subcommittees include an additional $1.5 million for the Department of Parks 78" Assembly District 76" Assembly District
+
+and Recreation’s Oceanography program bringing 2019-20 total funding to $3 million.
+Additional investment is necessary to support California’s coastal climate adaption efforts.
+Recently transferred from the Division of Boating and Waterways to the new Parks Coastal
+Program, the Oceanography program is currently funded with a Harbors and Watercraft
+Revolving Fund allocation.
+
+MARC LEVINE
+10" Assembly District
+
+tly supports California’s ocean and climate action goals, Many
+imate Change Assessment about coastal climate change and
+ams funded by the
+
+The Oceanography program di
+findings in California's Fourth (
+adaptation included in were base
+
+Oceanography program. Increasing funding for the Oceanography program will ensure Ge 9
+continuation of critical research and observing projects essential to understanding climate change C gh fr weal
+impacts on coastal erosion, wave conditions, and supporting safe navigation. The Oceanography
+
+program supports statewide and regional climate adaptation efforts through long-term coastal PATRICK O*’DONNELL
+. wave variability measurements and prediction, and 70" Assembly District
+
+on ocean research and observation pr
+
+and cliff erosion observations and modeli
+establishment of wave condition baselines for design and operation of coastal projects. With 340
+
+miles of coastline managed by State Parks, nearly 75 coastal Park units need advanced high-
+
+water level predictions to prepare facilities, cultural resources, and natural resources for flooding. Lr)
+
+Additional funds can be used to develop pilot proj ff v4)
+
+lata, and improve flood run-up Vy sof
+and erosion modeling necessary for cost-effective and efficient planning and adaptation. \ iterlet
+ye f d 7,
+
+PAT BATES *
+36" Senate District
+
+ely ae f
+es ee ,
+|
+
+SD25 /
+
+/)
+
+lecycied Paper
+
+
+=== PAGE 86 ===
+James Behrens
+Program Manager
+Coastal Data Information Program
+
+[removed: contact detail]
+
+[removed: contact detail]
+
+cdip.ucsd.edu
+
+=== PAGE 87 ===
+
+=== PAGE 88 ===
+COASTAL DATA INFORMATION PROGRAM (CDIP) AT SCRIPPS INSTITUTION OF OCEANOGRAPHY
+
+CDIP provides near real-time wave and sea surface temperature information
+through a network of 70+ buoys in 22 states and island territories. Averaging
+17,000 unique visitors per day, these data serve the military, policy, industry
+and academia sectors benefiting maritime and coastal communities,
+government and the general public.
+
+MILITARY BENEFIT
+CDIP maintains buoys for the Navy to
+
+| SCRIPPS instrrvriow-or—
+OCEANOGRAPHY
+
+CDI — UCSanDiego | §
+
+cdip:ucsd.edu
+
+=== PAGE 89 ===
+COASTAL DATA INFORMATION PROGRAM (CDIP) AT SCRIPPS INSTITUTION OF OCEANOGRAPHY
+
+CDIP has been measuring waves for
+more than 40 years, and since the late
+1990s has also been running a wave
+model for the California coastline to
+produce forecasts which benefit
+mariners and ship captains, helping
+provide safe navigation in harbors and
+waterways. The Long Beach Channel
+buoy (left) has been critical for
+increasing safe passage and vessel size,
+and improving efficiency at the Port of
+Long Beach.
+
+Program Line: USACE- O&M Remaining Items/CODS/CDIP
+
+CDIP«- “> IOOS In collaboration with U.S. IOOS & SCCOOS SCRIPPS ww
+—F h Shami ye Program Manager James Behrens
+
+UCSanDiego
+[removed: contact detail] | [removed: contact detail] | http://cdip.ucsd.edu
+
+
+=== PAGE 90 ===
+Dear Members of the Harbor Safety Committee of the San Francisco Bay Region,
+
+Thank you for your support of the Coastal Data Information Program (CDIP) at Scripps Institution of
+Oceanography at UC San Diego. As you may know, CDIP receives State funding through the CA Department of
+Parks and Recreations’ Natural Resources Division’s Oceanography program. In the past several fiscal years,
+Oceanography program State funding has significantly eroded, impacting CDIP and other coastal monitoring
+programs' ability to leverage federal funding and produce valuable information and tools to end-users. At this
+time, I am asking you to please consider submitting a letter of support for Parks Natural Resources
+Oceanography program. Please see below for more information on this program.
+
+To assist you in this process, we have drafted a letter template (attached), and we will submit on your behalf to
+the appropriate State Senate and Assembly Committees. Please email your letter of support directly to the
+following contacts (and copy me) as soon as possible:
+
+Luan.Huynh@sen.ca.gov (Luan Kim Huynh is the contact for Holly J. Mitchell, Senate Budget Committee Chair)
+andrew.white@asm.ca.gov (Andrew White is the contact for Philip Y. Ting, Assembly Budget Committee Chair)
+heather.resetarits@sen.ca.gov (Heather Resetarits is the contact for Bob Wieckowski, Senate Budget
+Subcommittee 2 Chair)
+guy.strahl@asm.ca.gov (Guy Strahl is the contact for Richard Bloom, Assembly Budget Subcommittee 3 Chair)
+
+These letters are increasingly important in advocating for State funding of these programs, and we thank you for
+your support and time in completing this request.
+
+Sincerely,
+
+James Behrens, Ph.D.
+Program Manager
+Coastal Data Information Program
+Scripps Institution of Oceanography
+
+cdip.ucsd.edu
+w:[removed: contact detail]
+m:[removed: contact detail]
+[removed: contact detail]
+
+
+Oceanography Program - CA State Parks Natural Resources
+Recently transferred from the CA Division of Boating and Waterways to the new Parks Natural Resources’
+Coastal Program, the Oceanography program supports statewide and regional climate adaptation efforts
+through long-term coastal and cliff erosion observations and modeling, wave variability measurements and
+prediction, and establishment of wave condition baselines for design and operation of coastal projects. Many
+findings about coastal climate change and adaptation included in California’s Fourth Climate Change Assessment
+were based on ocean research and observation programs funded by the Oceanography program. Increasing
+funding for the Oceanography program can be used to develop pilot projects, gather data, and improve flood
+run-up and erosion modeling necessary for cost-effective and efficient planning and adaptation.

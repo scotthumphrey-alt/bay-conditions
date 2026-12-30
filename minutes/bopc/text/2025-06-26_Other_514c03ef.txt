@@ -1,0 +1,27 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/08C-02-2025-06-26-Johnston-Falsified-Job-Log.pdf
+TITLE: 20-07 Johnston Falsified Job Log (as presented at June 26, 2025, Board meeting)
+
+=== PAGE 1 ===
+                                                                                        JOHNSTON FALSIFIED JOB LOG
+
+
+
+       Date             Job #                        Vessel                         Pilot          Time On          Time Off     From       To                     Comment
+   10/11/2024            180                       USS Tripoli                    Pascucci           730              1024     SFO30/32    SEA               Logged as 10/10/2024
+   10/13/2024            182                     Seaspan Bravo                    Olmsted            1524             1748      OAK56      SEA               Logged as 10/12/2024
+   10/22/2024            185                    Polar Discovery                   Bridgman           1130             1424       ANC9     RLW4               Logged as 10/21/2024
+    11/1/2024            191                       HMM Opal                         Weber            1954             2318        Sea     OAK59              Logged as 11/04/2024
+    11/3/2024            193                      Ken Voyager                      Ridens            1300             1948       NYPT     SAC6               Logged as 11/04/2024
+    3/30/2025            239                        Ken Shin                        Vogel            630              1100       SCK5     NYPT                Logged as 3/29/2025
+     4/4/2025            243                         Alden                          Weiss            218              830        SCK8     NYPT                Logged as 4/03/2025
+     4/7/2025            245                       Santa Rita                      Fawcett           612              1312       SAC6     NYPT                Logged as 4/06/2025
+    4/10/2025            252                       Charioteer                      Ridens            1948             2336       NYPT     ANC9                Logged as 4/11/2025
+    4/11/2025            253                    Federal Barents                   Larwood            1342             1842      SCK10     NYPT                Logged as 4/12/2025
+    4/13/2025            255                       Mount Aso                       Ridens            1500             1948       NYPT     OAK65               Logged as 4/14/2025
+    4/25/2025            257                      Martin Island                     Weber            936              1306      FRONT     NYPT                Logged as 4/24/2025
+    4/29/2025            262                  Fairchem Blue Shark                  Rogers            500              1100       SCK1     NYPT                Logged as 4/28/2025
+    4/29/2025            262                  Fairchem Blue Shark                  Rogers                                                         Falsified the date on the comments sheet
+
+
+
+NOTES: The spread sheet is color coded, each color denoting a job tracking period. This information was compiled by PEC.

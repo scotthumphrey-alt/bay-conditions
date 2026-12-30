@@ -1,0 +1,965 @@
+SOURCE: https://assets-002.noviams.com/novi-file-uploads/sfmx/HSC_Documents/HSC_Minutes/1998/HSC-Minutes-01-1998.pdf
+TITLE: Harbor Safety Committee minutes and attachments, 1998-01
+
+=== PAGE 1 ===
+arbor
+eatety
+ommittee
+
+of the San Francisco Bay Region
+
+Mandated by the California Oil Spill
+Prevention and Response Act of 1990
+
+MINUTES
+
+HARBOR SAFETY COMMITTEE OF THE SAN FRANCISCO BAY REGION
+10:00 a.m., Thursday, January 8, 1998 -
+
+Port of Oakland Board Room, 530 Water Street, Oakland, CA
+
+The public meeting was called to order at 10:00 am. by A. Thomas, Chair. The following
+committee members or alternates were in attendance: Ronald Kennedy, Port of Richmond; Margo
+Brown, National Boating Federation; Stuart McRobbie, SeaRiver Maritime; Lynn Korwatch
+(alternate for John Gosling), Matson Navigation; Scott Merritt, Foss Maritime; Mary McMillan,
+Westar Marine Services; Joan Lundstrom, San Francisco Bay Conservation and Development
+Commission; Dave Adams, Port of Oakland; and Roger Peters, Member at Large; U. S. Coast
+Guard representatives, Capt. Harlan Henderson (MSO) and CDR Danny Ellis (VTS); OSPR
+representative, Barbara Foster; State Lands representative Jay Phelps and NOAA representative
+Bruce Hillard. Also in attendance were more than twenty-five representatives of the interested
+public.
+
+1. The Chair welcomed those in attendance. He noted that there will be changes in the Chair and
+Vice Chair positions, as well as the possibility of changes in the membership of the committee,
+upon appointment by the Administrator.
+
+2. COAST GUARD COTP’S REPORT, Capt. Harlan Henderson. (1) Report on the clean-up
+effort and costs in connection with the November oil spill in Humboldt Bay. A written
+summary of costs-to-date, totaling $10.5 million, is made a part of these minutes. The spill was
+confined to the central bay due to rapid response and the remarkable cooperative effort of the
+entire community, state and local agencies and the USCG. (2) The annual incidence of tar balls
+at Pt. Reyes is under investigation for the sixth year. This year an area of over 15 miles of
+shoreline is affected. No source match has been made yet. (3) A written report of port
+operations statistics for pollution response and investigations and significant port safety events
+for the period 11-01-97 to 12-31-97 is made a part of these minutes. (4) Question from the
+Chair—Could the pilots be alerted to targeted vessels under the Port Inspection Program? H.
+Henderson responded yes. (5) M. McMillan noted that line-haul tug problems are not
+reported or tracked in the way that problems with escort tugs are. (6) S. McRobbie asked about
+on-going problems with the SP Bridge, noting that the HSC has been proactive on this issue
+and may want to address it again. H. Henderson responded that the USCG Aids to Navigation
+Bridge Section has been working with SP to solve the problems. The Chair suggested the SP
+
+Harbor Safety Committee c/o Marine Exchange of the San Francisco Bay Region
+Fort Mason Center, Building B, Suite 325, San Francisco, CA 94123-1380 [removed: contact detail]
+
+=== PAGE 2 ===
+Harbor Safety Committee of the SF Bay Region
+1-8-98
+Page 2
+
+bridge operators have a battery back-up on the VHS for emergency communication with VTS
+and the pilot on board in the event of a bridge systems power loss.
+
+3. CLEARINGHOUSE REPORT, T. Hunter (1) Statistics for the months of November and
+December and a 1997 annual summary are made a part of these minutes. (2) The last two
+months experienced the largest number of escort violations--12, in a like period, to date. Eight
+involved a technical checking-in violation with an unladened tanker where no escort was
+required. Three involved a tug and barge. There was one kips violation and one zone violation.
+
+It is recommended that the committee look at this again in the event the numbers do not go
+back down to their previous level. S. McRobbie asked if the violations are analyzed for repeat
+offenders. T. Hunter responded that the data is available for analysis. There are a number of
+factors: pilot, agent, tug or vessel operator and type of vessel. R. Peters suggested there might
+be value in distributing the information regarding reporting requirements for unladened vessels.
+
+It was agreed that the MX will do this. (3) G. Skarich reported that tug captains feel the pre-
+escort conference is getting sloppy or being neglected because escorts are becoming so routine.
+She suggested the basic requirements for the pre-escort conference be included in the MX
+reminder regarding unladened tankers. (4) T. Hunter introduced Doug Lathrop, to whom the
+Ad Hoc PORTS Committee voted unanimously to award the contract for evaluation of PORTS.
+
+D. Lathrop reported that he is in the process of setting up procedures to track the number of
+hits to the system, identify the current users and identify potential users and evaluate MX/CH
+operations. The next ad hoc committee meeting is scheduled for 02-28-98 at 1300. D. Lathrop
+reports to the ad hoc committee, which then reports to the Administrator. He will also give on-
+going reports to the HSC as part of the committee’s regular agenda.
+
+4. OSPR REPORT, Barbara Foster. (1) The terms of SF HSC members expired in December.
+Yesterday OSPR sent a notice seeking applications to the MX for distribution to current
+members of the HSC and the full HSC mailing list. The current members of the HSC will
+continue to work until any new appointments are made. The SeaRiver seat is still within its
+original term, so only one tanker seat will be up for appointment. The deadline for applications
+is 02-13-98. (2) Tug crew training programs were required to be updated by the end of 1997.
+To-date four have been received. Of those, two have been approved (SeaRiver and Foss) and
+two are under review. This response does not include all participants. After the necessary
+research has been completed, OSPR will seek counsel from the legal department regarding
+possible penalties. (3) Almost everyone has completed the required bollard pull testing. The
+CH will distribute a memo to the towing community regarding requirements for bollard pull
+testing and crew training programs.
+
+=== PAGE 3 ===
+Harbor Safety Committee of the SF Bay Region
+1-8-98
+Page 3
+
+5. PORTS STEERING COMMITTEE, T. Hunter for the MX. (1) PORTS equipment is
+running at 95% and will be at 100% soon. (2) The state and MX have agreed on a contract for
+management of PORTS by the MX. Bruce Hillard, NOAA, added that NOS and OSPR will
+have an MOU in place by the end of January. (3) New hub hardware will be in place at the MX
+by the end of January and software revisions will be completed by the end of March. (4) Once
+it is up and running NOS will have users access a web site and conduct a study to review usage.
+(5) Channel 2, FOX, is doing a TV piece on El Nino for showing Saturday night. PORTS will
+be included. (6) The MX is working on a methodology to identify users. Computer/network
+hits are easy to analyze. It is more difficult to analyze telephone use. (7) William Wells, San
+Francisco Bar Pilots, raised the issue of the need for a PORTS wind gauge at the Matson
+terminal, Port of Oakland. With larger ships in normal operating conditions a 20 knot wind can
+be substantial. Russell Nyborg, San Francisco Bar Pilots, added that, although there is a wind
+gauge in Alameda, it does not solve the problem because there is a significant difference
+between Alameda and Oakland winds. The Chair responded that the matter has been addressed
+in past HSC discussions and is under consideration by the Port of Oakland in cooperation with
+NOAA. A wind gauge at the Matson terminal has been recognized as a good idea.
+
+6. PREVENTION THROUGH PEOPLE SUB-COMMITTEE, M. Brown, Chair. The sub-
+committee (John Gosling, G. Lundeberg and G. Skarich) met on 12-02-97. Because they
+had not received a specific charge, the meeting was used for brainstorming, looking at what
+they would and would not like to consider. Each member submitted a list of particular concerns
+to them. It was agreed that the sub-committee needs to compile regulations in place and
+determine who has general or limited authority. The next sub-committee meeting will be held
+on 02-21-98, from 10:00-12:00 in room 611 at the Port of Oakland. The meeting will be public
+and will be attended by Capt. Harlan Henderson, USCG MSO, and Scott Shaeffer, State
+Lands. The Chair noted that the committee’s scope of work was purposely not defined. As is
+demonstrated by M. Brown’s report, which is made a part of these minutes, the committee
+came to conclusions as to focus and task. R. Nyborg agreed that the San Francisco Bar Pilots
+will send a pilot representative to the next sub-committee meeting.
+
+7. UNFINISHED BUSINESS: (1) Monterey Bay Sanctuary. Lt. Brian Tetreault, USCG,
+reported on recent meetings to address off-shore routing. The group is evaluating forty
+different proposed strategies and has completed about 75%. A key issue is the ability to
+respond. The next meeting is scheduled for 02-11-98 in Half Moon Bay. These meetings are
+public working meeting. The public is invited to attend but their input at the meetings is not
+
+=== PAGE 4 ===
+Harbor Safety Committee of the SF Bay Region
+1-8-98
+Page 4
+
+solicited. (2) Herring Season. M. McMillan reported problems with unattended nets and the
+entrance to Pier 50 being blocked, with no channel open and no person on site in which to
+communicate. Harlan Henderson reported that three to four weeks ago a group of
+representatives of the operators, herring fishermen and ferries met to discuss recurring
+problems. There have been no reports of problems since then. Perhaps buoys could be set to
+establish ferry transit access and fishing areas.
+
+8. NEW BUSINESS: (1) D. Adams asked if the law establishing the HSC deals with
+commercial marine terminals other than ocean terminals. If it does, perhaps the HSC should
+look at bollards at terminal facilities. With larger vessels and draft tonnage dynamics the
+requirement for bollards is a concern. They are designed with kips in mind, but do not take into
+account surge effects and other problems related to vessel specifics. Jay Phelps, State Lands,
+noted that State Lands is looking at surge through the High Velocity Current Group. The group
+has recommended that each marine terminal provide a mooring analysis of their terminals that
+looks at what size ship can arrive and the environmental effects. Some facilities have installed
+their own environmental stations and produced a very intensive analysis. The report of the
+group has been presented to Gary Gregory of State Lands. Detailed pre-arrival plans will
+become part of terminal operations manuals. (2) T. Hunter asked if the HSC would like the
+MX to provide a staff member to monitor Monterey Bay Sanctuary meetings related to off-
+shore routing and report back to HSC. The consensus was yes.
+
+9. The next meeting is scheduled for 02-12-98 at 10:00 at the Port of San Francisco, but may need
+to be rescheduled in that it is a holiday. Announcement will be by mail.
+
+10. MOTION to adjourn by R. Peters, seconded by S. Merritt. Meeting adjourned without
+objection at 11:40.
+
+“Tang Hawt
+
+T. Hunter
+Executive Secretary
+
+=== PAGE 5 ===
+USCG MARINE SAFETY OFFICE SAN FRANCISCO BAY
+
+_.PORT OPERATIONS STATISTICS
+FOR 01 to 31 JANUARY 1998
+
+PORT SAFETY:
+
+1. Total Port Safety cases open for period:
+2. SOLAS Interventions:
+
+3. Number of vessels requesting/granted Letters of Deviation to enter Bay:
+Cases include: Inop Radar (3)
+
+4. Propulsion/Steering Casualties:
+5.  Allisions:
+
+6. Groundings:
+
+POLLUTION RESPONSE:
+
+MSO MSD _ TOTAL
+
+1. Total reported/investigated pollution incidents
+
+within MSO SFB AOR: 29 6
+Civil Penalty Action 6 4
+Spill, No Source 6 0
+Spill, No Action Taken 9 0
+No Spill, Potential Only 6 2
+No Spill, Unconfirmed Report 2 0
+EPA Zone Reports 0 0
+2. Discharges of Oil from:
+Deep Draft Vessels 0 1
+Oil Transfer Facilities 0 0
+Military Vessels/Facilities 2 0
+3. Federal Fund Cleanups 1 1
+4. | Non-Federal Cleanups 3 3
+5. Hazardous Material Releases 0 0
+6. Cases requiring polreps 1 2
+
+7. Tickets Issued 1 3
+
+35
+
+oN OO NHN
+
+_
+
+24
+
+3/3
+
+6/1
+
+=== PAGE 6 ===
+SIGNIFICANT PORT SAFETY CASES:
+
+10 JAN 98 - M/V SEALAND DISCOVERY (US) suffered a steering casualty due to mechanical failure of the
+forward port ram seal on:thie steering gear while under tug escort in the Oakland outer harbor. The crew shifted to the
+secondary steering system which operated properly. The port ram seal, rings, gland follower and gland screws were
+subsequently renewed. As part of the alternate compliance program, the class surveyor conducted an inspection of
+the ram seal, rings, gland screws and gland screw keeper plates. The steering gear was subsequently examined, test
+operated, and found satisfactory.
+
+23 JAN 98 - T/V S/R BATON ROUGE (US) began dragging anchor during lightering operations in the northwest
+corner of Anchorage 9 while the T/V S/R GALVESTON (US) was tied up along side. , Operations were stopped
+“while the T/V S/R BATON ROUGE dropped a second anchor to stabilize situation. Lightering operations were
+completed.
+
+25 JAN 98 - Tug AMERICAN EAGLE (US) reported losing the starboard engine near the pilot station sea buoy .
+The vessel waited for high tide to proceed back to port and make arrangements for a tug escort. Repairs to the engine
+were made before entering port and no tug escort was needed.
+
+29 JAN 98 - Port State Control intervention was imposed upon the M/V ALFONSO (PN) because the crew was
+unable to perform adequate fire and abandon ship drills. The fire drill had to be halted by COTP representatives
+because the fire suits and associated emergency equipment were still in their original packaging and not available for
+immediate use. After the equipment was unpacked and the fire drill was restarted, the crew could not demonstrate the
+proper use and operation of the emergency equipment. During both the fire and abandon ship drills, the crew did not
+follow the procedures listed in the vessel’s muster list or emergency instructions. Case pends.
+
+31JAN98 - M/V MOKIHANA (US): While docking at berth 60 (APL dock) Oakland, the vessel touched bottom.
+The advertised depth of water at the dock is 36 feet. The vessel draft was 29 feet. No apparent damage to vessel.
+Coast Guard investigation pends. Port of Oakland investigating the reported shoaling.
+
+T/V SANTA ANNA (GR): Vessel suffered 3 partial loss/loss of propulsion casualties during recent port call.
+Temporary repairs effected, class society issued requirement for permanent fix. COTP issued Letter of Concern.
+
+MARINE ENVIRONMENTAL RESPONSE:
+
+Significant Cases:
+
+04 Jan 98 - A long month of response to minor tarball impacts with major oiled bird rescue began when the MSO
+received a report of tarballs washing up on beaches in the Pillar Point area. One week later, MSO pollution
+investigators again responded to tarball reports, this time 15 miles to the south; both tarball impacts were minor and
+not reasonable for cleaup. It wasn’t until 17 January that tarball impacts were discovered at Point Reyes, this time
+accompanied by significant oiled bird impacts. Over a two week period, a CG led unified command response
+recovered 300 live and 500 dead oiled birds from Point Reyes south to Santa Cruz. Cleanup crews recovered 300
+pounds of tarballs and oiled debris from Point Reyes beaches, minimizing impacts to the threatened Snowy Plover
+and other beach dwelling birds. CG resources concentrated heavily on the investigation, starting with 7 CG
+overflights to locate oil in the water and possible vessel sources. The investigation has received heavy media interest,
+including three TV broadcasts featuring CG members and upwards of 10 radio and newspaper interviews with
+considerable CG publicity. Sample testing has revealed a match between the tarballs collected 4 January and those
+collected 60 miles to the north two weeks later at Point Reyes, although these do not match the tarballs which washed
+ashore in November. The investigation and rehabilitation of the captured oiled birds continue.
+
+15 Jan 98 - Began a two week Federally-funded effort to remove oil products and hazardous materials from partially
+grounded and inoperable tugs Respect, Standard No. 2. and unnamed barge off Benecia, CA. The removal project
+involved removing 12.1K gallons of oil, 10.3K gallons of oily water, fifteen 55-gallon overpack drums of hazardous
+substances, and six 55-gallon drums of unknown materials.
+
+=== PAGE 7 ===
+30 Jan 98 - In an excellent example of “O” and “M” cooperation, CGC Point Brower and MSO pollution investigators
+combined forces to halt the illegal discharge of diesel fuel and dispersants from a fishing vessel at the Pillar Point
+Marina. While on a harbor patrol, the Point Brower discovered the F/V Joan Marie discharging soapy water over the
+side. Upon further investigation, they realized that the vessel had spilled fuel, and a member of the crew was cleaning
+it up with soapy water and was pumping the liquid mess overboard. The Point Brower corrected the situation, and
+when MSO pollution investigators arrived, Brower crew provided them with excellent witness statements and
+documentation for the event, establishing a solid case which will send a strong message to the fishing community on
+the illegality of using soap to disperse spilled oil.
+
+=== PAGE 8 ===
+San Francisco Bay Clearinghouse Report For January 1998
+
+San Francisco Bay Region Totals
+
+Tanker arrivals to San Francisco Bay 52
+Total tank ship & tank barge movements 342
+
+~ Tank ship movements 222 64.91%
+
+Escorted tank ship movements 102 29.82%
+
+Unescorted tank ship movements 120 35.09%
+
+Tank barge movements 103 30,12%
+
+Escorted tank barge movements 41 11.99%
+
+Unescorted tank barge movements 62 18.13%
+
+Percentages above are percent of total tank ship & tank barge movements for each item.
+
+Movements by Zone Zone 1 % Zone 2 % Zone 4 %
+
+Zone 6 % Total %
+
+Total movements 146 293 1 175 614
+Unescorted movements 75 51.37% 168 57.34% 1 100.00% 96 54.86% 339 55.21%
+Tank ships 57 =. 39.04% 118 38.57% 0 0.00% 54 30.86% 224 36.48%
+Tank barges 18 12.33% 55 18.77% 1 100.00% 42 24.00% 115 18.78%
+Escorted movements 71 48.63% 125 42.66% 0 0.00% 719 45.14% 275 44.79%
+Tank ships 51 34.93% 95 32.42% 0 0.00% 52 29.71% 198 32.25%
+Tank barges 20 13.70% 30 10.24% 0 0.00% 27 15.48% 77° ~=12.54%
+Notes:
+
+1. Information is only noted for zones where escorts are required.
+
+2, All percentages are percent of total movements for the zone.
+
+3. Every movement is counted in each zone transited during the movement.
+
+4. Total movements is the total of all unescorted movements and all escorted movements.
+
+=== PAGE 9 ===
+USCG MARINE SAFETY OFFICE SAN FRANCISCO BAY
+PORT OPERATIONS STATISTICS
+FOR 01 to 30 NOVEMBER 1997
+
+PORT SAFETY:
+Total Port Safety cases open for period: 26
+SOLAS Interventions: )
+Number of vessels requesting/granted Letters of Deviation to enter Bay: V1
+Cases include: Inop Gyro Compass
+Propulsion/Steering Casualties: 1/2
+Allisions: 1
+Groundings: 3
+POLLUTION RESPONSE:
+MSO MSD TOTAL
+Total reported/investigated pollution incidents
+within MSO SFB AOR: 26 5 31
+Civil Penalty Action 5 1 6
+Spill, No Source 9 1 10
+Spill, No Action Taken 3 0° 3
+No Spill, Potential Only 5 2 7
+No Spill, Unconfirmed Report 3 0 3
+EPA Zone Reports 1 1 2
+Discharges of Oil from:
+Deep Draft Vessels 0. 1
+Oil Transfer Facilities 0 1 1
+Military Vessels/Facilities 1 0 1
+Federal Fund Cleanups 3 1 4
+Non-Federal Cleanups 6 0 6
+Hazardous Material Releases 0 0 0
+Cases requiring polreps 3 1 4
+Tickets Issued 2 0 2
+
+=== PAGE 10 ===
+SIGNIFICANT CASES:
+PORT SAFETY:
+
+17NOV97 The M/V DIRECT CONDOR lost propulsion near Berth 63 due to failure of main engine distribution valve.
+One tug already on scene. Vessel ordered additional tug and was escorted safely to Berth 63. Class society attended
+cleared vessel. Case closed.
+
+18NOV97 The M/V OVRUCH reported a loss of steering while downbound from Redwood City. Two tugs escorted
+vessel to Anchorage 9 where vessel remained while COTP order was issued.
+Vessel requested and was authorized transit to Richmond Terminal 3 with two tug escort. Vessel
+experienced another loss of steering while enroute to Richmond. Vessel was attended by class society. No cause ever
+found. COTP order was rescinded and vessel was allowed to leave the Port. Case closed.
+
+f
+
+OSNOV97 A 32ft catamaran was reported to be aground on the rocks near the Cliff House in San Francisco. Both
+Group and Air Station assets were on scene. One PIW that later walked to safety on shore. No pollution potential due to
+no fuel or hazmat onboard. Case closed.
+
+15NOV97 The Tug MARIN SKY reported one of its empty rock barges brushed (allided) the wood piling of the
+Benicia-Martinez S.P. Railroad Bridge while traveling from Falls River to San Rafael Rock Quarry. No POB barge, no
+damage to barge reported. SP Railroad Bridge tested and fully operational. Case transferred to investigations.
+
+MARINE ENVIRONMENT RESPONSE:
+
+02 NOV 97 - The 75 ft steel hulled F/V Excalibur went aground in the surf line past the north jetty of Eureka, CA., witha
+potential of 2200 gals of petroleum products onboard. The responsible party hired contractors to pump the petroleum
+products off of the vessel and refloat it. On 05 NOV 97, the F/V Excalibur had all petroleum products pumped off, and
+the vessel was refloated and towed into humboldt bay.
+
+04 NOV 97 - MSO received notification from Gru Humboldt Bay, the Dredge Newport parted a hydraulic line and
+discharged approx. 400 gals of Clarity Oil, a vegetable based hydraulic oil into the water approx. 31/2 nm off of
+Humboldt bay jetties. The oil created a while milky substance emulsion in the water and dissipated rapidly, no clean up
+was feasible. The spill is still being investigated.
+
+05 NOV 97 - The M/V Kure allided with a part of a pier in Humboldt Bay, CA, and punctured a hole in one of its fuel
+tanks, discharging approx. 5,000 gals of IFO-180 fuel oil into the water. Facing possible devastating impacts to local
+industry and highly sensitive coastal lagoon habitats (Humboldt Bay is home to 9 endangered or threatened species, a
+large fishing and crabbing population and California’s largest commercial oyster mariculture industry) MSO & Cal F&G
+immediately formed a Unified Command and launched an aggressive campaign to contain and clean up the spill. The
+responsible party took responsibility for the spill and the next day joined the unified command and continued the
+aggressive cleanup ops with CG/State monitoring. At its height, the response involved over 400 personnel, with 15
+skimmers, 5 vacuum trucks, and 6000 feet of boom deployed to contain the oil. “Team Coast Guard” assets responding
+included Group, Station, and Air Station Humboldt Bay, Cutters Acushnet, Point Heyer and Buttonwood, and marine
+safety personnel from Pacific Strike Team, MSD Concord, and MSO Portland augmenting the MSO San Francisco on-
+scene workforce. Over 1000 oiled bird impacts were reported, and cleanup costs exceed 7 million dollars, all payable by
+the responsible party. This spill was the source of extremely favorable media attention for the Coast Guard; it was the
+subject of at least 30 newspaper articles and daily TV news coverage for 10 days, often highlighting it as a “model”
+response. Cleanup is now complete with the exception of some passive cleaning on a few beaches. Case pends.
+
+16 NOV 97 - Numerous oiled birds and tarballs were sighted on various beaches in PT Reyes National Seashore,
+CA. On 17 NOV 97, MSO, Cal F&G, National Park Service, National Marine Sanctuary formed a Unified
+-Command to begin wildlife rehabilitation and initiated the investigation to find an RP. This event, which mirrors
+other incidents of shoreline pollution in previous winters, received considerable political attention and was the
+subject of daily TV news reports for a three day period and sporadically for two weeks. Initiating a cleanup, MSO
+
+=== PAGE 11 ===
+accessed the Oil Spill Liability Trust Fund and hired a contractor to clean beaches most heavily impacted by tar
+balls and activated Pacific Strike Team to help monitor. An overflight on 21 NOV spotted fresh oil offshore which,
+after sampling from a CG 110, proved to be from the same source as the tarballs. Over 300 birds have been
+impacted in this case, and the live ones continue to be rehabilitated and released. Aggressive on scene sampling as
+well as vessel sampling undertaken at MSOs Valdez, Honolulu, and San Francisco had determined pollution to be
+either crude or bunker oil, most likely from a vessel source, although no vessel matches have been made.
+Investigation continues, case pends.
+
+19 NOV 97 - A pipeline broke and discharged approx. 1700 gals of San Juaquin Crude into Rhone Poulanc marsh,
+Martinez, CA. A Unified Command as formed with Coast Guard, DFG OSPR and Texaco. Texaco took full
+responsibility and hired contractors to cleanup the oil and to secure the source. Because of the quick action to boom the
+area, no oil reached the carquinez straits with all oil trapped in the marsh. The cleanup is still ongoing. The investigation
+to find the cause of the ruptured pipeline is being conducted by MSD Concord. Case pends.
+
++
+
+!
+
+=== PAGE 12 ===
+USCG MARINE SAFETY OFFICE SAN FRANCISCO BAY
+
+PORT OPERATIONS STATISTICS
+FOR.-01 to 31 December 1997
+
+PORT SAFETY:
+
+1.
+2.
+
+Total Port Safety cases open for period:
+SOLAS Interventions:
+
+Number of vessels requesting/granted Letters of Deviation to enter Bay:
+
+Cases include: Inop Gyro (1)
+Propulsion/Steering Casualties:
+Allisions/Collisions:
+
+Groundings:
+
+POLLUTION RESPONSE:
+
+1
+
+Total reported/investigated pollution incidents
+within MSO SFB AOR:
+
+Civil Penalty Action
+
+Spill, No Source
+
+Spill, No Action Taken
+
+No Spill, Potential Only
+
+No Spill, Unconfirmed Report
+EPA Zone Reports
+
+Discharges of Oil from:
+Deep Draft Vessels
+
+Oil Transfer Facilities
+Military Vessels/Facilities
+
+Federal Fund Cleanups
+Non-Federal Cleanups
+Hazardous Material Releases
+Cases requiring polreps
+
+Tickets Issued
+
+MSO MSD TOTAL
+
+15
+
+CooWN WN
+
+7
+
+oo Oo KF NF
+
+22
+
+CoC OW WU =
+
+28
+
+V1
+
+3/1
+3/1
+
+sete
+
+=== PAGE 13 ===
+SIGNIFICANT CASES:
+
+02 DEC 97 - The tug American Champion with a loaded dump scow reported parting her tow wire while enroute to
+the offshore dumpsite. The tug’s position was 0.5 NM north of the Main Ship Bar Channel. She required no
+assistance. Approximately 45 minutes after initial report, she reported that she had an emergency bridle hooked up
+and she was headed inbound dragging the tow wire. MSO issued a COTP order stating that the tow wire had to be
+retrieved from the bottom before she could enter San Francisco Bay. The tow wire was retrieved the next day. The
+COTP order was rescinded and the vessel was authorized to enter port. Port Safety case closed.
+
+03 DEC 97 - The T/S SEA ROSE allided with the #11 Light in the San Joaquin River while en route to Stockton. The
+vessel reported no injuries, no pollution and no damage to the vessel. The light #11 was submerged after impact.
+Several hours later, while in the Stockton Deep Water Ship Channel, the same vessel collided with a dredge pipe
+section of the Ross Island Sand & Gravel Dredge #7. The vessel reported no injuries, no pollution and minimal
+damage to the vessel. Dredge #7 reported dredge pipeline had parted. Dredge #7 recovered the pipeline to make
+repairs and continued ops. A COTP order was issued to the T/S SEA ROSE requiring the vessel’s class society
+conduct a complete inspection of the hull and repair any damage. Class society attended the vessel and submitted
+report to the MSO. The COTP order was rescinded and the vessel was authorized to depart. Port Safety case closed.
+
+04 DEC 97 - A crane collapsed on Fisherman’s Wharf, Monterey, Ca. spilling approximately 5 gallons of diesel fuel
+into Monterey Bay. MSO personnel investigated and ensured that a proper response was being conducted. In this
+case, the Monterey Fire Department responded and deployed boom around the spill. The responsible party hired a
+contractor who later righted the crane.
+
+10 DEC 97 - The F/V Hedvig sank at its slip in Masons Marina in Bodega Bay, spilling approximately 10 gallons of
+fuel into the water. MSO pollution investigators responded, ensuring that the harbor master had deployed absorbent
+boom and pads to clean up the spill. The responsible party raised the vessel the following day with the help of other
+fisherman and the harbor master. -
+
+12 DEC 97 - While transiting Bulls Head Channel outbound from Avon dock, the T/S IVER GEMINI ran soft
+aground .2NM east of SPRR Bridge. Vessel reported no injuries, no pollution and no damage. Two tugs assisted in
+freeing the vessel from the mud and safely escorted back to Avon dock. COTP order issued requiring class society
+survey. Vessel complied and COTP order was rescinded. Port Safety case closed.
+
+13 DEC 97 - The pilot about the M/V MOKU PAHU reported having a steering failure after clearing the Rio Vista
+Bridge downbound. The problem was found to be with the port steering pump and the starboard steering pump was
+fully functional. The vessel anchored at New York Point to further assess the situation. Approximately 2 hours later,
+the vessel reported the problem was due to sticking solenoids in the port steering gear and that the problem was fixed.
+The vessel was given permission to depart for sea. Port Safety Case Closed.
+
+14 DEC 97 - The Tug EAGLE reported a partial main engine casualty while towing a loaded oil barge, Barge
+Jovalan, approximately 7NM WNW off Pillar Point. No injuries, no pollution and no damage to the vessel or barge
+were reported. Media interest low. The tug and barge were anchored by the towing gear and remained stable in their
+position. The EAGLE reported the problem with the engine was in the fuel system due to poor fuel. The tug owner
+arranged for relief tugs to tow the Tank Barge Jovalan into San Francisco Bay with the EAGLE following the tugs
+and barge. USCGC Active was deployed, monitored the vessels until tugs arrived and escorted the vessels into San
+Francisco Bay. The EAGLE and JOVALAN were safely moored at SF Pier 15. Port Safety case closed.
+
+14 DEC 97 - The T/S SEA ROSE reported a loss of propulsion approximately 2NM west of Point Bonita. Cause of
+casualty was reported to be failure of cooling pump. Vessel required to and did have secondary working pump.
+Vessel authorized to depart. Port Safety case closed.
+
+19 DEC 97 - MSO issued an administrative order to the owner of the M/V Yakima which sank at Hunters Point in
+November. This order was issued in response to the slow action in raising the tug and to ensure that the owner was
+
+=== PAGE 14 ===
+maintaining booms and sorbents on scene to capture light diesel sheen which tug continued to emit. MSO gained
+immediate compliance by the owner who compiled salvage plan the same day and tightened up cleanup maintenance.
+The tug was raised on 6 Jan and is being moved to Antioch for further repairs. Case closed.
+
+21 DEC 97 - The tug American Contender, with an empty dump scow, parted her tow wire while returning from the
+offshore disposal site. The tug American Champion was dispatched to help the American Contender recover the tow
+and 1400 feet of tow cable in the heavy seas. After retrieving the tow, the American Champion sought shelter in Half
+Moon Bay due to the sea conditions. The following day, the tug and tow safely returned.
+
+22 DEC 97 - The tug SKY reported parting a tow wire and had changed their towing configuration from pushing to
+an astern tow. The tug’s position was north of the Richmond San Rafael Bridge and was towing 3 empty rock barges.
+The winds were strong out of the north gusting to over 35 knots. The SKY reported needing no assistance and later
+reported mooring safely at the dock.
+
+U
+
+26 DEC 97 - The M/V DELTA PRIDE experienced a loss of propulsion and was reported to be aground with the
+vessel’s bow stuck in the mud, across from the US Steel Dock in Pittsburg. The vessel reported no injuries, no
+pollution and no damage. Two assist tugs were on scene and were able to free the vessel from the mud. The tugs
+then moored the vessel safely to the US Steel Dock. The vessel was attended by class society and a copy of the
+survey report was sent to the MSO. Port Safety case closed.
+
+28 DEC 97 - USCG Station Carquinez recovered an unmarked 55 gallon drum from the rip rap bank adjacent to
+Station Carquinez. The plastic 55 gallon drum was placed near the Station Carquinez main office. The next day
+MSD Concord responded to reports that the drum, approximately 1/3 full, was leaking an unknown oil-like substance.
+MSD Concord could not determine a responsible party and requested federal funding to remove the drum. The
+CERCLA fund was opened for the removal of the drum and a contractor was hired to overpack and transport the
+drum for disposal.
+
+30DEC97 - Station Carquinez reported to the MSO that a flotilla made up of two tugs and one barge moored together
+within Anchorage 24 had dragged anchor and grounded on a small islet off Benicia Point. The flotilla allided with the
+City of Benicia Piers with the stern of the barge soft aground. The tugs were estimated to have 4000 gallons of diesel
+and approximately 200 gallons of lube oil onboard. There was no oil pollution potential from the barge. The COTP
+determined that the flotilla posed a potential hazard to navigation and a pollution threat to the environment and issued
+a issued a COTP order for the owner to re-anchor and secure the vessels, and remove all petroleum products on board
+the vessels. On 02JAN98, a second COTP Order was issued for the owner to remove the vessels from Anchorage
+22/24 in the interest of protecting the environment and the safety of the vessels and property in the area. The owner
+is currently developing a plan to remove and reposition the vessels.
+
+=== PAGE 15 ===
+HUMBOLDT BAY OIL SPILL COST SUMMARY
+
+FEDERAL - $575,000
+
+STATE $500,000
+
+CONTRACTORS $8,893,000
+
+SUPPORT VENDORS $247,000
+
+WASTE DISPOSAL $275,000
+
+TOTAL $10,490,000...
+
+These cost do not include fines, penalties, claims, NRDA, legal or vessel
+repair costs.
+
+Spill- Novembee, 1497
+
+=== PAGE 16 ===
+“S]USMIAAOU paz1008e [[B PUB SJUEUTEAOUL poy1oosoUN [BJO [2401 OY} SI SJUSMIEAOU [BIO], “p
+“yueuIeAOM oY} BuLMp payisuws} euoz Yous UT pazuMod st JUSWOAOUT ATA “g
+
+“OU0Z BY} IO} BJUSTEAOUT 1840} Jo JUaoIed ore saZequaosed [Ty “Z
+
+“permbad ore 8}10080 a1aym seuoz 10J pojou ATUO Bt uoryeurIOsUy “1
+
+:8990N
+*LYFVI LOOT %GO'ST 68 %00°0 0 AWIDST 6EP 1S ST 683 se8req yuey,
+*ETTE E9Z'S %LIOE 9LS %00°0 0 %VY'6S 820'T %89'VE 699 sdrys yue,
+%O8'Sh O88'E %SL'8P ST6 %00°0 0 HIT SE Lov'T %68'6V 8h6 SJUSUIBAOUT poy1oosy
+HET BEET  %0B'SS LIv %00°00T_ &I %LY6T T89 %EM TT 18s se8req yuL,
+%88'SE 609% %LO'6Z 9r9 %00°0 0 %8S' BE BEET ALV'SE TEL sdrys yu,
+%0S PS IVES %BSIG £96 %00°00T &T %v8'LS 810% %IT'OS 396 SJUSUIOAOU! Po}100S9u/)
+TL&‘L 8L8'T &T 0sr‘e 006‘T SJUSUIGAOU [BIO],
+
+1230], % 99u0Z  % # 02u07Z % Z su0z % [I ou0z auoz Aq s}WaUIDAOW]
+
+“THO YORE Toy SyUEMeAOUT eBTEq pe}10dse 2p syUOUIEAOW drys yu} [2103 Jo JWeored ore eAogE sadequsoIeg
+
+%L9'6T LOL syUSMIEAOU O81eq YUBy po}toosouG
+%06'FT 18g syUSUIeACW a81eq FUR} poyi00sq
+%9S'bE 8re'T s]UsWeAOU e81eq YURI,
+%b9'9E 6ab'T syuSMeAOU drys yUuB} peyzooseuy—)
+ACL'8S SZI'T syuouleaow drys yue} poyl0osy
+%bP'S9 5990'S sqyuswaaoul drys yuey,
+006‘e S}USUIaAOUI OB1eq poysoose 2 syUsMIaAOUI drys xuV,
+OIL Avg ooslouviy UBg 0} sTeATIIe IexUB],
+
+s[¥}0O,, uoysoy Avg oostouvlg ueg
+
+L661 104 JAoday osnoysuries[Dg Avg oostouely ues
+
+=== PAGE 17 ===
+AIS LT
+%10'8S
+%8SOV
+
+*%V9'GT
+%60'6E
+%EL VG
+
+90T %LB 61
+oLt *EV'6S
+812 %IE'6V
+
+96 %TG'0S
+OG %ET'OE
+988 %v9'0S
+
+v9
+
+Té
+9P
+LL
+
+bE
+LY
+6L
+
+99T
+
+“sqWeureaoul pe}ioose [[e puw sjUeUIeAoUr poylooseuN [Je Jo [B40] OY ST szUeUEAOU [eqOI, ‘|
+“qUeUIeAOUI oY} SULINp peqisuws} euoZ Yowe UT pozuNod st yeWeAOU AIOAT “¢
+
+“@UOZ OY} JO} S}USWEAOUT [8403 Jo yUecIed exw seSvquoosed [Ty
+
+‘pormnbes ore sq1oose alaym seuoz Jj pajou ATuo st woryeUIOjUy *]
+
+%00'0
+%00°0
+%00'0
+
+%00'00T
+%00'0
+%00°00T
+
+ooo
+
+NON
+
+ELTON
+%E9' V1 eV %GL'6T GE sesieq YURI,
+%EV96 = LL *ISO0E bP sdiys yue],
+%680b = 08T %00'09~—s«i8 SJUSUTBAOUT Pa}10987]
+“EE OT BF %b9'S vt sadieq yuRy,
+AIC IT %*IETH LI sdiys yuey,
+%81'69 = PLT %00'09 ~=—«18 SJUSBAOU Pay1oosou
+6G sol SyUSUIBAOTI [210],
+
+% Te}OL % 9g au0Z %  au0z % Z auoz % [ auoz auoz Aq syueuraaojy
+
+‘o
+
+“Woy Yous Joy syUeULeAoU o81Eq poy100se 7p syueWEAOUL drys YUB, [e409 Jo JUeored ere eAogE seSuzUsoIEg
+
+%66'FT
+ATV VT
+%6E'6S
+
+%GL'LE
+%0S'0%
+%GEE9
+
+eg
+09
+Zot
+
+TéT
+98
+916
+
+LVE
+
+8g
+
+syUSMIeACMA aS1eq YUL} peyooseug
+syWeMeAOU os1eq YUL} poy10osy
+SJUSWAAOUL eS1eq Yu],
+
+syuomeaoul drys yue, peyzooseu
+syueMeAoM diqs yuR} pey10osq
+sJUSMIeAOU! drys YURI,
+
+SJUSUISAOUT a81Bq paysoose 79 sjUeMEAOUT drys YURI,
+
+Avg OostouRIy UG 0} STRALIIE JeyUR,
+
+s[ej0L uordoy Avg oosfouulry ueg
+
+L66T
+
+IOqUIDAON IOg JAOdsYy ssnoysurIvs[D Avg oostouviyg ues
+
+=== PAGE 18 ===
+‘SJU@UIEAOU! pejJ00So [[@ PUB SJUSUIEAOU pey1ooseuN [[e Jo [840} OY} SI SJUSteAOML [BIO], “F
+‘queueaowl ey} SuLINp pezisuBsy eu0z Yowe UI pequnod st yueuleAow A10Aq “gE
+
+*9U0Z OY} 10} SJUSUTeAOUI [B40} Jo JUsoIed ere seseqUsoIed [Ty °Z
+
+‘permbed ore s}1oose e104 SOUOZ OJ peyoU ATUO ST UOTYBULAOJUT *T
+
+:890]0N,
+*LBCT  6L *ISLT 6B %00°0 0 %*9601 ZF %*v8 IT st seBreq yuRL,
+%81'86 SLT %61'96 HH %00'0 0 %LEVE LL %*ISVE 6G sdrys quel,
+*VOTR 693 “Ivey =EL %00°0 0 %EE'LE GOT *90°9F = OL S}USWIOAOU Po}1008]
+%VS St BIT %60'3S = LE %00°00T & *I1'8T = eg *ITVEL 06 seBreq Yue],
+%6L'0b 096 %ELVE 8G %00°0 0 %CG bb OT %6L0F 69 sdrys yuey,
+%96'8S BOE %G9°9G 96 %00°00T = & %LOCI =—-EBT *I6EI 68 SJUSMLOAOUT Po}AOoseu/)
+v9 89T j 663 eal S]USUTOAOT [BIO],
+
+% [eo] % 99007 % #£«;> 2007 % v suo0z % [I euo0z auoz Aq sztauraaojy
+
+“Wez Yove OJ syUSTUSAOU ag1eq peytoose 29 SJUSUIeAOU drys yuBy [8403 Jo queoied 918 eAogB sesequeoleg
+
+%ES LI 79 SJUSUTBAOCUI a81eq YU} posooseul)
+%86 TT ev S}USUIGACU eS.1eq YUB} poy10osyy
+%18'6S LOT syUSMIEAOM o31eq YURI,
+%09'LE get syusmeaom drys Yue, pey1ooseuy)
+%BL'VS 68 syuemeaoul drys yuey poez10osay
+%0V'S9 ves sjueureaoul drys yuRy,
+6g¢ syUSUISAOU eS1eq Pe}l0ose 2p syueWeAOM drys yueJ,
+LS Aeg Oosouersy UBS 0} STRAY LeyUeY,
+
+s[ejOL wopdoy Avg oostouury ueg
+
+L66T
+Ioquisseq 10g WAOdey ssnoysurivs[D Avg oostouRIy ues
+
+=== PAGE 19 ===
+90q AON ~o deg Bny ine unc Kew idy Jey qe4 uer
+
+—— f 0
+0S
+S]UeWaAOW diys Yue} payeinBaiu)  —e—
+> OOL
+sjuawenow abjeq payoosy Ke
+SjueWaAOW diys Yue} payoosy ) —y— - OSL
+S]U@WAOW diys yue, —F—
+syuawaaow + ooz
+abieq payoose 9 syuswiecow diys yuey —e—
+Aeg oosioues4 ueg 0} sjeAle Joyuey —e— F oz
+Keg Oos|oues4 Ug 0} SJBALUE JaSsoA 1e}01 +,
+ae ~T 00€
+ae NGO wn Bee fe | ge
+
+A A A ts eens oor
+
+L661 40} Aeg oosjoues4 ues U! s}UBWAAOW U0DSq |e}0)
+
+=== PAGE 20 ===
+sofieq payoosy xe
+sdiys yue} payoosy  —_ —e—
+S]UBWAAOLU payoosy —e—
+sdiys yue} payeinBouun —a—
+SJUBWIBAOW [2}O | —e—
+
+|
+
+99d
+
+poe
+i
+
+AON ~po das Bny nr unr Kew idy Jey qe4 uer
+
+266} 40} Sje}O] | BUOZ
+
+02
+
+Ov
+
+09
+
+08
+
+OOL
+
+lord
+
+OvL
+
+O91
+
+O8L
+
+002
+
+=== PAGE 21 ===
+99g AON po das Bny ine unr Aew idy Jew qa uer
+
+<— Gia Zz
+sefieq payoosy —%— >. <>
+
+sdiys yue} payoosy 3 e—
+s}U9WaAOW peyoosy re
+sdiys yue} peyeinBasuq —a—
+SJUSWAAOW [e}0 | ~e—
+
+L6GL 40} sjeJO] Z Bu0Z
+
+os
+
+ool
+
+OSL
+
+002
+
+osz
+
+00€
+
+ose
+
+=== PAGE 22 ===
+sefieq peyoosg Ke
+sdiys yue} peyoosy ye
+S}U@WAaAOW payoosy —¥—
+sdiys yue} pajeinBoun —a—
+S]USWEAOW |2}0 | —e—
+
+99q AON ~po das 6ny ine unr Aew idy Jew qe
+
+L66L 40} Sje}O] 9 BUOZ
+
+OOL
+
+0c)
+
+Ort
+
+O9L
+
+ost
+
+002
+
+=== PAGE 23 ===
+PREVENTION THROUGH PEQPLE SUBCOMMITTEE
+of the
+HARBOR SAFETY COMMITTEE
+
+December O02, 1997 Meeting Notes
+Called to order at 1005. Present: Committee members
+
+Lundeberg, Garich, Brown and Gosling. Also present:
+Smith, Seariver.
+
+Richard
+
+estions about possible areas
+
+The meeting was devoted to sugg
+n no particular order:
+
+of interest to the Committee. I
+
+Compilation of various rules and standards by those agencies
+which regulate maritime and Fueling procedures (i.e.: State
+Lands, Sheriffs' Depts, OSPR, u.S.C.G., Fish & Game, OSHA).
+Licensing requirements for fueling personnel, training and
+licensing of crews, recreational boaters, fishermen, all
+
+towing vessels.
+
+Foreign vessels: Training requirements vs. U.S. crews; radio
+communications, tests for English language
+proficiency, manning requirements vs. U.S.
+vessels, rules and standards if different
+From those required of US vessels.
+
+Obtain I.M.0. requirements for radio use.
+
+Emphasis on personnel training vs. greater crew numbers.
+
+It was requested that as much printed material regarding
+above considerations be made available at or prior to the
+next meeting of the committee.
+
+Next meeting: January 21, 1998, 1000 - 1200.
+
+Foc} of Oaxlen4 Rom ©\\

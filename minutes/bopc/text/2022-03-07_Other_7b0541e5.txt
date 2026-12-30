@@ -1,0 +1,245 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2022/04/8921IN3.pdf
+TITLE: 8921IN~2
+
+=== PAGE 1 ===
+A 1 Transmission and
+Marine INC
+1930 W. Winton Ave# 9,
+10, 11
+Hayward, CA 94545 US
+
+
+
+
+INVOICE
+BILL TO                    SHIP TO                             INVOICE # 3248
+                                                                   DATE 08/09/2021
+San Francisco Bar Pilots   San Francisco Bar Pilots            DUE DATE 08/09/2021
+Pier 9 East End            Pier 9 East End                        TERMS Due on receipt
+San Francisco, Ca 941 11   San Francisco, Ca 94111
+
+
+
+P.O. NUMBER                 SPEC NO.                        SERIAL NO.
+PV SF STBD                  STBD SIDE-                      SE4045Z005047
+
+
+ DATE         ACTIVITY                                QTY        RATE               AMOUNT
+
+
+
+
+--                                                     I
+                                                       I
+                                                                - --
+                                                                 1111
+
+ --                                                    I
+                                                       I
+                                                                --                       1111
+                                                                                         1111
+
+  --                                                   I
+                                                       I
+                                                                   --
+                                                                 1111
+                                                                 1111
+
+   - -                                                 I
+                                                                    -
+                                                                 1111
+
+=== PAGE 2 ===
+DATE   ACTIVITY   QTY   RATE   AMOUNT
+
+=== PAGE 3 ===
+--
+DATE     ACTIVITY   QTY
+
+                     I
+                          ....-
+                           RATE
+
+                                     ..
+                                  AMOUNT
+
+
+
+
+ --
+                     I
+                                   --
+                     I
+                     I
+                          --         ..
+  -                  I
+                                    -..
+  --                 I
+                     I
+                           --        ....
+   --                I
+                     I    ....-   --
+    -               ■
+
+
+
+
+    --               I
+                     I
+                          -- -..
+
+=== PAGE 4 ===
+DATE     ACTIVITY   QTY   RATE   AMOUNT
+
+
+
+
+    --               I
+                     I
+                          1111
+
+                           -- --
+     -               I            1111
+
+
+
+
+--                   I
+                     I
+                          -- --
+ -                   I
+                            -     1111
+
+
+
+
+ --                  I
+                     I
+                           -- -   1111
+
+
+  --                 I
+                     I
+                            --    1111
+                                  1111
+
+   --                I
+                     I
+                          1111
+                          1111
+                               --
+    -                I
+                            -     1111
+
+
+     -               I    1111
+                               -
+     -               I
+                            -     1111
+
+=== PAGE 5 ===
+ --                         -- --
+DATE   ACTIVITY   QTY   RATE    AMOUNT
+
+                   I
+                   I
+
+
+  --               I
+                   I
+                             -- --
+   --              I
+                   I
+                        -- --
+    -             ■
+                              - -
+    --            ■
+                   I
+                              -- --
+     -             I
+                          - -
+     --            I
+                   I
+                          -- --
+      --           I
+                   I
+                           -- --
+       --          I
+                   I
+                            -- --
+        -          I
+                               - -
+        --         I
+                   I
+                         -- --
+-- -               I
+                   I
+                        -- --
+
+=== PAGE 6 ===
+          -
+DATE    ACTIVITY   QTY    RATE             AMOUNT
+
+
+
+
+--                  I
+                    I
+                       --                   --
+ --                 I
+                    I
+                        --                  --
+  --                I
+                    I
+                     --                     --
+   --               I
+                    I
+                        --                   --
+    --              I
+                    I
+                          --                    --
+     -              I
+                         -                    -
+     -              I
+                         -                    -
+     --            ■
+                    I
+                           --                  --
+      --           I
+                    I
+                         --                   --
+       --             --                   --
+                                 Subtotal: 16,791.37
+
+                    I
+                   ■
+
+        -          - -                         -
+        -          ■
+                       -                    -
+                                  Subtotal: 6,570.00
+
+=== PAGE 7 ===
+-                         -                       -
+DATE   ACTIVITY         QTY           RATE        AMOUNT
+
+                          I
+
+
+
+-                         -
+                          I
+                                                  -
+                       -- --                      --
+                          -
+                          I
+
+                        - -                        --
+                  SUBTOTAL                       25,143.80
+                  TAX                                 0.00
+                  TOTAL                          25,143.80
+                  BALANCE DUE
+                                             $25,143.80
+
+                          61000-700
+                          64000-700

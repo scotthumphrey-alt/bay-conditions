@@ -1,0 +1,46 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/08C-05-2025-06-26-Johnston-April-May-Log-Comparison.pdf
+TITLE: 20-10 Johnston April-May Log Comparison (as presented at June 26, 2025, Board meeting)
+
+=== PAGE 1 ===
+JOHNSTON SUBMITTED WORK LOG 4/10/25-5/07/25   JOHNSTON CORRECTED WORK LOG 4/10/25-5/07/25
+
+  DATE     CODE    TRIP     TRIP      TRIP      DATE     CODE     TRIP     TRIP    TRIP
+ 10-Apr            251                         10-Apr             251      252
+ 11-Apr            252                         11-Apr             253
+ 12-Apr            253                         12-Apr    D/O
+ 13-Apr            254                         13-Apr             254      255
+ 14-Apr            255                         14-Apr    D/O
+ 15-Apr    D/O                                 15-Apr    D/O
+ 16-Apr     E                                  16-Apr     E
+ 17-Apr     F                                  17-Apr     F
+ 18-Apr     F                                  18-Apr     F
+ 19-Apr     F                                  19-Apr     F
+ 20-Apr     F                                  20-Apr     F
+ 21-Apr     F                                  21-Apr     F
+ 22-Apr     F                                  22-Apr     F
+ 23-Apr            256                         23-Apr             256
+ 24-Apr            257                         24-Apr    D/O
+ 25-Apr            258                         25-Apr             257      258
+ 26-Apr            259                         26-Apr             259
+ 27-Apr            260       261               27-Apr             260      261
+ 28-Apr            262                         28-Apr    D/O
+ 29-Apr            263                         29-Apr             262      263
+ 30-Apr            264                         30-Apr             264
+ 1-May     D/O                                 1-May     D/O
+ 2-May             265                         2-May              265
+ 3-May             266                         3-May              266
+ 4-May     D/O                                 4-May     D/O
+ 5-May             267       268               5-May              267      268
+ 6-May             269                         6-May              269
+ 7-May                                         7-May
+
+           SUBMITTED BREAKDOWN                           CORRECTED BREAKDOWN
+              4/10-5/07: 28 DAYS                             4/10-5/07: 28 DAYS
+  EVAL:     1                                   EVAL:      1
+TESTING:    0                                 TESTING:     0
+ FAMILY:    6                                  FAMILY:     6
+ STUDY:     0                                  STUDY:      0
+   ILL:     0                                    ILL:      0
+  D/O:      3                                   D/O:       7
+ WORK:     18                                  WORK:      14
+ TOTAL:    28                                  TOTAL:     28

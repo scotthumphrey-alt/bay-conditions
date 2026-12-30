@@ -1,0 +1,48 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/11/8B-10_Oct20_Rolling-24Mos.pdf
+TITLE: 8B 10_Oct’20_Rolling 24Mos
+
+=== PAGE 1 ===
+SAN FRANCISCO BAR PILOTS
+SHIP MOVEMENTS
+
+
+                                                                                                                                                                                                                                                                                                                                   TOTAL
+                                                                                                                                                                                                                                                                                                                                  Rolling 12
+                                      Nov-18 Dec-18       Jan-19 Feb-19 Mar-19 Apr-19 May-19 Jun-19                              Jul-19 Aug-19 Sep-19 Oct-19 Nov-19                                    Dec-19        Jan-20        Feb-20 Mar-20             Apr-20 May-20       Jun-20    Jul-20 Aug-20       Sep-20    Oct-20     MOS
+BAR CROSSINGS                          504       541       562       514       533        534          559          501           544           530           564           602           502           520           537           457          472          497       428       407       445       484       452       475      5,676
+BAY MOVES                              131       145       167       181       195        148          158          126           151           151           128           160           148           152           165           131          125          124       101        87       118       104       139       137      1,531
+RIVER MOVES                             43        46        49        46        42         52           62           50            46            39            51            39            29            44            38            41           41           64        55        37        46        48        54        50        547
+TOTAL                                  678       732       778       741       770        734          779          677           741           720           743           801           679           716           740           629          638          685       584       531       609       636       645       662      7,754
+
+                                                                                                                                     San Francisco Bar Pilots
+                                                                                                                           Bar Crossings & Moves - Rolling 24 Months
+
+                                900
+
+                                800
+
+                                700
+
+                                600
+                   # of moves
+
+
+
+
+                                500
+
+                                400
+
+                                300
+
+                                200
+
+                                100
+
+                                 0
+                                        43434     43465     43466     43497      43525      43556        43586        43617          43647         43678         43709         43739         43770         43800        43831         43862        43891       43922     43952     43983    44013     44044     44075    44105
+              RIVER MOVES                43         46        49        46        42             52           62           50            46            39            51            39            29            44            38            41           41       64        55       37        46        48       54        50
+              BAY MOVES                  131       145       167        181       195        148          158              126           151           151           128           160           148           152           165       131          125          124      101       87       118       104       139      137
+              BAR CROSSINGS              504       541       562        514       533        534          559              501           544           530           564           602           502           520           537       457          472          497      428       407      445       484       452      475
+                                                #REF!     #REF!     #REF!     #REF!      #REF!        #REF!        #REF!         #REF!         #REF!         #REF!         #REF!         #REF!         #REF!         #REF!         #REF!        #REF!        #REF!     #REF!     #REF!     #REF!     #REF!     #REF!
+Total Moves                              678       732       778       741       770        734          779          677           741           720           743           801            679           716           740           629          638          685       584       531       609       636       645      662

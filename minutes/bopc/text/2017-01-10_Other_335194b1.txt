@@ -1,0 +1,39 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2016/08/Precision-System-Software-Comparisons.pdf
+TITLE: precision-system-software-comparisons
+
+=== PAGE 1 ===
+                                     SFBP NAV TECH - PRECISION DOCKING SYSTEM SOFTWARE COMPARISONS
+Manufacturer                                                  QPS           Trelleborg / Marimatech                    SEAiq
+Origin                                                   The Netherlands            Denmark                             USA
+Model                                                        Qastor                  SafePilot                      SEAiq Pilot
+Platform                                                    Windows                   iPad                   Windows/iPad/Mac/Android
+Compatible with multiple sensors                              Yes           Maybe - With Configuration                 Yes
+Server Support                                                Yes                      Yes                             Yes
+                  Charts
+Electronic Navigation Charts - ENC                             Yes                      Yes                              Yes
+Bathymetric ENC Capable                                        Yes                      Yes                              Yes
+Raster Chart Capable                                           No                       No                               Yes
+US/NOAA Direct Chart Upload                                    No                       No                               Yes
+                  Screen
+Day/Night colors                                                Yes                     Yes                              Yes
+Touch Screen Capable                                            Yes                     Yes                              Yes
+Customizable Layout                                      Yes - some items               No                        Yes - some items
+          Initialization - Setup
+Simple - Quick                                                 No                   Yes - Very                     Yes - Medium
+          Vessel Presentation
+Vessel Dynamics - Precision                                    Yes                      Yes                              Yes
+Vessel Prediction                                              Yes                      Yes                              Yes
+        Other Piloting Functions
+Meeting Points w/other vessels                                 Yes                      Yes                               Yes
+Routes                                                         Yes                      Yes                               Yes
+Fender/Dock Lines w/distance                                   Unk                      Yes                               Yes
+PORTS Met/Hydro Display                                        No                 Yes - via server                Yes - via internet
+                   Cost
+Subscription Method                                            No              Yes - $1018 per year              Yes - $360 per year
+Support cost w/subscription                                    n/a                 0$ - included                    0$ - included
+Direct Purchase                                              $2,140                   $4,240                              No
+Support cost w/ Direct Purchase                           $214 per year           $612 per year                           n/a
+                                                                                                      SFBP
+4 year cost w/Subscription                                     n/a                   $4,072           PLAN            $1,440
+4 Year cost w/Direct Purchase                                $2,996                  $6,688                             n/a
+note: cost excludes display unit, purchased separately

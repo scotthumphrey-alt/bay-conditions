@@ -1,0 +1,58 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/07/Navigation-Technology-Costs-07-2020-R.pdf
+TITLE: Navigation Technology Costs – 07-2020
+
+=== PAGE 1 ===
+                 NAVIGATION TECHNOLOGY FINAL COST/ESTIMATE
+
+                                                        26-Jun-19      27-Jun-19           23-Jul-20     23-Jul-20
+future costs in blue ink                                             FINAL COST +                      FINAL COST +
+                                                        Disburse-                          Revised
+                                                         ments        PROJECTED             Costs       PROJECTED
+                                                                     FUTURE COST                       FUTURE COST
+PRECISION DOCKING SYSTEM
+A. Precision Docking System - Trelleborg
+ 1. Cat II - Hardware (6 units)                                     $       91,899                     $     91,899
+ 2. Software (12 units) - SafePilot                                 $       21,112                     $     21,112
+ 3. Service Contract                                                $       30,592                     $     30,592
+
+B. Precision Docking System - non-Trelleborg
+ 1. UPS/Customs                                                     $          524                     $        524
+ 2. iPad/Apple Extended Warranty                                    $       14,314                     $     14,314
+ 3. E-Pilot Gear Carry Bags                                         $        1,077                     $      1,077
+ 4. Hardware Not Included in Prelimary Est.                         $        3,094                     $      3,094
+ Broadband
+ Server Integration Fees
+ CA Use Tax                                                      $           7,811                     $      7,811
+ Annual Software License Fees--Paid                     $ 20,987 $          43,039                     $     63,403 *
+ Annual Software License Fees                                    $          21,545                     $      1,181
+ SEAiq License Subscription/ Data Fees                                                 $       15,840 $      15,840
+SUBTOTAL                                                            $      235,008                    $     250,848
+
+ENHANCED ROUTE PILOTING SYSTEM
+C. Hardware - CAT XT (124 units) - Trelleborg                       $      419,052                     $    419,052
+D. Extended Warranty - 3 years                                      $      154,077                     $    154,077
+E. Route Piloting - non Trelleborg Costs
+  5. UPS/Customs                                                    $          946                     $        946
+  6. Laptops (62 total)                                             $       78,768                     $     78,768
+  7. Rosepoint Software (6 licenses)                                $       10,914                     $     10,914
+  8. CA Use Tax--Paid                                               $       35,619                     $     35,619
+  9. License Support/Update                                         $      100,905     $     (100,905) $        -
+SEAiq License Subscription/ Data Fees                                                  $       81,840 $      81,840
+Apple I-Pad Pro + 2 Year Warranty                                                      $       79,311 $      79,311
+SUBTOTAL                                                            $      800,281                     $    860,528
+
+FINANCE COSTS
+   Line of Credit Fee                                               $        4,850                     $      4,850
+   Finance Costs 2017                                                                                  $     23,204
+   Finance Costs 2018                                                                                  $     36,061
+   Finance Costs 2019                                                                                  $     21,487
+   Finance Costs 2020                                                                                  $      4,144
+SUBTOTAL                                                            $       89,746                     $     89,746
+
+TOTAL                                                               $    1,125,036                     $   1,201,122
+
+Board Approved                                                      $    1,002,586     $     (100,905) $   1,022,950
+Projected for Future Approval                                       $      122,449     $      176,991 $      178,172
+TOTAL                                                               $    1,125,036     $       76,086 $    1,201,122
+
+* $20,363.62 of the $21,545 Annual Software License Fees was expended in April 2020.

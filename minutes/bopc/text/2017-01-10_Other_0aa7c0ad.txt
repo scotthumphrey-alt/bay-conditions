@@ -1,0 +1,42 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2016/08/Route-PPU-System-Hardware-Comparisons.pdf
+TITLE: route-ppu-system-hardware-comparisons
+
+=== PAGE 1 ===
+                                                  SFBP NAV TECH - ROUTE PILOTING SYSTEM HARDWARE COMPARISONS
+Manufacturer                             Trelleborg / Marimatech                             Raven Marine                        Navicom Dynamics                          AD Navigation
+Origin                                             Denmark                                        USA                               New Zealand                                Norway
+Model                                             CAT ROT XT                             Revolve and Invicta 211                   GyroPilot Plus                              ADQ-3
+                                     Identical pair of devices. 1 functions         2 separate devices. 1 functions as      2 separate similar devices. 1           2 separate similar devices. 1
+Description                              as ROT sensor and the other                ROT sensor, the other funtions as    functions as ROT sensor, the other      functions as ROT sensor, the other
+                                          functions as GNSS receiver                         GNSS receiver                   funtions as GNSS receiver               funtions as GNSS receiver
+Compatible with multiple softwares                     Yes                                         Yes                                   Yes                                     Yes
+Interchangeable                                        Yes                                         No                                    No                                      No
+Kalman Filtering                                       Yes                                         No                                    No                                     unk
+              ROT Device
+Heading Resolution                                 0.1 deg                                         unk                                 0.1 deg                                 0.1deg
+ROT Accuracy                                    <0.5 deg/min                                       unk                              <0.5 deg/min                            0.5 deg/min
+Battery Life                                       16 hrs                                         15 hrs                               15 hrs                                  56 hrs
+Connection Method                                   WiFi                                        Bluetooth                    WiFi and Bluetooth models                          WiFi
+Size - Dimensions                              138x100x25 mm                                 114x79x24 mm                          120x75x40 mm                           180x100x32 mm
+Weight                                              420g                                           186g                                 300g                                    390g
+IP Rating (Weatherproof)                            IP 67                                n/a - not weatherproof                         IP 65
+              GPS Device
+mGNSS                                  Yes - L1 GPS/GLONASS/BEIDOU                                 No                          Yes L1 GPS/GLONASS                                unk
+WAAS                                                 Yes                                           Yes                                  Yes                                      unk
+DGPS (beacon)                                         No                                           Yes                                   No                                      unk
+Position Accuracy                                  <0.7m                                          <1m                                   unk                                      unk
+Speed Accuracy                                    1cm/sec                                         unk                                   unk                                      unk
+Battery Life                                        16 hrs                                       16 hrs                             approx 30 hrs                                unk
+Connection Method                                    WiFi                                      Bluetooth                     WiFi and Bluetooth models                           unk
+Size - Dimensions                              138x100x25 mm                                200x100x50 mm                          120x75x40 mm                                  unk
+Weight                                               420g                                         995g                                  300g                                     unk
+IP Rating (Weatherproof)                            IP 67                                        IP 66                                  unk                                      unk
+                  Cost
+Unit Price                                        Pair $6,360                                  ROT $4,995                            Pair $2,720                             Pair $2,990
+                                                                                               GPS $6,995
+Warranty/Service Plan 4 years                       $2,332        SFBP                           $2,085                                $1,088                                   $870
+Estimated Total 4 year cost                         $8,692        PLAN                          $14,075                                $3,808                                  $3,860
+                                                                                                                         This system still in development/BETA   This system still in development/BETA
+Useage Status                            In production and in use                      In production and in use                            status                                  status
+
+                                                                              Route PPU System Hardware Comparisons FINAL v1.0                                                                           Page 1

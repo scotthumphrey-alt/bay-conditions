@@ -1,0 +1,920 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/07/6A_2-July-PMSA-West-Coast-Trade-Report-R.pdf
+TITLE: 2 July PMSA West Coast Trade Report
+
+=== PAGE 1 ===
+                                 West Coast Trade Report
+                                                                                                                     July 2020
+
+                                                                                                 BOPC Received
+First Glimpse at the June TEU Numbers                                                              07-24-2020
+
+
+
+June’s container trade numbers are expected to be down       North of the border in British Columbia, Vancouver eked
+from a year ago, but by margins much less ghastly than       out a 1.8% increase in inbound loads, but inbound loads
+May’s collapse. In its July 8 outlook, the National Retail   slid by 16.3% at Prince Rupert.
+Federation’s Global Port Tracker (GPT) predicted that
+                                                             Elsewhere, Maryland reported a 4.9% decline in inbound
+container import traffic in June will be off by 5.8% from
+                                                             loads, while the Port of Virginia was down by 15.2%. Along
+a year earlier. That is certainly more optimistic than the
+                                                             the Gulf Coast, inbound loads at Houston were down
+12.9% drop the GPT foresaw just a month earlier.
+                                                             15.2%.
+So what are the early reporting ports telling us so far
+                                                             On the export side of the ledger, loaded outbound TEUs
+about June?
+                                                             were off by 21.3% at Los Angeles and by 12.2% at Long
+The first of the big ports to report June tallies was        Beach, leaving the San Pedro Bay down 16.9% from last
+Oakland, which actually saw an increase in inbound           June. Oakland posted a 5.7% year-over-year decline, and
+loaded TEUs, albeit of only 1.9%. But that was pretty        the NWSA ports witnessed an 8.0% slide from last June.
+much all the good news for U.S. West Coast ports. Long       Altogether, outbound loads through the Big Five USWC
+Beach sustained a 9.3% decline in inbound loads, while       container ports were off by 13.3% from a year earlier.
+next door at the Port of Los Angeles inbound loads
+                                                             To the north, outbound loads fell by 17.4% at Vancouver,
+were down 6.8%. Together, the two San Pedro Bay ports
+                                                             but Prince Rupert saw a 12.2% increase, leaving the two
+handled 8.0% fewer loaded inbound TEUs than they had a
+                                                             British Columbia ports 13.6% short of last year’s outbound
+year earlier. Worse were the numbers from the Northwest
+                                                             trade.
+Seaport Alliance Ports of Tacoma and Seattle, where
+import loads fell by 15.1% from last June.                   On the East Coast, Maryland reported a 19.7% year-over-
+                                                             year drop in export loads, while Virginia was down 6.5%
+Altogether, the Big Five USWC ports saw an 8.0% drop in
+                                                             from last June. Houston’s outbound traffic was off 8.3%.
+inbound loads in June.
+
+
+
+
+                                                                                        Photo courtesy of the Port of San Diego
+
+
+
+Pacific Merchant Shipping Association
+70 Washington Street, Suite 305, Oakland, CA 94607
+                                                                                                  pmsaship.com
+[removed: contact detail] [removed: contact detail]
+
+=== PAGE 2 ===
+                                                                                         West Coast Trade Report
+
+
+
+
+Parsing the May 2020 TEU Numbers
+
+Please note: The numbers here are not        Exhibit 1        May 2020 - Inbound Loaded TEUs at Selected Ports
+derived from forecasting algorithms or
+the partial information available from                          May 2020     May 2019      %      May 2020       May 2019       %
+U.S. Customs and Border Protection but                                                   Change     YTD            YTD        Change
+
+instead represent the actual TEU counts
+                                            Los Angeles           306,323      427,789   -29.4%    1,581,444      1,863,960    -18.6%
+as reported by the major North American
+seaports we survey each month. The U.S.     Long Beach            312,590      290,568     7.6%    1,359,252      1,482,193     -8.3%
+mainland ports we monitor collectively
+                                            San Pedro Bay
+handle over 90% of the container            Totals
+                                                                  618,913      718,357   -13.8%   2,940,696       3,346,153    -12.1%
+movements at continental U.S. ports.
+                                            Oakland                 73,423      85,964   -14.6%     371,900         393,250     -5.4%
+May 2020 Import Traffic
+                                            NWSA                    86,129     111,730   -22.9%     461,693         569,672    81.0%
+With a few exceptions, all of the
+eighteen U.S. and Canadian ports            USWC Totals           778,465      916,051   -15.0%   3,774,289       4,309,075    87.6%
+whose import/export loaded TEU
+                                            Boston                  10,439      11,436    -8.7%      58,335          59,324     -1.7%
+traffic this newsletter monitors
+showed declines in May from a year          NYNJ                  266,004      340,680   -21.9%    1,444,677      1,544,254     -6.4%
+earlier. The most conspicuous outlier
+                                            Maryland                37,755      49,342   -23.5%     205,716         222,182     -7.4%
+was the Port of Long Beach, whose
+7.6% gain (+22,022 TEUs) was due            Virginia                87,669     119,592   -26.7%     493,551         546,012     -9.6%
+largely to a shift of two shipping lines
+                                            South Carolina          73,072      88,009   -17.0%     410,833         434,332     -5.4%
+from terminals at the Port of Los
+Angeles. The Ports of New Orleans           Georgia               154,730      185,265   -16.5%     827,212         906,563     -8.8%
+(+739 TEUs) and Vancouver (+1,709
+                                            Jaxport                 23,661      30,222   -21.7%     122,577         143,341    -14.5%
+TEUs) were the only other gateways
+with higher import numbers this May         Port Everglades         19,410      25,619   -24.2%     127,278         141,525    -10.1%
+than last.
+                                            Miami                   29,658      37,943   -21.8%     165,269         180,875     -8.6%
+Aside from Long Beach, import traffic
+                                            USEC Totals           702,398      888,108   -20.9%   3,855,448       4,178,408    92.3%
+was down at the other major U.S. West
+Coast (USWC) ports. Inbound loads at        New Orleans             13,733      12,994     5.7%      59,554          56,944      4.6%
+the Port of Los Angeles slumped by
+                                            Houston                 99,509     107,126    -7.1%     485,815         499,628     -2.8%
+29.4% (-121,466 TEUs), leaving the two
+San Pedro Bay ports with a combined         USGC Totals           113,242      120,120    -5.7%     545,369        556,572      -2.0%
+year-over-year fall-off of 13.8% (-99,444
+                                            Vancouver             132,478      130,769     1.3%     444,685         480,353     -7.4%
+TEUs). Inbound loads at Oakland
+fell 14.6% (-12,541 TEUs), while            Prince Rupert           36,439      57,578   -36.7%     223,895         241,634     -7.3%
+tumbling by 22.9% (-25,601 TEUs) at
+                                            BC Totals             168,917      188,347   -10.3%     668,580        721,987      -7.4%
+the Northwest Seaport Alliance Ports
+of Tacoma and Seattle. Altogether,          US/BC Totals         1,763,022   2,112,626   -16.5%   8,843,686       9,766,042     -9.4%
+inbound loaded container traffic at
+                                            US Total             1,594,105   1,924,279   -17.2%   8,175,106       9,044,055     -9.6%
+the five major USWC ports was down
+15.0% (-137,586 TEUs).                      USWC/BC               947,382    1,104,398    -6.2%   4,442,869       5,031,062     -9.5%
+                                                                                                               Source Individual Ports
+
+
+
+
+                                                                                                          July 2020            Page 2
+
+=== PAGE 3 ===
+                                                                                                   West Coast Trade Report
+
+
+
+
+Parsing the May 2020 TEU Numbers Continued
+
+ Exhibit 2        May 2020 - Outbound Loaded TEUs at                                           Exhibit 3         May Year-to-Date
+                  Selected Ports                                                                                 Total TEUs (Loaded and
+                                                                                                                 Empty) Handled at Selected
+                    May 2020     May 2019      %      May 2020     May 2019        %
+                                                                                                                 Ports
+                                             Change     YTD          YTD         Change
+
+Los Angeles           104,382     167,357    -37.6%    638,524       769,362     -17.0%      Los Angeles                                                                                              -18.6%
+
+Long Beach            134,556     120,577    11.6%     616,682       598,392       3.1%             NYNJ                                                                                                -6.2%
+
+San Pedro Bay                                                                                 Long Beach                                                                                                -5.9%
+                     238,938     287,934     -17.0%   1,255,206   1,367,754       -8.2%
+Totals
+                                                                                                  Georgia                                                                                               -7.3%
+Oakland                69,720      78,070    -10.7%    391,788       388,750       0.8%
+                                                                                                   NWSA                                                                                               -18.8%
+NWSA                   59,595      70,541    -15.5%    340,908       377,171      -9.6%
+                                                                                               Vancouver                                                                                                -8.5%
+USWC Totals          368,253     436,545     -15.6%   1,987,902   2,133,675       -6.8%
+                                                                                                 Houston                                                                                                 0.6%
+Boston                  4,086       6,853    -40.4%      28,685       32,833     -12.6%
+
+                                                                                               Manzanillo                                                                                               -3.8%
+NYNJ                   95,462     132,315    -27.9%    561,843       618,855      -9.2%
+
+                                                                                                  Virginia                                                                                            -12.5%
+Maryland               12,957      19,134    -32.3%      90,340       95,166      -5.1%
+
+Virginia               72,160      88,065    -18.1%    394,241       417,315      -5.5%          Oakland                                                                                                -7.8%
+
+South Carolina         58,972      71,399    -17.4%    331,400       348,232      -4.8%        S. Carolina                                                                                              -6.7%
+
+Georgia               122,271     126,895     -3.6%    627,810       641,337      -2.1%          Montreal                                                                                               -2.5%
+
+Jaxport                38,528      42,180     -8.7%    190,611       209,855      -9.2%                                                                                                               -12.7%
+                                                                                                 Jax Port
+Port Everglades        20,643      35,805    -42.3%    142,668       175,566     -18.7%                                                                                                               -18.8%
+                                                                                              L Cardenas
+Miami                  26,545      35,357    -24.9%    152,578       174,502     -12.6%
+                                                                                                   Miami                                                                                              -10.6%
+USEC Totals          451,624     558,003     -19.1%   2,520,176   2,713,661       -7.1%
+                                                                                                Maryland                                                                                                -7.4%
+New Orleans            25,307      24,545      3.1%    123,897       123,259       0.5%
+                                                                                               Everglades                                                                                               -8.3%
+Houston               100,538      91,808      9.5%    536,954       516,063       4.0%
+                                                                                            Prince Rupert                                                                                             -12.3%
+USGC Totals          125,845     116,353       8.2%    660,851      639,322        3.4%
+                                                                                             Philadelphia                                                                                                 3.6%
+Vancouver              96,902      95,220      1.8%    444,686       480,353      -7.4%
+                                                                                             New Orleans                                                                                                -4.1%
+Prince Rupert          16,282      19,458    -16.3%      83,443       86,393      -3.4%
+                                                                                                  Boston                                                                                                -5.7%
+British Columbia
+                     113,184     114,678      -1.3%    528,129      566,746       -6.8%
+Totals
+                                                                                                                500,000
+
+                                                                                                                          1,000,000
+
+                                                                                                                                      1,500,000
+
+                                                                                                                                                  2,000,000
+
+                                                                                                                                                              2,500,000
+
+                                                                                                                                                                          3,000,000
+
+                                                                                                                                                                                      3,500,000
+
+                                                                                                                                                                                                  4,000,000
+
+
+
+
+                                                                                                             0 5000001000000
+                                                                                                                          1500000
+                                                                                                                               2000000
+                                                                                                                                    2500000
+                                                                                                                                         3000000
+                                                                                                                                              3500000
+                                                                                                                                                   4000000
+
+US/Canada Total      1,058,906   1,225,579   -13.6%   5,697,058    6,053,404      -5.9%
+
+US Total              819,877     994,548    -17.6%   4,508,078    4,847,336      -7.0%        2020 YTD
+
+USWC/BC               481,437     551,223    -11.0%   2,516,031    2,700,421      -5.3%        2019 YTD
+                                                                                            Source: Individual Ports
+                                                                  Source Individual Ports
+
+
+
+
+                                                                                                                                           July 2020                                              Page 3
+
+=== PAGE 4 ===
+                                                                                West Coast Trade Report
+
+
+
+
+Parsing the May 2020 TEU Numbers Continued
+
+Things were actually much worse along the East Coast.        the previous May, while Long Beach posted an impressive
+The Port of New York/New Jersey handled 74,676 fewer         11.6% (+13,979 TEUs) gain. Together, outbound loads at
+TEUs inbound loads than in May 2019. That drop of            the two Southern California ports were down by 17.0%
+21.9% was close to the norm for USEC ports. Charleston       (-48,996 TEUs).
+sustained a 17.0 % (-14,937 TEUs) slump, and Savannah’s
+                                                             Outbound loads in May were also down elsewhere along
+inbound laden traffic slid by 16.5% (-30,535 TEUs). More
+                                                             the USWC. Oakland saw a 10.7% (-8,350 TEUs) decline,
+precipitous was the 26.7% (-31,923 TEUs) drop at Virginia.
+                                                             while outbound loads dropped by 15.5% (-10,946 TEUs)
+Substantial year-over-year declines were also reported
+                                                             at the two NWSA ports. That left outbound loads in May
+by Maryland (-23.5% or -11,587 TEUs), JaxPort (-21.7% or
+                                                             through the Big Five USWC ports down by 15.6% (-68,292
+-6,561 TEUs), Port Everglades (-24.2% or -6,209 TEUs), and
+                                                             TEUs) from the same month a year earlier.
+Miami (-21.8% or -8,285 TEUs). The nine East Coast ports
+we regularly track recorded a 20.9% (-185,710 TEUs) fall-    The numbers were even more dreadful along the Atlantic
+off from a year earlier.                                     Seaboard, where export counts were uniformly down,
+                                                             mostly by double digits. Outbound loads from PNYNJ
+Along the Gulf Coast, inbound loads were off at Houston
+                                                             plummeted by 27.9% (-36,853 TEUs) from a year earlier,
+by 7.1% (-7,617 TEUs) but up 5.7% (+739 TEUs) at New
+                                                             while Charleston shipped 12,427 fewer loaded TEUs
+Orleans, leaving the two Gulf Coast ports we track with a
+                                                             (-17.4%). Outbound loads were also down: by 15,905 TEUs
+combined fall-off of 5.7% (-6,878 TEUs).
+                                                             (-18.1%) at Virginia; by 4,624 TEUs (-3.6%) at Savannah; by
+The two British Columbia ports we monitor saw vastly         8,812 TEUs (-24.9%) at Miami; and by 32.3% (-6,177 TEUs)
+different results. Inbound loads at Vancouver were up a      at Maryland. Port Everglades sustained a 42.3% (-15,162
+modest 1.3% (+1,709 TEUs), but Prince Rupert recorded        TEUs) drop in outbound loads. Coastwise, outbound
+a massive 36.7% drop (-21,139 TEUs), giving the two          loads at the nine USEC ports we follow were down 19.1%
+Canadian ports a combined 10.3% (-19,430 TEUs) decline       (-106,379 TEUs).
+from last May.
+                                                             The two Gulf Coast ports we monitor saw outbound loads
+In market share terms, the Big Five USWC ports saw their     rise, by 9.5% (+8,730 TEUs) at Houston and by 3.1% (+762
+share of inbound loads discharged at the U.S. mainland       TEUs) at New Orleans. Up in British Columbia, a 1.8%
+ports we track rise to 48.8% in May from 47.6% a year        (+1,682 TEUs) gain in outbound loads was more than
+earlier.                                                     offset by a 16.3% (-3,176 TEUs) decline at Prince Rupert.
+
+USWC share of inbound loads through the seven major          Altogether, outbound loads from the sixteen U.S.
+U.S. and Canadian Pacific Coast ports slipped to 82.2%       mainland and two British Columbia ports reporting May
+from 82.9% last May. On a year-to-date basis, the USWC       TEU figures were down 13.6% (-166,673 TEUs) from last
+share of the binational traffic in outbound loads declined   May.
+to 85.0% from 85.6%.
+                                                             The Big Five USWC ports saw their share of outbound
+In its June 8 forecast update, Global Port Tracker           loads sailing from the U.S. mainland ports in May actually
+estimated that the thirteen U.S. ports it monitors would     increase to 44.9% from 43.9% a year earlier.
+handle 1.58 million loaded import TEUs in May, which
+                                                             However, the USWC share of outbound loads through the
+would be down 14.6% from a year earlier. Based on what
+                                                             seven major U.S. and Canadian Pacific Coast ports fell to
+those ports have now reported, inbound loads at those
+                                                             76.5% from 79.2% last May.
+thirteen ports totaled 1,594,105 TEUs in May, which was
+down 17.2% from a year earlier.
+                                                             Weights and Values
+May 2020 Export Traffic                                      Even though the TEU is the shipping industry’s preferred
+The Ports of Long Beach and Los Angeles posted               unit of measurement, we offer two alternative metrics
+divergent export numbers in May. At the Port of LA,          – the declared weight and value of the goods contained
+outbound loads tumbled by 37.6% (-62,975 TEUs) from          in those TEUs -- in hopes of further illuminating recent
+
+
+                                                                                                  July 2020      Page 4
+
+=== PAGE 5 ===
+                                                                                              West Coast Trade Report
+
+
+
+
+Parsing the May TEU Numbers Continued
+
+ Exhibit 4       USWC Ports Shares of Worldwide U.S.                      Exhibit 5     USWC Ports Shares of U.S. Mainland
+                 Mainland, May 2020                                                     Trade With East Asia, May 2020
+
+
+                     May 2020           Apr 2020             May 2019                       May 2020          Apr 2020          May 2019
+
+Shares of U.S. Mainland Ports Containerized Import Tonnage              Shares of U.S. Mainland Ports’ East Asian Container Import Tonnage
+        LA/LB          26.8%             26.8%                27.6%             LA/LB         42.0%             44.6%             44.4%
+      Oakland           4.3%              4.3%                 4.0%           Oakland          4.7%              4.9%             4.6%
+        NWSA            5.3%              4.9%                 5.6%            NWSA            7.6%              7.2%             7.9%
+
+Shares of U.S. Mainland Ports Containerized Import Value                Shares of U.S. Mainland Ports’ East Asian Container Import Value
+        LA/LB          35.0%             34.0%                34.8%             LA/LB         50.1%             51.5%             51.6%
+      Oakland           4.0%              3.8%                 3.5%           Oakland          4.4%              4.6%             4.0%
+        NWSA            6.3%              6.2%                 6.7%            NWSA            8.7%              8.9%             9.6%
+
+Shares of U.S. Mainland Containerized Export Tonnage                    Shares of U.S. Mainland Ports’ East Asian Container Export Tonnage
+        LA/LB          20.7%             20.8%                22.0%             LA/LB         32.1%             33.6%             36.3%
+      Oakland           6.9%              7.3%                 6.1%           Oakland          9.6%             10.7%             9.2%
+        NWSA            8.3%              7.8%                 7.7%            NWSA           12.8%             12.5%             12.5%
+
+Shares of U.S. Mainland Conatainerized Export Value                     Shares of U.S. Mainland Ports’ East Asian Container Export Value
+        LA/LB          22.3%             21.6%                20.7%             LA/LB         40.5%             40.2%             43.5%
+      Oakland           7.2%              8.1%                 6.0%           Oakland         11.9%             13.8%             11.2%
+        NWSA            4.5%              4.4%                 4.2%            NWSA            8.6%              8.1%             8.7%
+
+Source: U.S. Commerce Department.                                       Source: U.S. Commerce Department.
+
+
+
+trends in the container trade along the USWC. For the                   to 5.3% from 5.6% and, in value terms, to 6.3% from 6.7%.
+most part, these numbers contain little good news for                   On the export side, the Southern California ports shed
+USWC port officials.                                                    market share in tonnage terms but increased their
+Exhibit 4: USWC Ports and the Worldwide Container                       share by dollar value. Oakland fared much better with
+Trade. Exhibit 4 features some generally expected                       significant year-over-year gains in both export value and
+numbers on containerized imports (regardless of point of                export tonnage. The NWSA ports’ combined share of U.S.
+origin) entering mainland U.S ports. The two San Pedro                  containerized export tonnage jumped while their share of
+Bay ports actually saw their combined percentage of                     export value was also up from last May.
+containerized import tonnage slide in May to 26.8% from                 Exhibit 5: USWC Ports and the East Asia Trade. The
+27.6% a year earlier. However, the two did enjoy a slight               figures on containerized imports arriving at U.S. mainland
+bump to 35.0% from 34.8% in their joint share of the                    ports from East Asia in May were not encouraging for
+declared value of containerized imports. Meanwhile, the                 USWC port officials. The Ports of Los Angeles and Long
+Port of Oakland’s share of import tonnage rose to 4.3%                  Beach saw their combined share of containerized import
+from 4.0% a year ago, with its share of import value also               tonnage from East Asia decline to 42.0% from 44.4% a
+edging up to 4.0% from 3.5%. Further north, the two NWSA                year earlier. At the same time, their collective share of
+ports saw their combined share of import tonnage decline                containerized import value slipped to 50.1% from 51.6%.
+
+                                                                                                                   July 2020         Page 5
+
+=== PAGE 6 ===
+                                                                                     West Coast Trade Report
+
+
+
+
+Parsing the May TEU Numbers Continued
+
+Elsewhere along the coast, Oakland improved on both              The Ro-Ro Trade in Teslas
+measures, but the NWSA ports saw declines in both                The pandemic took a big piece out of exports of electric
+import value and tonnage shares.                                 vehicles from the Port of San Francisco’s Pier 80 in March
+On the outbound side, the San Pedro Bay ports’ share of          and April as Tesla was obliged to shut down production
+containerized export tonnage to East Asia slid to 32.1%          at its only U.S. assembly plant in nearby Fremont. After
+from 36.3% a year earlier, while their combined share            shipping $1.35 billion in vehicles in this year’s first two
+of the value of those containerized imports dropped to           months, exports dove to zero over the next two months
+40.5% from 43.5%. Oakland experienced sizable year-over-         before recovering to $196.38 million in May, down
+year bumps in both its import tonnage and value tonnage          71.9% from the same month a year earlier. At this time,
+shares. Meanwhile, the two NWSA ports saw their shares           it is unclear how a reported spike in positive COVID-19
+of U.S. containerized export tonnage rise even though            cases among Tesla employees will affect operations at
+their share of the value of those shipments slipped              the Fremont facility. More than 130 Tesla workers, plus
+slightly.                                                        a dozen contractors and temporary employees, have
+                                                                 reported tested positive for COVID-19.
+What’s What’s in the Box Worth?
+Those of us who spend an ungodly portion of our days             Shipments from San Francisco in May went mostly to
+tracking the movement of containers need to periodically         Belgium ($139.45 million), with South Korea accounting
+remind ourselves that, in the broader scheme of things,          for $56.93 million in vehicles.
+it’s what’s actually in the box that really counts. After all,   Soybeans
+neither gross domestic product nor the wagers my bookie          U.S. Commerce Department data indicate that soybean
+expects me to cover are dominated in TEUs. So, for a             exports were down 23.1% year-over-year in May, to 1.65
+different perspective, here are some dollar numbers that         million metric tons. Shipments to China were off by
+may bring a measure of comfort to the operators of West          86.5%. Sizable increases were, however, reported to Egypt,
+Coast ports.                                                     South Korea, and Italy. Exports to Japan were up 63.3%
+Last year, containerized goods arriving at USWC ports            by tonnage. Along the USWC, the Port of Los Angeles
+were worth an average of $5.62 per kilogram. Here’s the          and Long Beach accounted for 11.3% of those exports,
+port-by-port value per kilo breakdown: Los Angeles/Long          while the Northwest Seaport Alliance ports handled 5.7%.
+Beach, $5.95; NWSA, $6.05; Oakland, $4.27. (Oakland              Soybean shipments through the smaller river ports of
+imports an awful lot of inexpensive bottles from China           the Pacific Northwest such as Kalama and Longview in
+that will eventually be filled with California wine.)            Washington State were also far lower than a year ago.
+
+By contrast, East Coast ports handled containerized              Face Masks
+imports in 2019 that were worth an average of $4.36              From 2015 through 2019, the U.S. imported an average of
+per kilo. Goods coming through the Port of New York/             $1.59 billion of N95 masks during the first five months of
+Jersey were valued at a penny more than the East Coast           each year. This year, we imported a lot more -- $6.71 billion
+average at $4.37. Savannah’s imports were worth a more           – because of a surge in April and May imports. First
+respectable $4.95. while Charleston’s containerized              quarter imports were actually lower than during the same
+imports were valued at $5.52, and Norfolk’s inbound trade        quarter last year ($965.01 million from $1.05 billion).
+was worth $4.99 per kilo.                                        Things changed abruptly in April, in three ways. Not only
+                                                                 did imports surge by 457% year-over-year in April and
+Along the Gulf Coast, containerized imports averaged
+                                                                 by 811% in May, the trade decisively took to air. Indeed,
+only $2.72 per kilo, even though Houston’s containerized
+                                                                 containerized mask imports in April and May of this year
+imports were worth $3.32 on average.
+                                                                 were down 8.0% by tonnage. While only 2-4% of facial
+East vs. West, containerized imports through USWC                mask imports arrived by air in previous years, just over
+ports were nearly 30% more valuable than goods shipped           75% of masks imported in April and May came by plane.
+through USEC ports.                                              And, as demand soared, so did the prices. The declared
+
+
+                                                                                                       July 2020      Page 6
+
+=== PAGE 7 ===
+                                                                                   West Coast Trade Report
+
+
+
+
+Parsing the May TEU Numbers Continued
+
+air value of a kilo of imported masks this May was nearly     for the record in the month of May, the Port of Long Beach
+four times higher than a year earlier.                        was the nation’s busiest container port with total traffic
+                                                              amounting to 628,205 TEUs. The Port of Los Angeles ran
+Given the considerable time-lag involved in shipping
+                                                              second with 581,665 TEUs, while PNYNJ placed third with
+products by sea from China (from which most of the mask
+                                                              537,412 TEUs.
+imports originated) to the U.S., it is scarcely surprising
+that the sudden demand caused by the COVID-19 virus           For sticklers demanding that only loaded boxes be
+resulted in a surge in air shipments. Most likely, coming     counted, Long Beach was still the country’s busiest
+months will see maritime containers carry growing shares      container port in May with 446,146 TEUs, outdistancing
+of the import trade in facial masks.                          the 410,705 loaded TEUs handled by the Port of Los
+                                                              Angeles and the 361,456 TEUs at PNYNJ.
+Who’s #1?
+Because it generally takes the box counters at the Port       The YTD totals (loads + empties) for the first five months
+of New York/New Jersey at least five weeks to reveal          of the year showed Los Angeles in the lead with 3,070,413
+the latest month’s TEU counts, May is currently the           TEUs, with PNYNJ (2,854,319 TEUs) in second place
+most recent month for which comparable statistics are         followed by Long Beach with 2,830,855 TEUs.
+available for ranking the nation’s three busiest ports. So,
+
+
+
+
+Jock O’Connell’s Commentary:
+Toys and Tires
+Most discussions about market share loss cite highly          regarded as my private segment of the Boston & Maine
+aggregated numbers like the number of TEUs that               Railroad, the one that ran through the attic of our house
+might have transited a West Coast port were it not for        in Portland. Admittedly, it was not as impressive as the
+[insert whatever explanation best suits your agenda]. This    layout my friend Charlie had in his basement, but then of
+month, I thought it might be interesting to bore deeper       course his father was CEO of an actual railroad, the Maine
+into the available trade statistics by focusing on two        Central. Still, I’m sure I derived much more enjoyment
+particular commodity classifications to see whether           from model railroading back then than the average ten-
+recent developments on the trade policy front have been       year-old today gets playing ephemeral video games.
+reshaping the flow of containerized imports through U.S.
+seaports.                                                     Times certainly change.
+
+In both of the cases examined here, U.S. West Coast           My electric train sets were manufactured in Hillside,
+ports have been seeing import traffic routed through          New Jersey by Lionel, a company that later floundered
+ports elsewhere in North America. In the case of toys, the    through a debilitating series of mergers, acquisitions, and
+erosion of the USWC share of containerized imports looks      bankruptcies. Although I understand that someone did
+like straightforward pilferage by ports on the East and       eventually buy the trademark, my guess is that the rolling
+Gulf Coasts. In the case of tires, U.S. tariffs and quotas    stock now being marketed under the Lionel brand is no
+have dramatically – and with remarkable alacrity –            longer “Made in the USA”.
+altered the supplier landscape, to the detriment of USWC
+                                                              With The Toy Association reporting that the average
+ports.
+                                                              retail price of a toy today is $10, it is scarcely surprising
+Toys R China. Back when I was a railroad baron in the         that much of the toy industry’s manufacturing capacity
+1950s, I would receive gifts nearly every Christmas           long ago fled offshore. U.S. Commerce Department
+and birthday containing new components for what I             data indicate that imports of toys (Harmonized System
+
+
+                                                                                                      July 2020       Page 7
+
+=== PAGE 8 ===
+                                                                                                            West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+Classification Code 9503) amounted             Exhibit A            Containerized Imports of HR 95 (Toys, Games, Sporting
+to $14.6 billion last year. Nearly all                              Goods)
+of which ($13.2 billion) arrived in                                 Source: U.S. Commerce Department
+containers.
+                                                                                         Shares of Containerized Import Tonnage
+Equally unsurprising is that the
+                                              80.0%
+overwhelming majority of our imported
+                                              70.0%
+toys come from China. Despite the
+                                              60.0%
+trade policy disputes between President
+                                              50.0%
+Trump and the Chinese over the past           40.0%
+couple of years, China’s share of U.S.        20.0%
+toy imports was 84.2% in 2019, down           20.0%
+only slightly from 85.8% in the pre-tariff-   10.0%
+war year of 2017. A once-feared Tariff         0.0%
+War on Christmas toys fortunately never               2003   2004   2005   2006   2007     2008   2009   2010    2011   2012    2013   2014    2015   2016   2017   2018   2019
+
+                                                                                              n USWC             n USEC        n USGC
+materialized.
+
+China also dominates imports of the
+more expansive category of playthings          Exhibit B            Containerized Imports of HR 95 (Toys, Games, Sporting
+that includes sporting goods, exercise                              Goods)
+                                                                    Source: U.S. Commerce Department
+equipment, and even pinball machines
+-- in addition to a vast array of toys,
+                                                                                         Shares of Containerized Import Tonnage
+puzzles, tricycles, and model railroads.
+                                              70.0%
+In 2017, the year before the tariff wars
+                                              60.0%
+erupted, the United States imported
+$31.3 billion in toys and sporting goods      50.0%
+
+(HS95). China’s share was 81.5%,              40.0%
+
+easily besting second-place Mexico,           20.0%
+
+which accounted for just 3.4% of HS95         20.0%
+imports. By last year, China’s share had      10.0%
+slipped to a still commanding 78.1%,           0.0%
+while Mexico (with a 2.9% share) had                  2003   2004   2005   2006   2007     2008   2009   2010    2011   2012    2013   2014    2015   2016   2017   2018   2019
+
+                                                                                            n LA/LB             n NWSA         n Oakland
+been overtaken by Vietnam and Taiwan
+(both with 3.9% shares).
+
+In terms of containerized import              loss of market share to ports along the East and Gulf Coasts. As Exhibit A
+tonnage, China’s role has been even           reveals, the USWC share of containerized HR95 import tonnage, which was
+more imposing, accounting for 90.2%           as high as 74.9% in 2004, fell to 59.1% last year. By contrast, East Coast
+of the 3.45 million metric tons of toy,       ports saw their share rise from 24.5% in 2003 to 33.8% in 2019, while the
+games, and sporting goods offloaded           share held by Gulf Coast ports jumped from less than one percent in 2003
+at U.S. seaports in 2017. Bilateral trade     to 7.1% last year.
+disputes had little impact, with China’s
+                                              As Exhibit B indicates, all three USWC port complexes experienced
+share of containerized HS95 import
+                                              diminished shares of the U.S. toy import trade. In 2003, the San Pedro
+tonnage slipping to 89.4% last year.
+                                              Bay ports of Los Angeles and Long Beach handled nearly 60% of all
+As with so many other categories of           containerized HR95 import tonnage arriving at U.S. seaports. By last year,
+imported merchandise, U.S. West Coast         that share had declined to 46.2%. The Northwest Seaport Alliance ports
+ports have sustained a significant            of Tacoma and Seattle saw their collective share of toy imports peak in
+
+
+
+                                                                                                                                              July 2020              Page 8
+
+=== PAGE 9 ===
+                                                                                                           West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+2009 at 14.3% before declining almost       from China to locations in Southeast Asia. And that prospect, of course, has
+steadily to a 9.7% share last year. The     given rise to fears that goods produced in places like Vietnam, Thailand,
+Port of Oakland handled as much as          Malaysia, and Indonesia would more readily find their way to U.S. markets
+4.3% of the trade in 2012 but then saw      via the Suez Canal.
+that share drop to a low of 2.4% in 2018
+                                            Some cynics have pushed back, arguing that a shift of manufacturing
+before recovering to 2.9% last year.
+                                            capacity out of China big enough to substantially alter maritime trade flows
+Competing ports on the East Coast           would take years to accomplish. Moving manufacturing capacity from one
+saw their shares grow. The Port of New      country to another is a daunting challenge, one that involves much more
+York/New Jersey enjoyed a smallish          than throwing up a new building and hiring a workforce. Entire clusters of
+gain, from 9.4% in 2003 to 10.9% last       suppliers and subcontractors would also have to move. The conclusion
+year, while the Ports of Savannah and       drawn by many pundits is that it will be many years before today’s doubts
+Charleston saw their combined 8.7%          about the dependability of Chinese suppliers translates into a reshaping of
+share in 2003 jump to 12.7% last year.      maritime trade routes.
+
+Tires R Thailand. Supply chain              But then there is the example of tire imports.
+disruptions occasioned by tariffs and
+                                            Last year, U.S. imports of new passenger automobile tires (HS4011) totaled
+plagues have reportedly prompted
+                                            $14.6 billion. Once upon a time (i.e., 2014), China was the leading source of
+many U.S. businesses to consider the
+                                            U.S. imports of new automobile tires with a 29.2% share of the trade. That
+presumed virtues of diversification
+                                            was more than double second-place Canada’s share that year. Since then,
+in sourcing. More specifically, U.S.
+                                            though, a series of import restrictions has resulted in a sharp decline in
+companies are said to be growing
+                                            China’s import share, all the way down to 7.9% last year. Canada, while still
+increasingly dubious about relying
+                                            the second largest supplier of tires, also saw its share slide to 10.8% in 2019
+extensively, if not exclusively, on
+                                            from a high of 19.1% in 2009. The big winner has been Thailand, which saw
+suppliers in China. Perhaps all of the
+                                            its share of the U.S. import market grow from less than one percent in 2003
+rhetoric being spouted in the nation’s
+                                            to 24.2% last year.
+capital these days about “de-coupling”
+the economies of America and China          Let’s focus now on containerized imports of tires from countries outside
+have prompted skittishness in many          of North America. What we find is that there has been a remarkable and
+boardrooms. It certainly seems to           relatively rapid shift in the regions accounting for the great majority of
+be the intent of Secretary of State
+Michael Pompeo and White House
+epidemiologist economist Peter                Exhibit C            Shifting Major Sources of Containerized Tire Imports
+Navarro to discourage commercial                                   Source: U.S. Commerce Department
+
+ties between the world’s two largest
+economies.                                                                              Shares of Containerized Import Tonnage
+                                             90.0%
+To be sure, migration of manufacturing       90.0%
+
+operations out of China has been             70.0%
+
+underway for some years now. Over            60.0%
+                                             50.0%
+lunch in Hong Kong in 2007, I listened
+                                             40.0%
+as a Chinese entrepreneur laid out his       20.0%
+plan for moving his textile business out     20.0%
+of neighboring Guangdong Province            10.0%
+
+because of rising costs. His intended         0.0%
+                                                     2003   2004   2005   2006   2007     2008   2009   2010   2011    2012   2013   2014    2015   2016   2017   2018   2019
+destination: Kenya. More current                                                          n Northeast Asia            n Southeast Asia
+thinking is that manufacturers will shift
+
+
+
+                                                                                                                                            July 2020              Page 9
+
+=== PAGE 10 ===
+                                                                                                                West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+containerized tires arriving at U.S.
+seaports in recent years. In 2003,           Exhibit D               Containerized Tire Imports from Northeast Asia: 2003-2020
+                                                                     Source: U.S. Commerce Department
+as Exhibit C shows, the declared
+weight of containerized new                                                                 Shares of Containerized Import Tonnage
+passenger automobile tire imports           50.0%
+from Northeast Asia accounted for           45.0%
+65.1% of all containerized tire imports     40.0%
+                                            35.0%
+through American seaports. That
+                                            30.0%
+share peaked in 2007 at 70.4% before        25.0%
+plummeting to 33.9% last year. By           20.0%
+
+contrast, imports from Southeast Asia       15.0%
+                                            10.0%
+in 2003 represented just 3.3% of all         5.0%
+containerized imports. But, by last year,    0.0%
+                                                    2003      2004    2005   2006    2007     2008     2009   2010    2011     2012   2013      2014     2015     2016   2017   2018      2019
+that share had burgeoned to 42.4%.
+                                                                                    n China             n Japan              n S. Korea             n Taiwan
+
+Between 2003 and 2019, all four of
+the major Northeast Asia countries
+exporting passenger tires to the U.S.        Exhibit E               Containerized Tire Imports from Southeast Asia: 2003-2020
+saw their shares of the U.S. import                                  Source: U.S. Commerce Department
+
+trade decline. In Japan’s case, a 22.8%
+                                                                                                         Country Shares
+share in 2003 fell to 8.3% last year.
+China’s share plunged from 23.0% to         35.0%
+
+13.3% in the same period. South Korea       30.0%
+
+sustained a drop from a 12.8% share in      25.0%
+
+2003 to an 8.3% share last year, while      20.0%
+
+Taiwan’s share slipped from 6.6% to         15.0%
+4.0%. Conversely, Thailand led the rise     10.0%
+in Southeast Asia’s role in the U.S. tire    5.0%
+import trade with a jump from 1.4% to
+                                             0.0%
+28.6%.                                              2003      2004   2005    2006    2007    2008    2009     2010    2011     2012   2013     2014     2015      2016   2017   2018     2019
+
+                                                                              n Indonesia              n Thailand             n Vietnam                n Malaysia
+So did the swift ascendancy of
+Southeast Asia tire exporters affect
+maritime trade flows? Befitting
+                                             Exhibit F               U.S. Containerized Tire Imports by “Four Corners”
+Southern California’s car culture, the                               Source: U.S. Commerce Department
+San Pedro Bay Ports of Los Angeles
+and Long Beach have continued to                                                               Containerized Tonnage Shares
+
+be the leading gateway for imports of       35.0%
+HS4011. There has, however, been a          30.0%
+marked decline in the two ports’ share      25.0%
+of U.S. tire imports since the peak year
+                                            20.0%
+of 2011, when LA and Long Beach
+                                            15.0%
+combined to handle 64.5% of all new
+                                            10.0%
+passenger automobile tires imported
+through U.S. mainland ports.                 5.0%
+
+                                             0.0%
+Who were the beneficiaries? Certainly                  2010           2011          2012        2013           2014           2015           2016          2017          2018          2019
+
+                                                                     n San Pedro Bay                 n NWSA            n PNYNJ               n Savannah/Charleston
+not the Northwest Seaport Alliance
+
+
+                                                                                                                                                    July 2020                   Page 10
+
+=== PAGE 11 ===
+                                                                                West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+ports of Tacoma and Seattle. Their share was nearly         Bridgestone, Michelin, and others (combined with
+halved between 2003 and 2019, falling from 8.5% to 4.3%.    the expanding role of the American Southeast in new
+While Oakland remained steady at 2.3%, the Ports of         car production), it would appear that USWC ports will
+Los Angeles and Long Beach, nation’s largest maritime       be extremely hard-pressed not to see a continued
+gateway, saw their share of the trade slide from 44.1%      deterioration in their shares of the nation’s imports of new
+to 38.9% last year. Elsewhere, the share of tire imports    passenger car tires.
+arriving at the Port of New York/New Jersey rose from
+6.3% to 13.0%, while the Port of Savannah and Charleston
+enjoyed a jump in share from 16.3% to 21.5%.                Disclaimer: The views expressed in Jock’s commentaries
+                                                            are his own and may not reflect the positions of the Pacific
+Given the scale of investments in tire manufacturing
+                                                            Merchant Shipping Association.
+in Southeast Asia by companies such as Goodyear,
+
+
+
+
+Who’s On First?
+By John McLaurin, President, Pacific Merchant Shipping Association
+
+
+In a coronavirus-shortened season, the Oakland A’s          The purpose of the November meeting was to discuss
+baseball season is about to start in a stadium filled       “seaport compatibility measures” – mechanisms and
+with cardboard cutouts of fans. Ironically, the cardboard   safeguards to ensure that the A’s proposed development
+cutouts will probably break the A’s attendance records of   wouldn’t impact existing or future maritime operations,
+the past couple of decades.                                 waterfront jobs, or the port’s own future seaport revenue
+                                                            streams.
+According to the Port of Oakland in 2019, the Port
+and its partners provide 84,144 jobs in the Bay Area        Lots of ideas and suggestions were offered in good faith
+and contributed $698 million to state and local taxes.      by the many members of the trade community who are
+Business revenue, consumer spending and value of goods      rightfully afraid of the consequences of introducing
+and services create the Port’s overall economic value of    housing, office workers, and tens of thousands of
+$130 billion.                                               sports fans into the current Howard Terminal footprint.
+                                                            Words of assurance were provided by port staff and
+Yet there is still uncertainty about whether the Port’s
+                                                            commissioners. A summary of the meeting was dutifully
+commitment is to the trade community or the dream
+                                                            written up by port staff and posted on the port website.
+of luring the A’s and their cardboard cutouts to the
+                                                            All of the boxes were checked.
+waterfront.
+                                                            But in the intervening months since that meeting,
+Way back in November 2019, long before the Coronavirus
+                                                            nothing else has happened with regard to the seaport
+pandemic, the Port of Oakland hosted a meeting crowded
+                                                            compatibility measures effort.
+with maritime stakeholders to discuss the proposed
+ballpark/hotel/housing/office development project at        There has been no follow-up with stakeholders, no status
+the port’s Howard Terminal site. Also in attendance         report to port tenants and customers, no requests for
+at this meeting were senior port staff and several port     additional information and no feedback on proposals.
+commissioners.                                              Nothing. Just silence.
+
+
+
+
+                                                                                                  July 2020       Page 11
+
+=== PAGE 12 ===
+                                                                                                 West Coast Trade Report
+
+
+
+
+Who’s On First? Continued
+
+The only noise being made is by the Oakland A’s, who
+have started up their public pronouncements about their
+commitment to move forward with the development
+of the project, and to hold as close as possible to an
+accelerated timeline.
+
+In the movie Field of Dreams, while watching a game of
+baseball, farmer Ray Kinsella tells his daughter Karin, to
+
+“Watch Joe. Watch his feet as the
+pitcher gets the sign and starts to
+pitch. A good left fielder knows what
+pitch is coming, and he can tell from
+the angle of the bat where the ball’s
+going to be hit.”
+
+
+At this point, the trade community is watching the Port of
+Oakland Harbor Commissioners to see where “the ball’s
+going to be hit.”
+
+
+
+
+                                                                         Photo courtesy of the Port of Oakland
+
+
+
+
+                                            Interested in membership in PMSA?
+                 Contact Laura Germany for details at: [removed: contact detail] or [removed: contact detail].
+
+PMSA Copyright © 2020
+It is prohibited by law to forward this publication to any other person or persons. This material may not be re-published, broadcast,
+rewritten or distributed without written permission from PMSA.
+
+Follow PMSA on Twitter @PMSAShip and Facebook.
+
+
+
+                                                                                                                 July 2020      Page 12
+
+=== PAGE 13 ===
+                                                                                                                     West Coast Trade Report
+
+
+
+
+Dwell Time Down in June
+
+                          San Pedro Bay Weighted Average Inbound Laden Container Dwell Time in Days
+
+
+DAYS                                                                                                                                                    TEUs
+
+
+
+
+3.0                                                                                                                                                     1,800,000
+
+                                                                                                                                                        1,600,000
+2.5
+                                                                                                                                                        1,400,000
+
+2.0                                                                                                                                                     1,200,000
+
+                                                                                                                                                        1,000,000
+1.5
+                                                                                                                                                        800,000
+
+1.0                                                                                                                                                     600,000
+
+                                                                                                                                                        400,000
+0.5
+                                                                                                                                                        200,000
+
+0.0                                                                                                                                                     0
+              June      July       Aug      Sep         Oct          Nov           Dec       Jan     Feb   Mar        Apr    May          June
+              2019      2019       2019     2019       2019          2019          2019     2020    2020   2020      2020    2020         2020
+                                                                       Rolling 12 months
+
+          Weighted Average Dwell Time in Days            San Pedro Bay Container Throughput in TEUs (Ports)
+
+
+
+
+                                                               Dwell Time in Days % > 5 Days
+
+
+  6%
+                      5.6%
+
+  5%
+
+
+
+  4%
+                                                                                                                               4.0%
+          3.5%                                            3.4%                            3.4%
+                                  3.3%                                                                                                       3.3%
+  3%                                            2.8%                        2.9%
+                                                                                                           2.7%
+                                                                                                                                                            2.4%
+                                                                                                   2.2%              2.1%
+  2%
+
+
+
+  1%
+
+
+
+      0
+           June         July       Aug          Sep           Oct           Nov           Dec      Jan        Feb      Mar          Apr          May        June
+           2019        2019        2019         2019          2019          2019          2019     2020       2020    2020      2020             2020       2020
+
+
+
+
+                                                                                                                                          July 2020                Page 13

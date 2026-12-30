@@ -1,0 +1,1027 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2022/01/6A-02-West-Coast-Trade-Report-December-2021_R.pdf
+TITLE: 6A-02-2 West Coast Trade Report – December 2021_R
+
+=== PAGE 1 ===
+                                 West Coast Trade Report
+                                                                                                                December 2021
+                                                                          BOPC RECEIVED
+November’s TEU Numbers (So Far)
+                                                                            12-29-2021
+Editorial note. Faithful readers of this newsletter will           than 5,300 TEUs, and smaller vessels can take nearly as
+appreciate that, in the past, we have offered a few                long to process as larger ones.” Left unsaid by the port
+paragraphs of text enumerating the latest statistics on            was how many of the smaller vessels that turned up in
+the volume of containers handled by the American and               November were “sweeper ships” sent to collect empty
+Canadian ports we monitor. Starting with this issue, we            containers.
+propose to dispense with much of the narrative and instead
+                                                                   Up the coast, the Port of Oakland attributed its 6.5%
+present what we have learned in a series of tables. Because
+                                                                   year-over-year bump in inbound loads in November to
+we exclusively use the container counts provided by the
+                                                                   additional vessel traffic. Congestion at the Southern
+seaports we monitor and because those ports take varying
+                                                                   California ports had disrupted normal rotations for
+periods of time to report their monthly container tallies, these
+                                                                   several weeks in the fall and led vessels to bypass the
+new tables will necessarily feature some gaps. Some ports
+                                                                   San Francisco Bay Area gateway. In a December 15
+(New York/New Jersey being the most notorious laggard)
+                                                                   press release, the port said that 75 ships had called
+have not posted their November figures by the time we’ve
+                                                                   in Oakland during November, the most in six months.
+had to hit the send button. So here, without further ado, is
+                                                                   That increase in ship calls, as Exhibit 2 reveals, did not
+what we know now.
+                                                                   benefit exports from the Northern California port. But
+Perhaps the most intriguing takeaway in Exhibit 1 is that,         Oakland was scarcely alone. Except for Charleston and
+despite attention the national media has been lavishing            Port Everglades (barely), none of the major U.S. ports
+on the huge number of ships lingering off the Ports of Los         showed gains in outbound loads in November. We watch
+Angeles and Long Beach, the two ports actually handled             exports from Oakland because of its outsized role in
+81,659 fewer inbound loaded TEUs in November than they             California’s agricultural export trade, especially the state’s
+had a year ago, a 9.6% fall-off. Of course, last fall was an       highly valuable overseas shipments of tree nuts. One
+exceptionally busy period at the ports as imports swelled          supposition was that the sharp September and October
+to fill the nation’s fulfillment centers. Still, we wonder         drops in almond and walnut exports (as reported by the
+how much the out-of-town press, obliged to report such a           California Almond Board and the California Walnut Board)
+seemingly ironic result, will hew to the official explanation      could be attributed largely to the fact that fewer ships
+offered by the Port of LA that “half of the 86 container           were calling at Oakland for several weeks this fall. It’s a
+vessels that arrived in November had a capacity of less            supposition that remains to be tested.
+
+
+
+
+Pacific Merchant Shipping Association
+70 Washington Street, Suite 305, Oakland, CA 94607                  SUBSCRIBE TO OUR
+                                                                    DISTRIBUTION LIST                  pmsaship.com
+[removed: contact detail] [removed: contact detail]
+
+=== PAGE 2 ===
+                                                                                        West Coast Trade Report
+
+
+
+
+November’s TEU Numbers (So Far) Continued
+
+ Exhibit 1        November 2021 - Inbound Loaded TEUs at Selected Ports
+
+
+                    Nov 2021     Nov 2020      %      Nov 2019      %      Nov 2021     Nov 2020       %        Nov 2019        %
+                                             Change               Change     YTD          YTD        Change       YTD         Change
+
+Los Angeles            403,444     464,820   -13.2%     371,350     8.6%    5,128,035    4,366,177    17.4%       4,340,757    18.1%
+
+Long Beach             362,394     382,677    -5.3%     293,287    23.6%    4,223,159    3,592,268    17.6%       3,435,208    22.9%
+
+San Pedro Bay
+                       765,838     847,497    -9.6%     664,637    15.2%    9,351,194    7,958,445    17.5%       7,775,965    20.3%
+Totals
+
+Oakland                 83,097      78,048     6.5%      77,367     7.4%      976,560      905,759     7.8%        893,929      9.2%
+
+NWSA                   125,892     117,151     7.5%      94,978    32.5%    1,367,378    1,131,349    20.9%       1,263,429     8.2%
+
+Hueneme                  9,882       5,276    87.3%       4,715 109.6%         91,822       44,687 105.5%            54,707    67.8%
+
+San Diego                6,062       7,106   -14.7%       5,772 105.0%         74,537       68,469     8.9%          64,735    15.1%
+
+USWC Totals            990,771   1,055,078    -6.1%     847,469    16.9%   11,861,491   10,108,709    17.3%     10,052,765     18.0%
+
+Boston                   5,883      10,461   -43.8%      11,538   -49.0%       86,866     124,984    -30.5%        138,196    -37.1%
+
+NYNJ                               382,912              301,123                          3,562,361                3,482,007
+
+Maryland                            47,148               47,148                           478,225                  482,796
+
+Virginia               141,617     125,214    13.1%     103,410    36.9%    1,521,938    1,193,758    27.5%       1,262,673    20.5%
+
+South Carolina         127,081      93,369    36.1%      82,785    53.5%    1,176,191     939,434     25.2%        984,353     19.5%
+
+Georgia                236,991     234,583     1.0%     173,863    36.3%    2,562,892    2,081,975    23.1%       2,046,532    25.2%
+
+Jaxport                             27,027               27,390                           289,729                  325,383
+
+Port Everglades         34,238      26,280    30.3%      26,959    27.0%     333,035      271,126     22.8%        290,053     14.8%
+
+Miami                   37,943      45,816   -17.2%      37,763     0.5%     497,177      396,239     25.5%        405,593     22.6%
+
+USEC Totals
+
+New Orleans              9,354      10,915   -14.3%      10,155    -7.9%     116,250      126,088     -7.8%        123,540     -5.9%
+
+Houston                152,528     122,475    24.5%     101,494    50.3%    1,485,724    1,167,919    27.2%       1,144,516    29.8%
+
+USGC Totals            161,882     133,390    21.4%     111,649    45.0%    1,601,974    1,294,007    23.8%      1,268,056     26.3%
+
+Vancouver              125,017     162,436   -23.0%     123,918     0.9%    1,764,598    1,630,118     8.2%       1,568,840    12.5%
+
+Prince Rupert                       51,272               58,181                           584,435                  616,904
+
+BC Totals
+
+                                                                                                              Source Individual Ports
+
+
+
+
+                                                                                                     December 2021            Page 2
+
+=== PAGE 3 ===
+                                                                                        West Coast Trade Report
+
+
+
+
+November’s TEU Numbers (So Far) Continued
+
+ Exhibit 2        November 2021 - Outbound Loaded TEUs at Selected Ports
+
+
+                    Nov 2021     Nov 2020      %      Nov 2019      %      Nov 2021     Nov 2020       %        Nov 2019        %
+                                             Change               Change     YTD          YTD        Change       YTD         Change
+
+Los Angeles             82,741     130,917   -36.8%     138,545   -40.3%    1,113,273    1,411,202   -21.1%       1,625,950   -31.5%
+
+Long Beach             109,821     117,283    -6.4%     123,705   -11.2%    1,323,999    1,343,518    -1.5%       1,347,409    -1.7%
+
+San Pedro Bay
+                       192,562     248,200   -22.4%     262,250   -26.6%   2,437,272    2,754,720    -11.5%       2,973,359   -18.0%
+Totals
+
+Oakland                 72,155      79,667    -9.4%      81,780   -11.8%     796,650      852,469     -6.5%        856,376     -7.0%
+
+NWSA                    59,341      72,746   -18.4%      73,589   -19.4%     650,743      726,771    -10.5%        837,468    -22.3%
+
+Hueneme                  3,836       1,318 191.0%         1,181 224.8%        28,280       11,167 153.2%             13,671 106.9%
+
+San Diego                 652          450    44.9%         272 139.7%         5,838        3,312     76.3%           3,417    70.9%
+
+USWC Totals            328,546     402,381   -18.3%     419,072   -21.6%   3,918,783    4,348,439     -9.9%      4,684,291    -16.3%
+
+Boston                   4,560       6,298   -27.6%       6,128   -25.6%      61,044       71,922    -15.1%          75,856   -19.5%
+
+NYNJ                               118,712              119,422                          1,217,152                1,349,679
+
+Maryland                            21,032               20,254                           204,352                  215,100
+
+Virginia                84,002      89,032    -5.6%      77,241     8.8%     960,921      858,014     12.0%        887,839      8.2%
+
+South Carolina          67,639      64,447     5.0%      62,831     7.7%     757,829      707,573      7.1%        755,060      0.4%
+
+Georgia                102,508     113,357    -9.6%     119,126   -13.9%    1,297,433    1,309,097    -0.9%       1,359,049    -4.5%
+
+Jaxport                             43,814               44,440                           467,398                  459,136
+
+Port Everglades         31,605      31,476     0.4%      39,665   -20.3%     356,392      310,684     14.7%        395,428     -9.9%
+
+Miami                   24,020      25,633    -6.3%      35,774   -32.9%     311,869      316,216     -1.4%        381,432    -18.2%
+
+USEC Totals
+
+New Orleans             18,818      22,781   -17.4%      23,600   -20.3%     203,943      255,768    -20.3%        275,207    -28.9%
+
+Houston                 94,933     102,755    -7.6%     107,927   -12.0%     978,322     1,124,005   -13.0%       1,163,306   -15.9%
+
+USGC Totals            113,751     125,536    -9.4%     131,527   -13.5%   1,182,265    1,379,773    -14.3%      1,438,513    -17.8%
+
+Vancouver               56,465      82,062   -31.2%      91,707   -38.4%     830,108      954,878    -13.1%       1,035,082   -19.8%
+
+Prince Rupert                       12,949               15,250                           174,880                  174,726
+
+BC Totals
+
+                                                                                                              Source Individual Ports
+
+
+
+
+                                                                                                     December 2021            Page 3
+
+=== PAGE 4 ===
+                                                                                      West Coast Trade Report
+
+
+
+
+November’s TEU Numbers (So Far) Continued
+
+Further north, the Port of Tacoma and           Exhibit 3        November 2021 Total TEUs (Loaded and Empty) Handled at
+Seattle (operating as the Northwest                              Selected Ports
+Seaport Alliance) reported a 7.5% year-
+over-year bump in loaded import TEUs.
+Export loads plummeted, however. Further                              Nov 2021     Nov 2020     % Change   Nov 2019        % Change
+growth in container volumes is expected
+following next month’s completion of a         Los Angeles             9,891,021    8,334,212     18.7%     8,590,884        15.1%
+modernization project at Terminal 5 in
+                                               Long Beach              8,630,053    7,297,430     18.3%     6,966,772        23.9%
+Seattle.
+The near universal drop in export loads        San Pedro Bay
+                                                                     18,521,074    15,631,642     18.5%    15,557,656        19.0%
+                                               Ports
+hardly meant that ships were leaving
+U.S. ports empty. November saw a               NYNJ                                 6,876,744               6,886,388
+flourishing trade in outbound empties. At
+the two San Pedro Bay ports in Southern        Georgia                 5,148,212    4,234,732     21.6%     4,238,344        21.5%
+California, outbound empties in November
+                                               Vancouver               3,432,231    3,146,221      9.1%     3,126,993         9.8%
+represented 37.6% of total container
+traffic that month. Over on the East           NWSA                    3,482,104    3,018,565     15.4%     3,490,581        -0.2%
+Coast, 30.8% of the 495,749 TEUs that
+passed through Savannah in November            Virginia                3,197,307    2,553,014     25.2%     2,713,061        17.8%
+were empty outbound containers.
+Although Oakland stood out among the           Houston                 3,150,062    2,724,721     15.6%     2,736,345        15.1%
+major USWC ports for having shipped
+                                               South Carolina          2,505,244    2,100,390     19.3%     2,248,305        11.4%
+more loaded than empty containers in
+November, nowhere was the imbalance in         Oakland                 2,278,583    2,252,923      1.1%     2,306,497        -1.2%
+trade more acute than at the Port of LA,
+where outbound empties in November             Montreal                1,585,465    1,467,501      8.0%     1,609,900        -1.5%
+exceeded outbound loads by a factor of
+nearly four-to-one.                            JaxPort                              1,179,338               1,235,362
+
+                                               Miami                   1,133,589     971,033      16.7%     1,049,363         8.0%
+
+Detailing the October 2021                     Prince Rupert                        1,031,304               1,103,678
+
+TEU Numbers                                    Port Everglades          973,678      848,303      14.8%      949,196          2.6%
+In the following pages, Exhibits 4-6
+display the latest complete TEU tallies        Maryland                              961,599                  991,781
+from the U.S. and Canadian seaports
+we monitor. In some cases, ports have          Philadelphia             682,983      589,094      15.9%      554,337         23.2%
+revised their October container statistics
+                                               New Orleans              451,413      523,081     -13.7%      586,218        -23.0%
+in just the last few days. Those revisions
+are incorporated in the following three        Hueneme                  199,756      154,010      29.7%      109,594         82.3%
+exhibits, which should be familiar to
+readers of this newsletter, who are again      Boston                   176,717      242,984     -27.3%      277,979        -36.4%
+reminded that our policy is to cite only the
+TEU numbers reported by the respective         San Diego                146,015      136,377       7.1%      129,504         12.7%
+ports. It is the only such compilation of
+                                               Portland, Oregon          93,195        49,826     87.0%               26
+port TEU data that we are aware of.
+                                                                                                             Source Individual Ports
+
+
+                                                                                                   December 2021             Page 4
+
+=== PAGE 5 ===
+                                                                                           West Coast Trade Report
+
+
+
+
+ Exhibit 4        October 2021 - Inbound Loaded TEUs at Selected Ports
+
+                    Oct 2021      Oct 2020       %      Oct 2019       %      Oct 2021     Oct 2020       %        Oct 2019        %
+                                               Change                Change     YTD          YTD        Change       YTD         Change
+
+Los Angeles            467,287      506,613     -7.8%     392,769     19.0%    4,724,592    3,901,357    21.1%       3,969,407    19.0%
+
+Long Beach             385,000      402,408     -4.3%     337,062     14.2%    3,860,767    3,209,592    20.3%       3,141,921    22.9%
+
+San Pedro Bay
+                       852,287      909,021     -6.2%     729,831     16.8%    8,585,359   7,110,949     20.7%       7,111,328    20.7%
+Totals
+
+Oakland                 69,147       86,753    -20.3%      78,583    -12.0%      900,981     827,713      8.9%        816,563     10.3%
+
+NWSA                   123,328      114,569      7.6%     109,469     12.7%    1,241,488    1,014,198    22.4%       1,168,451     6.3%
+
+Hueneme                 10,176        4,829 110.7%          5,180     96.4%       81,940      39,411      7.9%          49,982    63.9%
+
+San Diego                7,512        5,216     44.0%       5,284     42.2%       68,475      61,363     11.6%          58,963    16.1%
+
+USWC Totals          1,062,450    1,120,388     -5.2%     928,347     14.4%   10,878,243   9,053,634     20.2%      9,205,287     18.2%
+
+Boston                   6,083       11,653    -47.8%      15,091    -59.7%     164,282      224,002    -26.7%        255,073    -35.6%
+
+NYNJ                   398,535      403,103     -1.1%     339,443     17.4%    3,812,566    3,179,449    19.0%       3,180,884    19.9%
+
+Maryland                35,333       51,651    -31.6%      44,150    -20.0%     420,707      431,077     -2.4%        443,881     -5.2%
+
+Virginia               148,212      131,770     12.5%     124,142     19.4%    1,380,322    1,068,544    29.2%       1,159,263    19.1%
+
+South Carolina         107,773       96,563     11.6%      95,302     13.1%    1,049,110     846,068     24.0%        901,750     16.3%
+
+Georgia                259,314      233,215     11.2%     199,483     30.0%    2,325,901    1,847,392    25.9%       1,872,669    24.2%
+
+Jaxport                 20,869       31,229    -33.2%      30,893    -32.4%     262,889      262,702      0.1%        297,993    -11.8%
+
+Port Everglades         29,940       26,882     11.4%      23,304     28.5%     298,797      244,846     22.0%        263,094     13.6%
+
+Miami                   44,613       46,378     -3.8%      41,628      7.2%     459,234      350,423     31.1%        367,830     24.8%
+
+USEC Totals          1,050,672    1,032,444      1.8%     913,436     15.0%   10,173,808   8,454,503     20.3%      8,742,437     16.4%
+
+New Orleans             11,451       11,495     -0.4%      11,250      1.8%     106,892      115,173     -7.2%        102,464      4.3%
+
+Houston                151,395      135,175     12.0%     110,585     36.9%    1,333,216    1,045,454    27.5%       1,043,022    27.8%
+
+USGC Totals            162,846      146,670     11.0%     121,835     33.7%    1,440,108   1,160,627     24.1%      1,145,486     25.7%
+
+Vancouver              172,170      193,219    -10.9%     136,138     26.4%    1,369,581    1,467,682    -6.7%       1,444,922    -5.2%
+
+Prince Rupert           57,891       67,307    -14.0%      57,644      0.4%     456,076      533,163    -14.5%        588,723    -22.5%
+
+BC Totals              230,061      260,526    -11.7%     193,782 187.0%       1,825,657   2,000,845     -8.8%      2,033,645    -10.2%
+
+US/BC Totals          2,506,029    2,560,028    -2.1%    2,157,400    16.2%   24,317,816   20,669,609    17.7%     21,126,855     15.1%
+
+US Total              2,275,968    2,299,502     1.0%    1,963,618    15.9%   22,492,159   18,668,764    20.5%     19,093,210     17.8%
+
+USWC/BC               1,292,511    1,380,914    -6.4%    1,122,129    15.2%   12,703,900   11,054,479    14.9%     11,238,932     13.0%
+
+                                                                                                                 Source Individual Ports
+
+
+
+                                                                                                        December 2021            Page 5
+
+=== PAGE 6 ===
+                                                                                        West Coast Trade Report
+
+
+
+
+ Exhibit 5       October 2021 - Outbound Loaded TEUs at Selected Ports
+
+                    Oct 2021     Oct 2020      %      Oct 2019      %      Oct 2021      Oct 2020        %         Oct 2019        %
+                                             Change               Change     YTD           YTD         Change        YTD         Change
+
+Los Angeles            98,251      143,936   -31.7%     140,332   -30.0%    1,030,351     1,280,226    -19.5%       1,487,405    -30.7%
+
+Long Beach            122,214      114,679     6.6%     131,635    -7.2%    1,214,178     1,226,235     -1.0%       1,223,704     -0.8%
+
+San Pedro Bay
+                      220,465     258,615    -14.8%    271,967    -18.9%   2,244,529     2,506,461     -10.5%      2,711,109     -17.2%
+Totals
+
+Oakland                56,358       86,942   -35.2%      87,393   -35.5%     717,516       772,713      -7.1%        774,596      -7.4%
+
+NWSA                   58,102       64,282    -9.6%      79,321   -26.8%     591,405       654,026      -9.6%        763,879     -22.6%
+
+Hueneme                 4,134        1,207   242.5%       1,294   219.5%      24,444          9,849    148.2%          12,490    95.7%
+
+San Diego                 791         272    190.8%        202    291.6%        5,186         2,682     93.4%           3,145    64.9%
+
+USWC Totals           339,850     411,318    -17.4%    440,177    -22.8%   3,583,080     3,945,731      -9.2%      4,265,219     -16.0%
+
+Boston                  4,011        8,047   -50.2%       7,999    -5.4%      56,484        65,624     -23.9%          69,728    -19.0%
+
+NYNJ                  120,250      118,281     1.7%     127,256    -5.5%    1,134,439     1,098,390      3.3%       1,230,257     -7.8%
+
+Maryland               20,705       23,438   -11.7%      20,134     2.8%     209,258       183,320      14.1%        194,846      7.4%
+
+Virginia               88,710       83,705     6.0%      86,557     2.5%     876,919       768,982      14.0%        810,598      8.2%
+
+South Carolina         67,595       69,093    -2.2%      69,952    -3.4%     690,190       643,126       7.3%        692,229      -0.3%
+
+Georgia               112,907      117,148    -3.6%     127,971   -11.8%    1,194,925     1,195,740     -0.1%       1,239,923     -3.6%
+
+Jaxport                48,543       50,594    -4.1%      44,848     8.2%     487,009       423,584      15.0%        414,696     17.4%
+
+Port Everglades        37,646       33,368    12.8%      38,158    -1.3%     324,786       297,208       9.3%        355,763      -8.7%
+
+Miami                  27,385       27,573    -0.7%      37,507   -27.0%     287,849       290,583      -0.9%        345,658     -16.7%
+
+USEC Totals           527,752     531,247     -0.7%    560,382     -5.8%   5,261,859     4,966,557       5.9%      5,353,698      -1.7%
+
+New Orleans            18,454       23,662   -22.0%      26,358   -30.0%     210,210       232,987      -9.8%        251,607     -16.5%
+
+Houston                94,933       97,185    -2.3%     109,362   -13.2%     883,913      1,021,250    -13.4%       1,055,379    -16.2%
+
+USGC Totals           113,387     120,847     -6.2%    135,720    -16.5%   1,094,123     1,254,237     -12.8%      1,306,986     -16.3%
+
+Vancouver              69,185       89,933   -23.1%      87,362   -20.8%     773,641       872,816     -11.4%        943,375     -18.0%
+
+Prince Rupert          16,565       15,322     8.1%      13,917    19.0%     135,488       161,931     -16.3%        159,476     -15.0%
+
+BC Totals              85,750     105,255    -18.5%    101,279    -15.3%     909,129     1,034,747     -12.1%      1,102,851     -17.6%
+
+US/Canada
+                     1,066,739   1,168,667    -8.7%   1,237,558   -13.8%   10,848,191    11,201,272     -3.2%     12,028,754      -9.8%
+Total
+
+US Total              980,989    1,063,412    -7.8%   1,136,279   -13.7%    9,939,062    10,166,525     -2.2%     10,925,903      -9.0%
+
+USWC/BC               425,600      516,573   -17.6%     541,456   -21.4%    4,492,209     4,980,478     -9.8%       5,368,070    -16.3%
+
+                                                                                                                Source Individual Ports
+
+                                                                                                      December 2021             Page 6
+
+=== PAGE 7 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Detailing the October 2021 TEU Numbers Continued
+
+Weights and Values                            Exhibit 6        October 2021 Total TEUs (Loaded and Empty) Handled at
+Although the TEU is the conventional                           Selected Ports
+metric for measuring containerized
+trade, we also use two alternative
+measures – the declared weight and                                  Oct 2021     Oct 2020     % Change   Oct 2019        % Change
+
+value of the goods loaded into those
+                                             Los Angeles             9,079,561    7,444,464     22.0%     7,861,966        15.5%
+TEUs – to determine the share of the
+nation’s box trade that passes through       Long Beach              7,884,565    6,513,908     21.0%     6,366,787        23.8%
+the chief USWC ports. Please note
+                                             San Pedro Bay
+that the percentages in the following        Ports
+                                                                    16,964,126   13,958,372     21.5%    14,228,753        19.2%
+exhibits are derived from data compiled
+by the U.S. Commerce Department              NYNJ                    7,455,786    6,137,859     21.5%     6,286,762        18.6%
+from documentation submitted
+                                             Georgia                 4,652,463    3,769,927     23.4%     3,875,380        20.1%
+by the importers and exporters of
+record. Commerce then makes the              Vancouver               3,185,381    2,830,500     12.5%     2,869,050        11.0%
+data available with a time-lag of
+                                             NWSA                    3,156,500    2,716,633     16.2%     3,219,673        -2.0%
+approximately five weeks.
+                                             Virginia                2,906,546    2,273,146     27.9%     2,486,079        16.9%
+Exhibit 7 shows how the three major
+USWC gateways have been faring with          Houston                 2,835,486    2,461,791     15.2%     2,490,607        13.8%
+respect to their respective shares of
+                                             South Carolina          2,254,533    1,893,324     19.1%     2,063,377         9.3%
+containerized imports discharged at
+mainland U.S. seaports in October.           Oakland                 2,088,021    2,055,160      1.6%     2,109,141        -1.0%
+Although the five major USWC maritime
+gateways obviously dominate the              Montreal                1,430,210    1,315,830      8.7%     1,462,596        -2.2%
+
+movement of containers through ports         JaxPort                 1,160,832    1,068,615      8.6%     1,124,779         3.2%
+in the states of California, Oregon, and
+Washington, smaller USWC ports have          Miami                   1,046,806     870,698      20.2%      951,314         10.0%
+boosted the major ports’ combined            Port Everglades          884,729      935,540      -5.4%      998,133         -2.8%
+share of containerized import tonnage
+through mainland U.S. ports by 1.5-2.0%.     Maryland                 882,897      768,103      14.9%      856,101          3.1%
+In October, for example, the total USWC
+                                             Prince Rupert            854,249      867,913      -1.6%      909,243         -6.0%
+share of containerized import tonnage
+through mainland ports was 36.8%, a full     Philadelphia             620,477      537,698      15.4%      512,923         21.0%
+two percentage points higher than the
+                                             New Orleans              416,682      476,507     -12.6%      525,872        -20.8%
+34.8% share jointly held by the USWC
+Big Five. Similarly, the smaller USWC        Hueneme                  180,168      140,340      28.4%      100,622         79.1%
+ports helped nudge the USWC share of
+                                             Boston                   164,282      224,002     -26.7%      255,073        -35.6%
+containerized export tonnage in October
+to 34.1% from the 32.5% share held           San Diego                133,765      122,351       9.3%      118,234         13.1%
+collectively by the Big Five.
+                                             Portland, Oregon           83,747       43,557     92.3%               26
+On a value basis, roughly one-third of the
+                                             US/Canada Total        53,357,686   45,467,866     17.4%    47,443,738        12.5%
+$80.75 billion in containerized imports
+that entered mainland U.S. ports in          US Mainland Only       47,857,366   40,385,996     18.5%    42,113,959        13.6%
+October came through San Pedro Bay.
+                                                                                                           Source Individual Ports
+
+
+
+                                                                                                 December 2021             Page 7
+
+=== PAGE 8 ===
+                                                                                               West Coast Trade Report
+
+
+
+
+Detailing the October 2021 TEU Numbers Continued
+
+  Exhibit 7       Major USWC Ports Shares of U.S.                         Exhibit 8      Major USWC Ports Shares of U.S.
+                  Mainland Ports Worldwide Container                                     Mainland Ports Containerized Trade with
+                  Trade, October 2021                                                    East Asia, October 2021
+
+                      Oct 2021            Sep 2021           Oct 2020                        Oct 2021          Sep 2021              Oct 2020
+
+Shares of U.S. Mainland Ports’ East Asian Container Import Tonnage      Shares of U.S. Mainland Ports Containerized Import Tonnage
+
+         LA/LB          27.4%               28.8%               29.2%           LA/LB          44.5%             47.2%                45.9%
+
+       Oakland           2.8%                2.8%               3.5%          Oakland           3.0%              3.3%                 3.8%
+
+        NWSA             4.6%                4.2%               4.6%            NWSA            7.2%              6.4%                 6.7%
+
+ Shares of U.S. Mainland Ports’ East Asian Container Import Value       Shares of U.S. Mainland Ports Containerized Import Value
+
+         LA/LB          33.5%               35.4%               36.1%           LA/LB          49.3%             52.2%                51.7%
+
+       Oakland           2.3%                2.5%               3.3%          Oakland           2.5%              2.9%                 3.9%
+
+        NWSA             6.3%                5.5%               6.2%            NWSA            9.2%              7.8%                 8.7%
+
+ Shares of U.S. Mainland Ports’ East Asian Container Export Tonnage     Shares of U.S. Mainland Containerized Export Tonnage
+
+         LA/LB          18.9%               19.2%               21.4%           LA/LB          34.0%             34.1%                35.5%
+
+       Oakland           6.5%                6.2%               7.1%          Oakland           9.0%              9.1%                 8.7%
+
+        NWSA             7.1%                6.9%               7.7%            NWSA           12.5%             11.9%                12.1%
+
+ Shares of U.S. Mainland Ports’ East Asian Container Export Value       Shares of U.S. Mainland Conatainerized Export Value
+
+         LA/LB          16.7%               17.3%               20.5%           LA/LB          36.5%             37.0%                39.9%
+
+       Oakland           6.3%                6.2%               8.3%          Oakland          10.5%             11.0%                12.4%
+
+        NWSA             4.1%                4.1%               4.5%            NWSA            9.6%              8.6%                 8.6%
+
+ Source: U.S. Commerce Department.                                      Source: U.S. Commerce Department.
+
+
+
+
+The total USWC share was 43.2%, of which the second-tier                values. So it’s worth noting that, while the Ports of Los
+ports contributed 1.1%.                                                 Angeles and Long Beach saw their combined share of
+                                                                        the declared value of U.S. containerized imports decline
+Smaller U.S. West Coast ports like the Port of Hueneme
+                                                                        in October from a year earlier, the Port of New York/New
+and the Port of San Diego are vital ports-of-entry for
+                                                                        Jersey (up to 17.6% from 17.3%) and Savannah (up to
+refrigerated containers laden with fresh fruit imports from
+                                                                        10.1% from 9.4%) grew their respective shares.
+Central and South America. Oregon’s Port of Portland is
+busily re-building its international container trade, with              As for their respective shares of the value of containerized
+the number of total TEUs handled through November of                    exports, the two San Pedro Bay ports sustained a
+this year (93,195 TEUs) up from just 26 at this point two               significant decline from last October, from 20.5% down to
+years ago. The Port of Everett (Washington) also handles                16.7%. Also seeing their shares decline were the PNYNJ
+several thousand containers a year, many of them on                     (to 13.6% from 14.6%) and Savannah (to 8.3% from 8.6%).
+behalf of a local aircraft manufacturer.                                Gaining share was Houston (to 12.1% this October from
+                                                                        10.0% a year earlier).
+While the maritime industry measures containerized
+trade in TEUs, economists generally prefer using currency               Exhibit 8 displays the shares of U.S. container trade
+
+
+                                                                                                             December 2021               Page 8
+
+=== PAGE 9 ===
+                                                                                 West Coast Trade Report
+
+
+
+
+Detailing the October 2021 TEU Numbers Continued
+
+involving the Far East handled by the five major USWC        Seventeen months later, in September 2014, the barge
+ports. Collectively, these five ports handled 54.7% of all   service was suspended, permanently.
+containerized import tonnage that entered U.S. mainland
+                                                             As one trucking company’s newsletter commented at
+ports from the Far East in October, down from their
+                                                             the time: “The M580 “green” marine highway is dead,
+combined 56.4% share a year earlier.
+                                                             and it never stood a chance. It was neither operationally
+Switching to Air?                                            practical, environmentally beneficial nor economically
+Speculation has it that seaport congestion has led           sustainable. It was a shameful waste of taxpayer dollars
+numerous importers of high-value or time-sensitive           that was forced upon the region by naive, close-minded
+industrial components and consumer merchandise to            and politically motivated bureaucrats within DOT and
+ship those goods by air, notwithstanding the premium         MARAD. Every industry insider knew it to be a white
+costs of airborne shipments. We have been closely            elephant, yet red flags were ignored by environmental do-
+watching the oceanborne vs. airborne import data             gooders.”
+for the past year or so. Compared with a year earlier,
+                                                             Three years later, the Port of Stockton reached out to
+containerized import tonnage from the Far East was up
+                                                             MARAD for guidance on disposing of these assets. By
+1.0%, while airfreighted import tonnage from the same
+                                                             February 2018, MARAD indicated the port could sell the
+countries jumped by 20.0%. By value, airborne imports
+                                                             barges if no other federally supported projects could find
+were up 17.0%, while the value of the containerized
+                                                             use for them.
+imports rose by just 5.4%.
+                                                             Evidently, no one else wanted them. So, on October 18 of
+Marine Highways                                              this year, Stockton’s Port Commissioners voted to execute
+The Biden administration has signaled a keen interest
+                                                             a brokerage agreement with Pacific Rim Shipbrokers of
+in establishing more marine highway routes to relieve
+                                                             Bainbridge, Washington, for the sale of barges, which had
+pressure on existing road and rail – and more lately
+                                                             been christened M-580 A and M-580 B.
+to help reduce the burden on the nation’s beleaguered
+seaports. So, on December 13, the U.S. Department            Nuts to Houston?
+of Transportation’s Maritime Administration awarded          We continue to hear talk about tree nut growers in
+$12.6 million in grants to nine marine highway projects      California’s Central Valley, frustrated with their alleged
+around the country under the America’s Marine Highways       inability to move their produce out of the nearby Port of
+Program. This is in addition to the funding approved under   Oakland, shipping containers filled with almonds and
+the Bipartisan Infrastructure Law to increase the use of     walnuts by rail to the Port of Houston.
+inland waterways.
+                                                             Sometimes, the talk we hear gets picked up by journalists
+We went this route before when Mr. Biden was Vice            who feel compelled to share this information with the
+President in 2010 when TIGER 1 awards were allocated         reading, viewing, or twittering public. In that way, idle
+to the Ports of Oakland, Stockton, and West Sacramento       gossip being passed around down at the feed store gets
+for the acquisition of equipment needed to move              passed off as gospel truth. A recent article in Ag Alert,
+containerized cargo among the three ports. The hope          a publication of the California Farm Bureau, quoted
+was that containers filled with almonds, walnuts, and rice   one prominent if not necessarily well-informed industry
+could be shipped from the two inland ports to Oakland.       figure that the state’s nut processors have become “so
+There was a potential public policy benefit in reducing      desperate…to get shipments to their customers that
+truck traffic and diesel emissions on Northern California    they’ve resorted to paying more to move pistachios and
+highways. There was also a potential benefit to exporters    walnuts via rail to ports in Texas and the East Coast.”
+who could load containers beyond the weight limits
+                                                             It is our prayer that reporters overhearing talk like this
+allowed on the state’s roads.
+                                                             would ask to see the waybills before filing their reports.
+So it came to pass that in August 2011, two barges were
+                                                             Here at the West Coast Trade Report, we don’t sit around a
+purchased by the Port of Stockton, and M-580 container
+                                                             potbelly stove down at the feed store chewing the fat and
+service was finally initiated in April 2013.
+
+                                                                                             December 2021        Page 9
+
+=== PAGE 10 ===
+                                                                                  West Coast Trade Report
+
+
+
+
+Detailing the October 2021 TEU Numbers Continued
+
+sharing fables. Our preference is to warm ourselves with      know that most of Hawaii’s Christmas trees are not from
+the glow of computer screens displaying trade statistics      here?”
+compiled by reputable sources like the U.S. Government
+                                                              Yes, but from whence did they come?
+and based on information supplied on shipping
+documents submitted by the exporters of record.               Some years ago, when Hong Kong was still in British
+Although we are seeing a sharp falloff in tree nut exports,   hands, an enterprising fellow would park his truck outside
+our spreadsheets don’t indicate a lot of nuts being           the U.S. Consulate and sell Christmas trees to consulate
+shipped overseas through Buffalo Bayou and out through        staff and any ex-pats who might wander by. When asked
+Galveston Bay.                                                where they came from, his response sounded like a growl.
+                                                              When pressed, he would in frustration hold up an import
+Consider almonds. October is the latest month for which       certificate indicating the trees came from Oregon.
+U.S. government export statistics that allow us to track
+commodity exports by port are available. That month           This year, as Ms. Fukushima’s article went on to report,
+saw 97,368 metric tons of almonds shipped from ports          more than 150 shipping containers were expected to
+nationwide. Houston’s share of the trade? 0.2%, down          arrive in Hawaii containing more than 90,000 trees. About
+from 0.5% in September and 0.8% in August.                    99 percent of them are Douglas and noble firs, grown
+                                                              and shipped from Oregon. Once they arrive, they are
+Then there’s walnuts. 34,972 metric tons left U.S. ports      inspected for invasive pests by the Hawaii Department of
+during the month of October. Houston’s share? 0.5%,           Agriculture. As it turns out, the odd twist in her article was
+up from 0.0% the month before. That’s a trickle, not a        that Hawaii’s chief Christmas tree inspector these days
+massive diversion.                                            just happens to be a man who had formerly worked for 17
+And there’s pistachios. Unlike almonds and walnuts,           years for the Oregon Department of Agriculture, partly as
+the Ports of LA and Long Beach are the preferred ports        a Christmas tree inspector.
+through which pistachios travel abroad. In October, 42,128    Of course, Hawaii isn’t the only overseas destination
+metric tons of pistachios sailed overseas. Houston’s
+                                                              for Oregon’s Christmas trees. But it is clearly a trade
+share? 0.1%, the same as in September and actually down
+                                                              driven by ex-pats and military deployments. Despite
+from 0.9% in August.
+                                                              its tribulations of late, Hong Kong remains the biggest
+For the record, tree nut exports in November fell by          foreign market, with Singapore second. Surprisingly, the
+significant margins from a year ago. The California Walnut    third biggest overseas customer recently has been the
+Board reports that walnut exports in November were            United Arab Emirates. Smaller shipments went to the
+down 41.8% from a year earlier. The data also indicate        Philippines, Japan, and China.
+that domestic shipments were off by 14.3% and that
+                                                              We expect that there will be an effort to blame ocean
+exports to Canada (most all of which are delivered by
+                                                              carriers for any decline in this season’s shipments of
+truck or rail) were down by 40.0%.
+                                                              Christmas trees from the Northwest Seaport Alliance
+Pistachio exports were also down in November by 15.0%         Ports of Tacoma and Seattle. In 2020, the two facilities
+from a year earlier. Domestic shipments, however, rose        handled 64.9% of all Christmas tree exports from the U.S.
+5.2% from last November.                                      It will be a few weeks before we see definitive numbers
+                                                              for this year. However, according to the U.S. Department
+The California Almond Board reports that November
+                                                              of Agriculture, the 3.44 million Christmas trees Oregon
+exports were down 20.2% from a year earlier. Domestic
+                                                              growers cut and sold in 2020 was down 27% from 2015,
+shipments were also off but by only 4.0%.
+                                                              a decline that was due to a 24% reduction in tree-growing
+Christmas in Hawaii                                           acreage. In view of the record-setting heat wave Oregon
+It was hard to overlook the lede in a December 11 story in    endured this past spring and an ongoing drought, it would
+The Maui News by Serena Fukushima: “Nothing heralds           not be surprising to see this season’s numbers move even
+the holiday season like the Christmas tree, but did you       lower.
+
+
+                                                                                             December 2021         Page 10
+
+=== PAGE 11 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Detailing the October 2021 TEU Numbers Continued
+
+ Exhibit 9     NWSA Share of U.S. Fresh Christmas Tree Exports
+               Source: U.S. Commerce Department
+
+
+
+100%
+
+ 80%
+
+ 60%
+
+ 40%
+
+ 20%
+
+    0
+             2012        2013          2014       2015         2016        2017         2018          2019         2020
+
+         By Weight      By Value
+
+
+
+
+As Exhibit 9 indicates, the share of the nation’s exports of    calculations. Not only was that total 22.8% higher than a
+fresh Christmas trees that have departed the Northwest          year earlier, it came to within a quarter of a billion dollars
+Seaport Alliance Ports of Tacoma and Seattle has been           of exceeding the $797.94 value of containerized imports
+declining since a 2016 peak, both in terms of weight and        in all of pre-pandemic 2019. More surprising, perhaps, is
+dollar value.                                                   that the value of containerized exports from U.S. ports
+                                                                was also up on a nominal basis to $231.01 billion from
+Factoid of the Month                                            $206.74 billion in the first ten months of 2020.
+Through the first ten months of this year, the nominal
+value of containerized imports at U.S. ports totaled
+$774.18 billion, according to U.S. Commerce Department
+
+
+
+
+                                                                                               December 2021          Page 11
+
+=== PAGE 12 ===
+                                                                                  West Coast Trade Report
+
+
+
+
+Jock O’Connell’s Commentary:
+Financing Crossborder Port Competition in the Pacific Northwest
+November brought heavy rains to the Pacific Northwest,        trade. To be sure, taken individually, their individual
+causing extensive flooding that tormented Vancouver and       container numbers are dwarfed by the millions of TEUs
+surrounding areas and temporarily severed road and rail       flowing through the Ports of Los Angeles and Long Beach
+links to the rest of Canada. Headlines worldwide strove       in Southern California’s San Pedro Bay. Still, through
+to dramatize the plight of the imperiled city by running      the first ten months of this year, these four major ports
+variations on the headline that ran in The New York Times:    in British Columbia and Washington State combined to
+“Vancouver Is Marooned by Flooding.”                          handle 3,067,145 loaded import TEUs, the equivalent of
+                                                              80.4% of all the inbound loads that arrived at the Port
+That was certainly one way of framing the situation. But
+                                                              of New York/New Jersey (PNYNJ) during the same
+lest we forget, the Port of Vancouver is Canada’s largest
+                                                              months. The four Northwestern ports also handled
+seaport and its chief gateway for trade with the Far East.
+                                                              1,500,534 export loads, a volume greater than the number
+Were the Canadians of British Columbia as self-obsessed
+                                                              of exported TEUs that left PNYNJ or Savannah or Los
+as their British cousins, they might have preferred seeing
+                                                              Angeles or Long Beach in the same period.
+headlines similar to one thta appeared in a London tabloid
+when I lived there years ago: “Dense Fog Descends on          Since 2014, the Ports of Tacoma and Seattle have been
+Channel; Continent Cut Off.”                                  operating as the Northwest Seaport Alliance (NWSA).
+                                                              Together, their container volumes have nearly matched
+In this column, I don’t propose to talk about natural
+                                                              Vancouver’s. Through October, Vancouver handled
+disasters. Still, especially for students of the relentless
+                                                              3,185,381 total TEUs (empties as well as loaded),
+push for novelty in nomenclature, it does seem worth
+                                                              while the two NWSA ports handled 3,156,500 total
+taking a moment to observe that the once-popular term
+                                                              TEUs. Located approximately 1500 kilometers north of
+“Pineapple Express” has evidently now been retired in
+                                                              Vancouver, the Port of Prince Rupert has been struggling
+favor of “Atmospheric River” as the preferred term for a
+                                                              to fulfill its original promise. Nonetheless, it has handled
+describing a deluge of epic proportions.
+                                                              some 884,729 total TEUs through October.
+Moving back on point, it is a shame we generally don’t
+                                                              So what accounts for the relative success of the
+pay more heed to the ports of British Columbia and their
+                                                              Canadian ports?
+cross-border rivals, the Ports of Tacoma and Seattle.
+Down here below the 49th parallel, the national media         Various factors obviously come into play, but one key
+has lately been lavishing attention on port congestion        reason is the quality of the relationship the ports have had
+in Southern California. Evidently, few news editors           with their respective local and national governments.
+see much reason to dispatch reporters to the Pacific
+                                                              On the U.S. side of the border, we are accustomed to local
+Northwest to check on maritime trade up that way, on
+                                                              governments thinking that spectacle should take priority
+either side of the border. To be sure, the wildfires and
+                                                              over commerce. Sports arenas and tourist attractions
+record high temperatures of this spring and summer did
+                                                              that infringe on seaport operations are commonly touted
+manage to shove aside the civic tribulations of the City
+                                                              as somehow spiritually uplifting even if the economic
+of Portland to gain the region a measure of sympathetic
+                                                              benefits are almost invariably illusionary. Meanwhile, the
+national attention. But what role the ports on both sides
+                                                              dirty work of transporting billions of dollars in imports
+of the border play in North America’s global trade is a
+                                                              and exports is often decried in the same manner in
+topic seldom broached, at least outside of the Pacific
+                                                              which the lords and ladies of Downton Abbey disdain
+Northwest.
+                                                              mere tradesmen. As for support from the federales
+It’s not as though the Ports of Prince Rupert and             in Washington, I have nothing to add to what LA Port
+Vancouver in British Columbia (BC) and the Ports of           Executive Director Gene Seroka has long bemoaned:
+Tacoma and Seattle in Washington State have been              that federal port money overwhelmingly goes to ports
+remote sideshows in the surging transpacific container        somewhere else.
+
+                                                                                             December 2021         Page 12
+
+=== PAGE 13 ===
+                                                                                                                       West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+  Exhibit A            Pandemic Era Shares of Inbound Loaded TEUs in the Northwest
+                       Source: The Respective Ports
+
+ 60%
+
+ 50%
+
+ 40%
+
+ 30%
+
+ 20%
+
+ 10%
+
+    0
+          Oct    Nov     Dec   Jan     Feb     Mar   Apr   May   Jun   Jul   Aug   Sep   Oct   Nov   Dec   Jan   Feb    Mar   Apr   May   Jun   Jul   Aug   Sep   Oct
+          19     19      19    20      20      20    20    20    20    20    20    20    20    20    20    21    21     21    21    21    21    21    21    21    21
+
+           NWSA          Vancouver          Prince Rupert
+
+
+
+Now, interestingly but disingenuously, the Port of                                        financial assistance the British Columbia ports have
+Vancouver likes to tout its financial independence from                                   received from Ottawa, substantially more than the
+the Canadian public trough. As its website claims: “The                                   competing Ports of Seattle and Tacoma have had from
+Vancouver Fraser Port Authority, like all Canada Port                                     Washington, D.C. In the succinct words of the study:
+Authorities, is financially independent, receiving revenues                               “Canada has treated its West Coast ports as a national
+from terminal and tenant leases as well as harbour dues                                   priority.”
+and other fees charged to shipping companies that call
+at the port. We are not financed with tax dollars and all                                 Here is what the study found: Investments in port terminals
+profits are reinvested into port infrastructure and other                                 and rail networks have been critical in enabling B.C. ports
+improvements.”                                                                            to succeed in increasing their share of North American
+                                                                                          container traffic, enabling them to take advantage of the
+That’s a wonderful example of being parsimonious with                                     economies of scale of large container vessels and longer
+the truth. Of course, there are myriad ways of tapping                                    trains. For IPI [inland point intermodal] traffic to U.S.
+public funds to enhance the competitive position of a port                                destinations, efficiency of the rail system is crucial. CN has
+without sending a treasury check to help cover the cost                                   made substantial investments in longer sidings and other
+of port operations. Allocating funds to help finance the                                  network improvements to enable the use of 12,000 foot
+restoration of a port’s flood-damaged road and rail links to                              (and longer) intermodal trains. Based on estimates from
+the outside world are examples that immediately come to                                   U.S. Surface Transportation Board Public Waybill sample,
+mind.                                                                                     international intermodal rates from B.C. ports to the Midwest
+Fortunately, we now have a new study*, commissioned                                       have averaged around US$200 per container less than rates
+by the Northwest Seaport Alliance and the Ports of Long                                   from Northwest Seaport Alliance, Port of Long Beach and
+Beach and Oakland, that begs to differ with the Port of                                   Port of Los Angeles terminals over the last decade.
+Vancouver’s interpretation of what constitutes financial
+                                                                                          The U.S. Midwest is the largest destination for
+independence.
+                                                                                          international intermodal traffic arriving at Pacific Coast
+Prepared by Davies Transportation Consulting, Inc. in                                     ports, and the Ports of Vancouver and Prince Rupert have
+collaboration with Hatch Consultants Associates, Inc.,                                    been escalating their bid for higher shares of that traffic.
+the October 2021 study documents the very substantial                                     Based on Intermodal Association of North America data,
+
+^The full “Canadian and US Port Infrastructure Funding and Policy Study Final Report” is available on the NWSA website.
+
+
+                                                                                                                                    December 2021             Page 13
+
+=== PAGE 14 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+the Davies study found that B.C. ports’ share of inland        geographic disparity in federal support for America’s
+point intermodal traffic to the U.S. Midwest “increased        ports – a disparity that has not favored West Coast ports
+from 2 percent in 2007 to 22 percent in 2020.”                 – will be significantly redressed. Certainly, congested
+                                                               conditions at the Southern California ports have drawn
+To determine the actual loonie vs. greenback disparities
+                                                               an unprecedented measure of concern from the White
+in port investments, the Davies study counted funds
+                                                               House and Capitol Hill. But such concern can be fickle.
+expended on “Direct Port” projects, which were defined as
+                                                               A long-term commitment to bolstering the container-
+projects for which a port is either the lead agency and/or
+                                                               handling capacities of the supply chains passing through
+the infrastructure funded is on or directly adjacent to port
+property. Major Canadian transportation funding programs       San Pedro Bay may be difficult to sustain once the current
+which provided funds to port-related projects since 2005       level of congestion subsides or as ports elsewhere in the
+included the Asia Pacific Gateway and Corridor Initiative      country experience their own congestion issues. There
+from 2005 to 2016 and the National Trade Corridors Fund        are, after all, longstanding political reasons why federal
+from 2017 to 2021.                                             funds earmarked for America’s ports have been doled out
+                                                               more with an eye to narrow electoral priorities rather than
+The Davies study determined that Canadian federal              with any objective assessment of which projects would
+contributions to B.C. “Direct Port” projects over the last     most benefit the national economy.
+five years (2016 – 2020) totaled US $372 million compared
+to US $45 million for Washington State ports. For “Direct      Still, as the Davies study concludes: “Success in
+Port” projects since 2005, Canadian contributions to B.C.      accessing federal and other non-federal funds for port-
+ports totaled US $560 million compared to US $92 million       related investment is a fundamental challenge in ensuring
+for Washington State port projects.                            that the ports can build the infrastructure needed to
+                                                               compete in the North American containerized cargo trade.”
+There are hopes things may be changing now that
+America’s massive Infrastructure Investment and Jobs           Disclaimer: The views expressed in Jock’s commentaries
+Act (aka the Bipartisan Infrastructure Law) has been           are his own and may not reflect the positions of the Pacific
+enacted. Even so, it is unclear whether the grotesque          Merchant Shipping Association.
+
+
+
+All I Wanted for Christmas Was a Coherent Regulatory Policy
+By Thomas Jelenić, Vice President, Pacific Merchant Shipping Association
+
+Whether it’s high-speed rail to nowhere, 1990 standards        transition is whether California will be ready when it
+for electric vehicle passenger cars that are more than         dictates that industry must be ready.
+two decades delayed, or the most recent effort to
+transform the heavy-duty sector, California leadership         One strange example of this is SB 671. The goal of SB 671
+continues to be more focused on setting goals rather than      is laudable: through a stakeholder process identify five
+implementing programs and calling that leadership.             priority freight routes and begin infrastructure planning
+                                                               to support the transition to zero-emissions. This is
+In order to avoid cries of heresy if the obvious isn’t         critically important. In years past, when the transition to
+stated, I’ll state the obvious. There is no doubt that         a zero-emissions future was more tentative and primarily
+transformation to a zero-carbon future is necessary.           market driven, there was much talk of the chicken and
+Again, the question is whether we are actually on that         egg problem. Would new technology vehicles come first
+path and if we will get there with the least amount of         or would charging/fueling infrastructure come first?
+harm. One of the single biggest challenges for this            Now that the transition is no longer market driven but
+
+
+
+                                                                                               December 2021         Page 14
+
+=== PAGE 15 ===
+                                                                                 West Coast Trade Report
+
+
+
+
+All I Wanted for Christmas Continued
+
+regulatorily driven, there can be no doubt; infrastructure   impossible task for the 36,000+ daily inbound trips for
+must come first. The infrastructure must be ready when       San Pedro Bay alone. Over the course of months, CARB
+the regulations dictate that zero-emission equipment         repeatedly stated that the request was reasonable, but
+must be deployed. Otherwise, as one industry colleague       would explicitly exclude committing to such an effort.
+says, the new equipment, like cargo-handling equipment       During the adoption of the rule, CARB staff did state
+and trucks, will be so much “yard art”.                      their goal was to make the regulation integrate into
+                                                             the existing systems as seamlessly as possible. While
+Strangely, the planning report – not the actual              not a commitment, it may be better than nothing. Then
+infrastructure – is due December 1, 2023. That would         again, in the land of Silicon Valley and Silicon Beach,
+be 30 days after the first zero emission requirements        one would be forgiven for thinking that the State should
+go into effect for port drayage. In this case, the agency    be able to guarantee that the most basic information
+responsible for implementing SB 671, the California          technology component would be designed into such
+Transportation Commission, is simply implementing            a transformational rule. But transformation is for the
+the will of the Legislature. That agency did not set the     regulated, not the regulator.
+schedule in SB 671, nor did it set the timing of new
+zero-emission regulations (that would be the California      In another strange twist, no one knows when this rule will
+Air Resources Board). But that speaks to an enormous         go into effect. CARB does not know. Truck owners do not
+disconnect between what the Legislature thinks the           know. Facility operators do not know. All that is known is
+rollout of zero-emissions technology will look like and      that it will not be sooner than July 1, 2023, and regulated
+what the actual proposals from regulators are. Is it any     parties will have 90 days warning. In essence, the agency
+surprise that some fear that zero-emission equipment, at     that is solely responsible for designing the rule cannot
+a cost north of $300,000, may be left as art to be gazed     be certain when it will have a properly working program,
+upon rather than moving cargo?                               but the companies and individuals waiting from word on
+                                                             high must be capable of pivoting with a 90-day warning
+In a different example, the California Air Resources Board   notice to the new rule under risk of penalty. There
+(CARB) recently adopted the Heavy-Duty Inspection            is something absurd about an agency shirking their
+and Maintenance regulation (HD I/M). The program is          own responsibility for providing regulatory certainty –
+essentially smog check for trucks. The twist in this case    particularly where they control their own destiny – but
+was that facilities that trucks visit would be responsible   appear unsympathetic to how regulated parties need to
+for checking the smog check status of every truck that       respond to enormous uncertainty.
+enters the facility. Imagine if your local supermarket
+demanded to see your smog check before you could             Individually, these two examples are arguably small
+purchase groceries!                                          matters. Unfortunately, they are indicative of how
+                                                             policy is being developed in California. Stating the
+In any case, over the course of rule development, port       goal is now more important than implementing the
+stakeholders had one simple request of CARB: connect         goal – implementation is someone else’s problem. The
+the HD I/M database with the State Drayage Truck             only concern is completing the jigsaw puzzle that is
+Registry in order for trucks to be checked with the same     California’s future. The pieces of that future are seen
+data systems that are used to implement the Clean            as fixed and unchanging objects that can be gathered
+Trucks Program and CARB’s Drayage Truck Rule. Without        and arranged, rather than being both dynamic and
+the two databases connected, terminal operators may          constrained elements that make up our economy and
+have to individually check each truck manually – an          lives. Diktat can surely make the puzzle piece fit.
+
+
+
+                                        Interested in membership in PMSA?
+               Contact Laura Germany for details at: [removed: contact detail] or [removed: contact detail].
+
+
+                                                                                           December 2021         Page 15
+
+=== PAGE 16 ===
+                                                                                            West Coast Trade Report
+
+
+
+
+Import Dwell Time Is Up For November; Rail Dwell Time Is Down
+
+
+
+
+PMSA Copyright © 2021
+It is prohibited by law to forward this publication to any other person or persons. This material may not be re-published, broadcast,
+rewritten or distributed without written permission from PMSA. Follow PMSA on Twitter @PMSAShip and Facebook.
+
+
+                                                                                                        December 2021          Page 16

@@ -1,0 +1,61 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/10/3-2-SFBP-Income-Statement-from-2019-SFBP-Audited-Financial-Statements-R.pdf
+TITLE: 3-2 SFBP Income Statement from 2019 SFBP Audited Financial Statements
+
+=== PAGE 1 ===
+                                                 SAN FRANCISCO BAR PILOTS
+                                                           AND
+                             SAN FRANCISCO BAR PILOTS BENEVOLENT AND PROTECTIVE ASSOCIATION
+
+                               CONSOLIDATING STATEMENT OF INCOME AND COMPREHENSIVE INCOME
+
+                                                          Year Ended December 31, 2019
+                                                 (With Comparative Consolidated Amounts for 2018)
+
+
+                                                                                                 2019                                       2018
+                                                                                                     Eliminating
+                                                                    Bar Pilots        Benevolent       Entries        Consolidated    Consolidated
+REVENUES
+  Pilotage Fees Earned                                          $43,419,067       $                 $                 $ 43,419,067    $ 44,017,412
+ Navigation Technology Surcharge                                                         345,160                           345,160         343,120
+  Office and Terminal Rent                                                             1,157,891        (1,157,891)
+  Charter Hire                                                                           510,000          (510,000)
+
+   TOTAL REVENUES                                                   43,419,067         2,013,051        (1,667,891)     43,764,227        44,360,532
+
+OPERATING EXPENSES
+ Pilot Boat and Charter Hire                                         9,079,684                           (510,000)       8,569,684         6,532,048
+ Terminal                                                              691,620                           (289,473)         402,147           429,933
+ Pilot Office and Dispatch                                           3,373,057                           (868,418)       2,504,639         2,438,432
+ General                                                             2,676,610         1,899,522                         4,576,132         4,282,701
+ Depreciation and Amortization                                                         1,229,568                         1,229,568         1,410,020
+
+   TOTAL OPERA TING EXPENSES                                        15,820,971         3,129,090        (1,667,891)     17,282,170        15,093,134
+
+OPERATING INCOME (LOSS)                                             27,598,096        (1,116,039)                       26,482,057        29,267,398
+
+OTHER INCOME (EXPENSE)
+ Other Income                                                          239,146            49,930                           289,076           180,984
+ Interest Expense                                                                        (70,144)                          (70,144)          (61,053)
+ Other Expense                                                                                                                               (46,671)
+
+   TOTAL OTHER INCOME (EXPENSE)                                        239,146           (20,214)                          218,932            73,260
+
+INCOME (LOSS) BEFORE BENEFIT FROM
+  INCOME TAXES                                                      27,837,242        (1,136,253)                       26,700,989        29,340,658
+
+BENEFIT FROM INCOME TAXES                                                               (296,600)                         (296,600)         (122,391)
+
+NET INCOME (LOSS)                                                   27,837,242          (839,653)                       26,997,589        29,463,049
+
+OTHER COMPREHENSIVE GAIN (LOSS)
+ Defined Benefit Pension Plan, Net                                    (310,087)                                           (310,087)         (355,521)
+
+COMPREHENSIVE INCOME (LOSS)                                     $ 27,527,155      $     (839,653)   $                 $ 26,687,502    $ 29,107,528
+
+A VERA GE NET INCOME PER PILOT                                  $     499,415                                                         $     520,250
+
+
+
+
+See accompanying notes to consolidating financial statements.                                                                                   Page4

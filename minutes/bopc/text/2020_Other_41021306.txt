@@ -1,0 +1,696 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/04/6A-10_PMSA-West-Coast-Trade-Report-April-2020.pdf
+TITLE: PMSA West Coast Trade Report – April 2020
+
+=== PAGE 1 ===
+                                 West Coast Trade Report
+                                                                                                                                                 April 2020
+                                                                                   By BOPC at 1:02 pm, Apr 21, 2020
+
+First Glimpse at the March                                         March 2020 Year-over-Year Inbound Loads
+Port Tallies
+Everyone has been bracing for dreadful March numbers.
+The Global Port Tracker’s outlook of March 9 expected
+container import traffic to be down 18.3% from March of
+last year. By its April 7 update, the GPT outlook for March
+
+                                                                             25.9%                                            5.0%
+was revised downward to a minus 21.3%.
+The numbers we’ve been seeing so far from the ports we
+routinely monitor have certainly been dispiriting. Inbound                   Los Angeles                                       Long Beach
+loads at the Port of Los Angeles in March were down 25.9%
+year-over-year, but the numbers were better (okay, less bad)
+next door at the Port of Long Beach, where inbound loads
+were off just 5.0%. Together, the year-over-year drop in
+inbound loads at the two San Pedro Bay ports – the nation’s
+largest port complex -- was 16.4%. One arresting factoid
+in the March numbers was that, for the first time since
+September 2016, Long Beach recorded a higher volume of
+inbound loads than its generally busier neighbor.                           10.3%                                            28.2%
+Elsewhere on the West Coast, inbound loads declined by                           Oakland                                            NWSA
+10.3% at the Port of Oakland, while import loads plunged by
+28.2% at the Northwest Seaport Alliance Ports of Tacoma
+and Seattle. Collectively, the five major U.S. West Coast
+container ports recorded a 17.7% fall-off in inbound loads
+from a year earlier.
+Perhaps remarkably, things were even worse at the Gulf
+and East Coast ports that have already posted their
+March numbers. The Port of Houston handled 19.4%
+fewer inbound loads than a year earlier, while Charleston                   19.4%                                           18.1%
+sustained an 18.1% slump and Savannah’s inbound laden                            Houston                                        Charleston
+traffic tumbled by 21.1%.
+We don’t expect to see less ghastly numbers for April.
+Although manufacturing activity has been ramping back
+up in China, the pandemic’s arrival in the U.S. has crippled
+America’s demand for imported goods. With broad swaths
+                                                                                                                     21.1%
+of the economy shut down, non-essential stores closed,
+                                                                                                                        Savannah
+and tens of millions of U.S. consumers unemployed,
+depressed levels of import activity are likely to persist for at
+least several months. Indeed, Global Port Tracker foresees         Photo Sources: Port of Los Angeles; Port of Long Beach, Port of Oakland; Northwest Seaport
+                                                                   Alliance; Carol M. Highsmith - Library of Congress; South Carolina Ports Authority; Kcida10 (talk)
+double-digit declines in every month through August.
+
+
+Pacific Merchant Shipping Association
+70 Washington Street, Suite 305, Oakland, CA 94607
+                                                                                                                           pmsaship.com
+[removed: contact detail] [removed: contact detail]
+
+=== PAGE 2 ===
+                                                                                       West Coast Trade Report
+
+
+
+
+Parsing the February 2020 TEU Numbers
+
+Please note: The numbers here are not      Exhibit 1        February 2020 - Inbound Loaded TEUs at Selected Ports
+derived from forecasting algorithms or
+the partial information available from                        Feb 2020     Feb 2019      %      Feb 2020      Feb 2019       %
+U.S. Customs and Border Protection but                                                 Change     YTD           YTD        Change
+instead represent the actual TEU counts
+                                          Los Angeles           270,025      348,316   -22.5%     684,756        778,239    -12.0%
+as reported by the major North American
+seaports we survey each month. The U.S.   Long Beach            248,592      302,865   -17.9%     558,553        626,703    -10.9%
+mainland ports we monitor collectively
+                                          San Pedro Bay
+handle over 90% of the container          Totals
+                                                                518,617      651,181   -20.4%   1,243,309      1,404,942    -11.5%
+movements at continental U.S. ports.
+Unless otherwise stated, the numbers      Oakland                 63,568      69,977    -9.2%     151,439        151,870     -0.3%
+in this portion of our analysis do not    NWSA                    91,660      99,669    -8.0%     194,538        228,284    -14.8%
+include empty containers.
+                                          USWC Totals           673,845      820,827   -17.9%   1,589,286      1,785,096    -11.0%
+Import Traffic
+The extraordinary measures the            Boston                  11,622      12,057    -3.6%      25,024         23,785      5.2%
+
+Chinese government took to contain        NYNJ                  300,445      295,523     1.7%     623,088        622,868      0.0%
+the spread of the coronavirus epidemic
+beyond its original epicenter in Wuhan    Maryland                36,879      42,287   -12.8%      82,173         86,156     -4.6%
+
+resulted in a sharp contraction in        Virginia                97,559     105,357    -7.4%     206,443        215,114     -4.0%
+factory output in February and March.
+Among the results were container          South Carolina          88,178      77,667    13.5%     178,843        165,774      7.9%
+
+trade statistics for the month of         Georgia               170,007      149,685    13.6%     358,769        359,268     -0.1%
+February that were occasionally
+misused to herald the triumph of          Jaxport                 26,075      25,702     1.5%      52,773         56,023     -5.8%
+
+U.S. East Coast ports over their West     Port Everglades         27,651      27,361     1.1%      54,102         55,091     -1.8%
+Coast rivals. One influential maritime
+industry publication, for example,        Miami                   37,556      32,125    16.9%      72,781         71,411      1.9%
+
+ran a story on March 24 headlined         USEC Totals           795,972      767,764     3.7%   1,653,996      1,655,490     -0.1%
+“East coast ports outperform west
+during COVID-19 pandemic”. The            New Orleans              9,050       7,393    22.4%      21,854         20,244      8.0%
+
+proof? That container traffic at the      Houston                 89,923      86,953     3.4%     194,970        182,271      7.0%
+Port of Savannah had increased by
+17% in February as “it joined South       USGC Totals            98,973       94,346     4.9%     216,824       202,515       7.1%
+
+Carolina in succeeding despite the        Vancouver             114,201      129,494   -11.8%     257,807        299,864    -14.0%
+COVID-19, or coronavirus, pandemic,
+in a growing trend of east coast ports    Prince Rupert           55,753      34,758    60.4%     104,901         89,239    17.6%
+
+outperforming those on the west.”         BC Totals             169,954      164,252     3.5%     362,708       389,103      -6.8%
+
+Well, nonsense.                           US/BC Totals         1,738,744   1,847,189    -5.9%   3,822,814      4,032,204     -5.2%
+
+As in the case of far too many port       US Total             1,568,790   1,682,937    -6.8%   3,460,106      3,643,101     -5.0%
+performance comparisons, the
+numbers in the article were not           USWC/BC               843,799      985,079   -14.3%   1,951,994      2,174,199    -10.2%
+
+handicapped to account for voyage                                                                           Source Individual Ports
+
+
+
+
+                                                                                                       April 2020           Page 2
+
+=== PAGE 3 ===
+                                                                                                   West Coast Trade Report
+
+
+
+
+Parsing the February 2020 Loaded TEU Numbers Continued
+
+ Exhibit 2        February 2020 - Outbound Loaded TEUs at                                      Exhibit 3         February Year-to-Date
+                  Selected Ports                                                                                 Total TEUs (Loaded and
+                                                                                                                 Empty) Handled at Selected
+                     Feb 2020    Feb 2019      %      Feb 2020     Feb 2019        %
+                                                                                                                 Ports
+                                             Change     YTD          YTD         Change
+
+Los Angeles           134,469     142,555     -5.7%    282,675       287,548      -1.7%      Los Angeles                                                            -13.3%
+
+Long Beach            125,559     105,287    19.3%     234,183       222,574       5.2%             NYNJ                                                              -1.0%
+
+San Pedro Bay                                                                                 Long Beach                                                              -7.1%
+                     260,028     247,842       4.9%    516,858      510,122        1.3%
+Totals
+                                                                                                  Georgia                                                              0.0%
+Oakland                78,280      67,837    15.4%     156,122       143,187       9.0%
+                                                                                                   NWSA                                                             -11.9%
+NWSA                   68,553      65,610      4.5%    134,964       138,469      -2.5%
+                                                                                                 Houston                                                             26.8%
+USWC Totals          406,861     381,289       6.7%    807,944      791,778        2.0%
+                                                                                               Manzanillo                                                              2.1%
+Boston                  5,767       5,858     -1.6%      12,732       11,581       9.9%
+
+                                                                                               Vancouver                                                            -13.3%
+NYNJ                  113,801     113,358      0.4%    232,289       225,191       3.2%
+
+                                                                                                  Virginia                                                            -7.1%
+Maryland               20,049      18,556      8.0%      40,410       34,503      17.1%
+
+Virginia               80,834      76,642      5.5%    160,162       154,590       3.6%        S. Carolina                                                             6.4%
+
+
+South Carolina         74,235      62,086    19.6%     142,740       125,835      13.4%          Oakland                                                              -1.7%
+
+Georgia               125,953     105,260    19.7%     247,913       229,633       8.0%          Montreal                                                              1.7%
+
+Jaxport                38,061      38,837     -2.0%      80,002       79,582       0.5%                                                                               -5.6%
+                                                                                                 Jax Port
+Port Everglades        34,613      32,664      6.0%      68,096       66,326       2.7%                                                                               -6.2%
+                                                                                              L Cardenas
+Miami                  34,043      30,627    11.2%       69,367       69,479      -0.2%
+                                                                                                   Miami                                                                0.9%
+USEC Totals          527,356     483,888       9.0%   1,053,711     996,720        5.7%
+                                                                                            Prince Rupert                                                            12.3%
+New Orleans            23,522      18,718    25.7%       49,675       44,593      11.4%
+                                                                                               Everglades                                                             2.5%
+Houston               110,854      86,460    28.2%     229,636       174,421      31.7%
+                                                                                                Maryland                                                              -0.4%
+USGC Totals          134,376     105,178     27.8%     279,311      219,014       27.5%
+                                                                                             Philadelphia                                                             14.6%
+Vancouver              84,918      92,689     -8.4%    163,074       184,267     -11.5%
+                                                                                             New Orleans                                                              10.5%
+Prince Rupert          19,380      11,677    66.0%       29,115       28,833       1.0%
+                                                                                                  Boston                                                                2.0%
+British Columbia
+                     104,298     104,366      -0.1%    192,189      213,100       -9.8%
+Totals
+                                                                                                                        500,000
+
+
+
+                                                                                                                                    1,000,000
+
+
+
+                                                                                                                                                  1,500,000
+
+
+
+                                                                                                                                                                2,000,000
+
+
+
+
+                                                                                                             0         500000      1000000      1500000       2000000
+
+US/Canada Total      1,172,891   1,074,721     9.1%   2,333,155    2,220,612       5.1%
+
+US Total             1,068,593    970,355    10.1%    2,140,966    2,007,512       6.6%        2020 YTD
+USWC/BC               511,159     485,655      5.3%   1,000,133    1,004,878      -0.5%        2019 YTD
+                                                                                            Source: Individual Ports
+                                                                  Source Individual Ports
+
+
+
+
+                                                                                                                                  April 2020                   Page 3
+
+=== PAGE 4 ===
+                                                                                     West Coast Trade Report
+
+
+
+
+Parsing the February 2020 Loaded TEU Numbers Continued
+
+time. Frankly, it’s surprising how often, even in normal         decline by 11.8%. While some interference with Canadian
+times, journalists have to be reminded that a ship sailing       National Railway’s freight service to Prince Rupert was also
+from Ningbo to Los Angeles by the middle of any given            reported, it seemingly had little impact as that port’s import
+month could be discharging containers in San Pedro Bay           loads soared by 60.4% over February 2019.)
+by the end of that month, while a ship that left Ningbo the
+                                                                 Not surprisingly, the Big Five USWC ports saw their
+same day bound for Savannah or Charleston would still
+                                                                 combined share of inbound loads through the mainland
+be at sea. Conversely, in this most abnormal of times, the
+                                                                 U.S. ports we monitor fall to 43.0% in February from 48.8%
+impact of that cascade of blank sailings from Chinese
+                                                                 a year earlier. Similarly, the Big Five’s share of inbound
+ports in February would have been felt at West Coast
+                                                                 loads via the major USWC and British Columbia ports
+ports long before Savannah and Charleston and other
+                                                                 slipped to 79.9% in February from 83.3% a year earlier.
+East Coast ports would be reporting that they, too, were
+seeing fewer vessel calls.                                       Export Traffic
+So what do we know about February? Apparently, it was            On the export side, Long Beach and Los Angeles went
+not as bad as some had feared. The National Retail               in different directions. At the Port of LA, outbound loads
+Federation’s widely-referenced Global Port Tracker posted        fell by 5.7% (-8,086 TEUs), while Long Beach posted a
+its first outlook for February 2020 way back in October.         strong 19.3% (+20,272 TEUs) gain over February 2019.
+Then, GPT projected inbound loads in February would              Together, outbound loads at the two Southern California
+be down just 1.8% from the same month in 2019. In its            ports rose by 4.9% (+12,186 TEUs). Meanwhile, at the Port
+subsequent monthly forecast revisions, GPT maintained            of Oakland, outbound loads in February jumped by 15.4%
+its expectation that February would see a relatively             (+10,443 TEUs). With the 4.5% increase (+2,942 TEUs)
+modest fall-off from a year earlier. That belief persisted       reported at the two NWSA ports, outbound loads through
+until it became apparent that an outbreak of a lethal virus      the Big Five USWC ports in February grew by 6.7%
+in China would suppress that country’s manufacturing             (+25,572 TEUs) over the same month a year earlier.
+capacity and therefore sharply curtail its exports. So, in its   Along the USEC, outbound loads were up 9.0% (43,468
+February 10 update, GPT estimated that U.S. ports would          TEUs), while the two Gulf Coast ports we monitor
+eventually report significant declines in imports. In its        saw outbound loads leap by 27.8% (+29,198 TEUs). In
+last update on March 9, GPT’s forecast looked for a 12.6%        British Columbia, outbound loads at Vancouver and
+drop. That update, of course, was before ports began             Prince Rupert slipped by a fraction (-68 TEUs) owing to
+posting their hard counts of February TEU traffic. In the        interruptions in rail service to Vancouver.
+end, as GPT duly reported in its April 7 update, inbound
+loads in February had actually fallen by a much less             Altogether, outbound loads from the U.S. mainland and
+dramatic 6.8% from a year earlier.                               two British Columbia ports we track rose 9.1% (+98,170
+                                                                 TEUs) from last February.
+As might be expected, the nosedive in inbound loads
+was more pronounced at the Big Five USWC ports, which            Despite year-over-year growth in outbound loads, the
+collectively handled 146,982 fewer TEUs (-17.9%) than in         Big Five USWC ports saw their share of outbound
+February 2019. On the other hand, import loads discharged        loads sailing from the U.S. mainland ports we track slip
+at the nine USEC ports this newsletter monitors were             to 38.1% from 39.3%. On the other hand, rail service
+actually up 3.7% (+28,208 TEUs). Along the Gulf Coast, the       problems in British Columbia did enable the Big Five to
+Ports of Houston and New Orleans posted a combined               improve their collective share of outbound loads from U.S.
+4.9% increase in inbound loads in February. Altogether,          and Canadian Pacific Coast ports to 79.6% from 78.5%.
+import loads at the U.S. mainland ports we survey were           Weights and Values
+down 6.8% from the same month a year earlier, while              Even though the TEU is the shipping industry’s preferred
+up 3.5% at the two British Columbia ports we track.              unit of measurement, we offer two alternative metrics
+(Vancouver, hampered by a prolonged interruption in rail         – the declared weight and value of the goods contained
+service due to pipeline protesters, saw inbound loads            in those TEUs -- in hopes of further illuminating recent
+
+
+                                                                                                       April 2020      Page 4
+
+=== PAGE 5 ===
+                                                                                              West Coast Trade Report
+
+
+
+
+Parsing the February Loaded TEU Numbers Continued
+
+  Exhibit 4      USWC Ports Shares of Worldwide U.S.                      Exhibit 5     USWC Ports Shares of U.S. Mainland
+                 Mainland, February 2020                                                Trade With East Asia, February 2020
+
+
+                     Feb 2020           Jan 2020             Feb 2019                        Feb 2020         Jan 2020          Feb 2019
+
+Shares of U.S. Mainland Ports Containerized Import Tonnage              Shares of U.S. Mainland Ports’ East Asian Container Import Tonnage
+        LA/LB          23.4%             27.7%                27.5%             LA/LB         38.4%             44.0%             43.3%
+      Oakland           3.8%              4.3%                3.6%            Oakland          4.7%              5.1%             4.3%
+        NWSA            4.5%              5.2%                5.4%             NWSA            7.1%              6.7%             8.3%
+
+Shares of U.S. Mainland Ports Containerized Import Value                Shares of U.S. Mainland Ports’ East Asian Container Import Value
+        LA/LB          30.5%             35.5%                35.7%             LA/LB         45.9%             51.4%             51.3%
+      Oakland           3.4%              3.7%                3.5%            Oakland          4.3%              4.4%             4.3%
+        NWSA            6.2%              5.8%                6.9%             NWSA            9.3%              8.2%             9.9%
+
+Shares of U.S. Mainland Containerized Export Tonnage                    Shares of U.S. Mainland Ports’ East Asian Container Export Tonnage
+        LA/LB          19.6%             21.2%                21.9%             LA/LB         34.0%             34.9%             36.6%
+      Oakland           6.6%              6.3%                6.7%            Oakland         10.1%              9.0%             9.4%
+        NWSA            7.4%              7.1%                8.2%             NWSA           12.7%             11.1%             13.5%
+
+Shares of U.S. Mainland Conatainerized Export Value                     Shares of U.S. Mainland Ports’ East Asian Container Export Value
+        LA/LB          19.8%             20.1%                21.4%             LA/LB         39.8%             39.0%             44.0%
+      Oakland           7.9%              7.4%                6.7%            Oakland         13.6%             11.8%             11.5%
+        NWSA            4.2%              4.3%                4.1%             NWSA            8.5%              8.5%             8.5%
+
+Source: U.S. Commerce Department.                                       Source: U.S. Commerce Department.
+
+
+
+trends in the container trade along the USWC. For the                   On the export side, the Southern California ports
+most part, these numbers contain little good news for                   continued to lose market share, whether measured in
+USWC port officials.                                                    tonnage or dollar value. Oakland had mixed results, with a
+                                                                        year-over-year gain in export value but a drop in its share
+Exhibit 4: USWC Ports and the Worldwide Container Trade.                of the export tonnage. The NWSA ports’ export shares
+Exhibit 4 illustrates the almost relentless decline in the              trended downward in tonnage terms but edged up slightly
+overall USWC share of containerized imports (regardless                 in terms of value.
+of point of origin) entering mainland U.S ports. The two
+San Pedro Bay ports saw their combined percentage of                    Exhibit 5: USWC Ports and the East Asia Trade. The
+containerized import tonnage tumble in February to 23.4%                numbers that most cause anxiety for USWC port officials
+from 27.5% a year earlier. The two also experienced a                   -- the figures on containerized imports arriving at U.S.
+sharp drop in the declared value of containerized imports               mainland ports from East Asia – were of comfort only
+to 30.5% from 35.7%. Although the Port of Oakland saw                   to the Port of Oakland. In February, the Ports of Los
+its share of import tonnage rise over February 2019, its                Angeles and Long Beach saw their combined share
+value share slipped slightly. Meanwhile, the two NWSA                   of containerized import tonnage from East Asia slide
+ports saw significant declines in their shares of both                  to 38.4% from 43.3% a year earlier. Meanwhile, their
+tonnage and value of containerized imports.                             collective share of containerized import value slid to
+
+                                                                                                                   April 2020        Page 5
+
+=== PAGE 6 ===
+                                                                                 West Coast Trade Report
+
+
+
+
+Parsing the February Loaded TEU Numbers Continued
+
+45.9% from 51.3%. Elsewhere along the coast, Oakland          down by 24.7% from the same period last year. But just
+improved its tonnage share and stayed even in terms           over half (53.9%) of those soybeans were shipped from
+of value. But the NWSA ports saw declines in both             ports in the Pacific Northwest, with Kalama leading the
+measures.                                                     way with 664,804 metric tons. Nationally, only the Port
+                                                              of New Orleans shipped more soybeans to China in the
+On the outbound side, the San Pedro Bay ports’ share
+                                                              year’s first two months.
+of containerized export tonnage to East Asia slipped to
+34.0% from 36.6% a year earlier, while their combined         Who’s #1?
+share of the value of those containerized imports slipped     Since last spring, we have been watching closely as
+to 39.8% from 44.0%. Oakland experienced a year-over-         the Port of New York/New Jersey threatened to topple
+year bump in both its import tonnage and value tonnage        the Port of Long Beach from the latter’s customary
+shares. Meanwhile, the NWSA ports saw a drop in their         perch as the nation’s second busiest container port.
+share of export tonnage but held even their share of the      However, February brought an interesting development.
+value of U.S. containerized exports going to the Far East.    Due primarily to the virus-caused distortion of shipping
+Soybeans                                                      schedules, PNYNJ not only eclipsed Long Beach as
+Prior to the outbreak of the COVID-19 pandemic, soybeans      the nation’s second busiest container port, it also leap-
+were much in the news. Certainly to growers in the            frogged into first place over the Port of Los Angeles.
+Upper Midwest and to ports in the Pacific Northwest,          For the month, a total of 579,124 loaded and empty TEUs
+the trade deal with China promised to provide a major         crossed PNYNJ’s docks as opposed to the 538,428 TEUs
+boost in business. So what do the latest trade figures        handled by the Port of Long Beach and the 544,037 TEUs
+indicate? Actually, the latest numbers reveal little, if      at LA.
+China’s sincerity about increasing purchases of American
+agricultural products is what you’re looking to test. (See    Even if you insist that only loaded boxes count in ranking
+the aforementioned plague.) However, they do tell us          the ports, PNYNJ was still the country’s busiest container
+something about the key role USWC ports play in that          port in February, with 414,246 loaded TEUs as opposed to
+trade. In the first two months of this year, U.S. soybean     404,494 loaded TEUs at Los Angeles and 374,151 loaded
+exports to China totaled 2,612,076 metric tons. That was      TEUs at Long Beach.
+
+
+
+Jock O’Connell’s Commentary:
+Port Budgeting: On a Wing and a Prayer
+It is difficult these days to find news that does not         One of the more cogent entries in the Berra canon is
+in some way involve the COVID-19 pandemic. Even               his sage observation that “you can observe a lot by just
+newspaper food columns seem largely devoted to simple         watching.”
+recipes for families sheltering in place. Fashion columns
+                                                              Well, something I observed a lot of last month while
+are all about working-at-home attire. And sports reporters
+                                                              hopscotching my way back from an abbreviated trip to
+may just as well file for unemployment…although some
+                                                              Majorca was the great abundance of aircraft parked at
+of us think it would be interesting to watch them pinch hit
+                                                              the airports serving Palma, Barcelona, Amsterdam, and
+for the White House press corps.
+                                                              San Francisco. With cowling-clad engines, these planes
+So you can imagine how thrilled I was the weekend before      clearly weren’t going anywhere soon. Government-ordered
+last to find in the Wall Street Journal a lengthy review of   restrictions on personal movement had collapsed the
+a new biography of the eminent American philosopher,          demand for air transportation. Cavernous airports had
+Lawrence Peter Berra, better known as Yogi.                   become echo chambers. By the end of March, the number
+
+                                                                                                   April 2020     Page 6
+
+=== PAGE 7 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+of passengers screened at TSA checkpoints at airports           billion, with just over half ($2.96 billion) stemming from
+throughout the United States was down by more than 90%.         its aviation activities. PANYNJ’s maritime operations
+                                                                actually yield less revenue ($335,013,000) than does its
+Great, you say, but why bring this up in the monthly
+                                                                management of the World Trade Center ($353,286,000).
+newsletter of the Pacific Merchant Shipping Association?
+Aren’t there more pressing maritime issues to discuss?          Out here on the West Coast, while our two largest
+Like, what’s going to happen to all those orphaned              seaports – the Ports of Los Angeles and Long Beach –
+containers full of goods no one seems to want anymore?          are not formally in the aviation business, the picture is
+Or will a major shipping line go the way of Hanjin? Or          much different elsewhere.
+what’s the future of globalization?
+                                                                The Port of Seattle. In 2015, the Port of Seattle partnered
+Granted that these are all compelling topics of                 with the Port of Tacoma to create the Northwest Seaport
+conversation, but the point I wish to make here is that         Alliance. Together, they are the nation’s fifth largest
+many of America’s largest ports – including some of             gateway for containerized trade with the rest of the world.
+the West Coast -- are actually airports masquerading as         Last year, the NWSA ports handled 3,775,303 TEUs. The
+seaports.                                                       alliance of the two ports did not, however, affect the
+                                                                governance status of the Seattle-Tacoma International
+More specifically, it’s the revenue generated by aviation
+                                                                Airport, which remained under the administrative
+operations that often provides most of the financing for
+                                                                auspices of the Port of Seattle.
+port authorities from Boston to Seattle. And since the
+collapse of air travel has been much steeper than the           Seattle-Tacoma International Airport (SEA) is ranked 8th
+fall-offs in maritime trade volumes, the governing bodies       among U. S. airports in terms of passenger traffic and
+of a number of ports across the country are seeing their        21st in terms of air cargo tonnage. Prior to the Great
+revenue flows slowing to a trickle, a situation that is         Lockdown, SEA was home to 31 airlines serving domestic
+unlikely to be quickly alleviated.                              and international destinations.
+
+In New England, the Massachusetts Port Authority                In its 2020 budget, the Port of Seattle’s Aviation Division
+(Massport) runs one of the smaller of the top container         was expected to produce operating revenues of $684.5
+ports in the nation. In FY 2019, its Conley Terminal handled    million, a $59.4 million or 9.5% increase from its 2019
+307,000 TEUs and produced $102,774,000 in operating             budget. By contrast, the Port of Seattle’s current budget
+revenue. But Logan International Airport is Massport’s core.    assumed the Maritime Division would generate operating
+In FY 2019, 41,863,411 passengers flew through Logan,           revenues of $62.9 million. Those numbers are no longer
+which generated $756,415,000 in operating revenue for           viable, but the drop in aviation-related revenue through the
+the port authority. Even if travel restrictions are lifted by   remainder of the year should be particularly precipitous.
+summer, it is doubtful passenger levels will return to pre-
+                                                                The Port of Portland (Oregon) is not just four marine
+plague levels within the next year or two.
+                                                                terminals on the Columbia River; it’s PDX, Portland
+The country’s largest example of a port authority that          International Airport. With total passenger traffic last year
+is more in the aviation business than in the business           of 19.9 million, PDX ranks as the nation’s 30th busiest
+of loading and unloading ships is, of course, the Port          airport. The Port of Portland’s 2019-2020 Adopted Budget
+Authority of New York-New Jersey. PANYNJ, which will            shows total operating revenues of $338,049,965, of which
+celebrate its centenary next April, is really a regional        PDX accounted for $270,826,379 or 80.1%.
+transportation agency that manages the Port of New York
+                                                                Port of Oakland. Through the end of its last fiscal year on
+and New Jersey, but also four airports (JFK, LaGuardia,
+                                                                June 30, 2019, operating revenue at the Port of Oakland
+Newark Liberty International, Stewart International, and
+                                                                totaled $396,997,000. Of that, Oakland International
+Teterboro Airport) as well as sundry bridges, tunnels and
+                                                                Airport (OAK) generated $208,022,000 or 52.4% of the
+rail services – responsibilities so sprawling that PANYNJ
+                                                                total. Passenger traffic had increased to 13.6 million from
+has its own police force numbering over 2,000 officers.
+                                                                13.4 million in fiscal year 2018. Meanwhile, the Port’s
+PANYNJ’s 2020 budget projects total revenue of $5.79
+
+
+                                                                                                      April 2020      Page 7
+
+=== PAGE 8 ===
+                                                                                    West Coast Trade Report
+
+
+
+
+Commentary Continued
+
+Maritime Division produced $170,976,000 or 43.1% of             Long Beach. It’s the respective city governments that will
+the Port’s total operating revenues in FY2019. Maritime’s       have to deal with the sudden drop in revenue.
+operating revenues had increased by 7.2% from the prior
+                                                                The Port of San Diego, established in 1962 by state
+year. The third element of the Port’s revenue stream, its
+                                                                legislation, does not run San Diego’s Lindbergh Field,
+Commercial Real Estate Division, yielded $17,999,000 or
+                                                                although it does provide a police presence at the airport.
+4.5% of the Port’s total operating revenues in FY2019.
+                                                                But the Port of San Diego, like the Port of San Francisco
+Even before the virtual collapse of domestic air travel this    to the north, is existentially vulnerable to any loss of
+spring, Oakland had seen an important loss of air service       revenue from travel, tourism, and conventions. San
+when Norwegian Air Shuttle transferred its long-haul            Diego’s FY2020 budget expects total operating revenue
+European flights to San Francisco International. That hurt.     to be $192,780,500. Of that, its maritime operations were
+As the Port’s Director of Aviation told the San Francisco       expected to generate just $40,175,700 (20.8%).
+Chronicle last July: “Over one million travelers have flown
+                                                                From Seattle and Tacoma down to San Diego, ports
+in or out of OAK on Norwegian.” Earlier this year, JetBlue
+                                                                including San Francisco, Los Angeles, and Long Beach
+also announced it would be ending its service to OAK.
+                                                                have all invested heavily in cruise ship operations,
+Still, the suspension of most air traffic will leave a gaping
+                                                                convention centers, and hotels. Travel restrictions have
+hole in the Port of Oakland’s financing for what is likely to
+                                                                carved a deep slice from the revenues derived from
+be an extended period of time.
+                                                                those investments. Longer term, though, there are few
+A formal decision to re-open the economy by suspending          assurances that businesses associated with tourism and
+current restrictions on personal movement will not in           conventions will bounce back to former levels. Especially
+itself bring passenger loads back to pre-pandemic levels.       with unemployment rates expected to be persistently high
+That will take time and will be influenced by a variety of      through the next few quarters, it is unlikely that pre-plague
+factors, mostly economic but also psychological. Namely,        consumer and business spending practices will resume
+how eager will travelers be to sit among strangers in the       within the next few quarters.
+confined space of an airplane so soon after a deadly virus
+                                                                So, as grim as projected container trade and other cargo
+has swept across the globe? Certainly, the prospects
+                                                                statistics may look, West Coast ports are going to be
+for filling the massive loss of revenue from depressed
+                                                                facing severe financial crises, all because of metrics
+aviation operations are not especially encouraging.
+                                                                to which the market-share obsessed maritime industry
+The state’s other major seaports are stand-alone                hasn’t given sufficient thought.
+operations. Although both are departments of the City of
+                                                                Disclaimer: The views expressed in Jock’s commentaries
+Los Angeles, the Port of Los Angeles is independent of Los
+                                                                are his own and may not reflect the positions of the Pacific
+Angeles World Airports, which owns and operates LAX and
+                                                                Merchant Shipping Association.
+Van Nuys airports. Similarly, the Port of Long Beach and
+Long Beach Airport are separate departments of the City of
+
+
+
+
+  $14 Million Dollar Rate Increase Proposed by Puget Sound Pilots
+
+  The schedule for consideration of a $14 million rate increase proposal by the Puget Sound Pilots has been delayed
+  due to COVID-19 concerns and the Washington state “stay at home” order. Assuming no further delays due to the
+  impacts of the pandemic, a rate hearing is expected in August. This is the first petition for a rate change being con-
+  sidered under the jurisdiction of the Washington Utilities and Transportation Commission, which assumed pilotage
+  tariff-setting authority in 2018. PMSA is opposed to this proposal and has intervened as a party in the proceeding
+  representing the interests of its membership.
+
+
+
+
+                                                                                                      April 2020       Page 8
+
+=== PAGE 9 ===
+                                                                                            West Coast Trade Report
+
+
+
+
+Observations of a New World
+By John McLaurin, President, Pacific Merchant Shipping Association
+
+
+
+Over two million people in the world have been diagnosed              happened behind the scenes. We continue to work as a
+with the COVID-19 virus and tens of thousands have died               team – only this time it is done separately and remotely.
+from the disease. These numbers are undoubtedly low
+                                                                      Just as the COVID-19 virus is growing and spreading,
+given the current lack of testing capability. Although we
+                                                                      the world of logistics is changing and evolving at an
+do not know the extent of the problem, we do know that
+                                                                      exponential rate. We have to. There are no other options.
+our world has changed dramatically. Until treatments and
+vaccines are developed, the virus will continue to impact             What will be interesting to see is if our political system
+our lives for years.                                                  will change and adapt as quickly as the supply chain.
+                                                                      Some of our public officials have displayed leadership and
+Prior to the pandemic, the public expected that goods
+                                                                      compassion. Others have not. Some have recognized the
+would magically appear on store shelves. Now that
+                                                                      new world order while others are oblivious to the changing
+expectation has been replaced with different feelings,
+                                                                      world and economic hardship surrounding them.
+such as hope and at times disappointment.
+                                                                      When so much is at stake, leadership is displayed in
+But during these challenging times, the supply chain
+                                                                      many ways – there are heroes and people who display
+has reacted well and been fairly strong – grocery stores
+                                                                      extraordinary dedication to their job. We certainly
+and pharmacies are receiving the necessities of life and
+                                                                      appreciate and pray for all those heroes – the medical
+making those products available to the public.
+                                                                      professionals, first responders, research scientists, clergy
+That isn’t to say that the movement of goods has been                 and others who are working to protect, comfort, cure and
+without hiccups. There have been plenty of challenges                 bring peace to those impacted by this deadly virus. But
+that range from finding hotel space for long distance                 there are other people with similar dedication. They aren’t
+truck drivers and rail crews, to sanitizing counters at               as well known or appreciated by the general public. They
+your local grocery store or cargo handling equipment at               work on a dock, drive a truck, unload a plane, navigate a
+a marine terminal – all in a world of limited disinfectants           ship, manage a marine terminal, operate a train, deliver
+and personal protective equipment. While we eat in the                food or our prescriptions to our mail box or front door
+comfort of our homes, restaurant closures are a genuine               and restock the food in our stores at the risk of infection.
+problem for those far away from home, moving goods                    Some are paid minimum wage, all to allow the consumer
+at all hours of the day and night. And social distancing              the opportunity to buy food and everyday products that
+requires that work teams be divided, isolated and work in             families need.
+separate spaces, buildings and perhaps on separate days.
+                                                                      The next time you are in a grocery store or pharmacy, see
+But the supply chain is adapting on a shift by shift basis.           a ship along the coast, receive a delivery at home, give a
+Challenges arise, solutions are put forward, adaptation               silent thank you to the women and men who make your
+takes place and the consumer knows little of what has                 life easier.
+
+
+
+
+                                            Interested in membership in PMSA?
+                 Contact Laura Germany for details at: [removed: contact detail] or [removed: contact detail].
+
+PMSA Copyright © 2020
+It is prohibited by law to forward this publication to any other person or persons. This material may not be re-published, broadcast,
+rewritten or distributed without written permission from PMSA.
+
+Follow PMSA on Twitter @PMSAShip and Facebook.
+
+
+                                                                                                               April 2020        Page 9
+
+=== PAGE 10 ===
+                                                                                                                       West Coast Trade Report
+
+
+
+
+Dwell Time Declined for March
+
+                            San Pedro Bay Weighted Average Inbound Laden Container Dwell Time in Days
+
+
+ DAYS                                                                                                                                                        TEUs
+
+
+
+
+ 3.0                                                                                                                                                         1,800,000
+
+                                                                                                                                                             1,600,000
+ 2.5
+                                                                                                                                                             1,400,000
+
+ 2.0                                                                                                                                                         1,200,000
+
+                                                                                                                                                             1,000,000
+ 1.5
+                                                                                                                                                             800,000
+
+ 1.0                                                                                                                                                         600,000
+
+                                                                                                                                                             400,000
+ 0.5
+                                                                                                                                                             200,000
+
+ 0.0                                                                                                                                                         0
+                Mar        Apr       May      June       July          Aug       Sep          Oct   Nov     Dec          Jan      Feb          Mar
+                2019      2019       2019     2019       2019          2019      2019        2019   2019    2019        2020     2020          2020
+                                                                         Rolling 12 months
+
+            Weighted Average Dwell Time in Days            San Pedro Bay Container Throughput in TEUs (Ports)
+
+
+
+
+                                                                Dwell Time in Days % > 5 Days
+
+
+
+  10%
+              8.7%
+
+
+
+
+                                                                5.6%
+       5%                             4.4%
+                                                  3.5%                                              3.4%                 3.4%
+                                                                              3.3%
+                          2.9%                                                           2.8%                   2.9%                                  2.7%
+                                                                                                                                        2.2%                     2.1%
+
+        0
+               Mar         Apr        May         June          July          Aug        Sep        Oct         Nov        Dec          Jan           Feb        Mar
+              2019        2019        2019        2019          2019          2019       2019       2019        2019      2019          2020          2020       2020
+
+
+
+
+                                                                                                                                               April 2020           Page 10

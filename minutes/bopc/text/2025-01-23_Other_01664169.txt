@@ -1,0 +1,51 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/04/7b-2025-01-23-12-dec-24-rolling-mos-a11y.pdf
+TITLE: 7B 2025-01-23 12_DEC’24_Rolling Mos
+
+=== PAGE 1 ===
+SAN FRANCISCO BAR PILOTS
+SHIP MOVEMENTS
+
+
+                                                                                                                                                                                                                                                   TOTAL
+                                                                                                                                                                                                                                                  Rolling 12
+                                 Jan-23 Feb-23 Mar-23 Apr-23 May-23 Jun-23 Jul-23 Aug-23 Sep-23 Oct-23 Nov-23 Dec-23 Jan-24 Feb-24 Mar-24 Apr-24 May-24 Jun-24 Jul-24 Aug-24 Sep-24 Oct-24 Nov-24 Dec-24                                            MOS        %
+BAR CROSSINGS                       367    358    408    449    482    444    495    486    492    502    443    442    451    431    458    463    475    480    440    475    467    464    454    471                                           5,529            72%
+BAY MOVES                           158    136    181    139    151    144    131    130    125    125    134    147    136    160    134    110    136    120    126    116    124    127    140    141                                           1,570            21%
+RIVER MOVES                          58     47     51     49     53     43     63     51     55     50     48     33     38     31     40     56     47     54     44     60     42     34     46     44                                             536             7%
+TOTAL                              583    541    640    637    686    631    689    667    672    677    625    622    625    622    632    629    658    654    610    651    633    625    640    656                                            7,635           100%
+
+                                                                                                                  San Francisco Bar Pilots
+                                                                                                        Bar Crossings & Moves - Rolling 24 Months
+                800
+
+
+                700
+
+
+                600
+
+
+                500
+                    # of moves
+
+
+
+
+                400
+
+
+                300
+
+
+                200
+
+
+                100
+
+
+                     0
+                                  Jan-23   Feb-23   Mar-23   Apr-23   May-23   Jun-23   Jul-23   Aug-23    Sep-23   Oct-23   Nov-23   Dec-23   Jan-24   Feb-24   Mar-24   Apr-24   May-24   Jun-24   Jul-24   Aug-24   Sep-24   Oct-24   Nov-24   Dec-24
+                                  Jan-23   Feb-23   Mar-23   Apr-23   May-23   Jun-23   Jul-23   Aug-23    Sep-23   Oct-23   Nov-23   Dec-23   Jan-24   Feb-24   Mar-24   Apr-24   May-24   Jun-24   Jul-24   Aug-24   Sep-24   Oct-24   Nov-24   Dec-24
+        RIVER MOVES                 58       47      51        49      53        43       63       51        55      50        48       33       38       31      40        56      47        54       44       60       42      34        46       44
+        BAY MOVES                  158      136      181      139      151      144      131      130       125      125      134      147      136      160      134      110      136      120      126      116      124      127      140      141
+        BAR CROSSINGS              367      358      408      449      482      444      495      486       492      502      443      442      451      431      458      463      475      480      440      475      467      464      454      471

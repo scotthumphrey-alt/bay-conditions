@@ -1,0 +1,77 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/07/04-2025-07-29-DRAFT-Initial-Revision-Proposal-for-7-CCR-236.pdf
+TITLE: DRAFT Initial Revision Proposal for 7 CCR 236 7-25-2025
+
+=== PAGE 1 ===
+1. Analysis and Rationale for Proposed Revisions to 7 CCR 236 (a)
+
+                                                          Proposed New
+     Existing Regulatory Language                                                              Recommended Action                                        Rationale
+                                                       Regulatory Language
+ Pilotage rates are set by statute codified at
+ Chapter 5 of Division 5 of the Harbors and
+                                                 No change to existing language.            No change.                           HNC § 1190 et seq. is the authority for pilotage tariffs.
+ Navigation Code, beginning with Section
+ 1190.
+                                                                                            Add new language to reference
+                                                 Rate setting procedures are codified
+                                                                                            sections of HNC that are
+                                                 in Chapter 6 of Division 5 of the                                               HNC § 1250 et seq. is the authority for the tariff
+ Not Applicable. New language proposed.                                                     authority for tariff
+                                                 Harbors and Navigation Code,                                                    determination process in this regulation.
+                                                                                            determination and related
+                                                 commencing with Section 1250.
+                                                                                            procedures.
+                                                 The Board is responsible for
+                                                 adopting and causing to be published                                            This change is a direct reference to HNC § 1250. It
+ The Board’s role in the setting of pilotage                                                Revise to clarify the Board’s (and
+                                                 a pilotage tariff that establishes fair,                                        recognizes the purpose and intent of the revised
+ rates is to hold public hearings to                                                        Legislature’s) role in the rate
+                                                 reasonable, and sufficient rates for                                            statutory language in this section, which 1) revises the
+ investigate such rates and make                                                            setting process, referencing
+                                                 the provision of safe, competent,                                               Board’s role in the tariff determination process and 2)
+ recommendations to the Legislature.                                                        HNC § 1250.
+                                                 reliable, and efficient pilotage                                                removes the legislative approval step.
+                                                 service.
+                                                 Any party with a substantial interest
+                                                                                                                                 This change replaces the phrase “directly affected” with
+                                                 or representing a party with
+ Any party directly affected by pilotage rates                                              Revise to clarify who may            language from HNC § 1256(e) to clarify who may
+                                                 substantial interest in the pilotage
+ may petition the Board for such a rate                                                     petition for a rate increase,        petition for a rate increase. The phrase “substantial
+                                                 tariff may file a petition (or notice of
+ hearing, as set forth in this section;                                                     referencing HNC § 1256(e).           interest” is further clarified as “any direct or indirect
+                                                 petition) with the Board for a rate
+                                                                                                                                 [emphasis added] financial interest” in HNC § 1256 (g).
+                                                 hearing.
+
+
+                                                                                                                                 While HNC § 1256(d) permits any “government agency”
+                                                                                                                                 to participate in the tariff determination process, it is
+                                                                                                                                 unclear how the process would proceed if the Board
+ however, nothing contained in this section
+                                                                                                                                 acted as the petitioner. If the Board acted as a petitioner,
+ shall preclude the Board from conducting a                                                 Delete, pending review by Board
+                                                 Delete the existing language.                                                   it would also be required fulfill its duties in HNC
+ duly noticed rate hearing on its own                                                       Counsel.
+                                                                                                                                 1278(d), which require the Board to act on the tentative
+ motion.
+                                                                                                                                 order issued by the Administrative Law Judge. This dual
+                                                                                                                                 role could raise questions regarding a potential conflict
+                                                                                                                                 of interest or procedural fairness.
+
+=== PAGE 2 ===
+2. Current Regulatory Language (7 CCR 236 (a))
+
+   (a)     Pilotage rates are set by statute codified at Chapter 5 of Division 5 of the Harbors and Navigation Code, beginning with Section 1190. The
+   Board's role in the setting of pilotage rates is to hold public hearings to investigate such rates and make recommendations to the Legislature. Any
+   party directly affected by pilotage rates may petition the Board for such a rate hearing, as set forth in this section; however, nothing contained in this
+   section shall preclude the Board from conducting a duly noticed rate hearing on its own motion.
+
+
+3. Initial Revision: Proposed New Regulatory Language (7 CCR 236 (a))
+
+   (a)     Pilotage rates are set by statute codified at Chapter 5 of Division 5 of the Harbors and Navigation Code, beginning with Section 1190. Rate
+   setting procedures are codified in Chapter 6 of Division 5 of the Harbors and Navigation Code, commencing with Section 1250. The Board is
+   responsible for adopting and causing to be published a pilotage tariff that establishes fair, reasonable, and sufficient rates for the provision of safe,
+   competent, reliable, and efficient pilotage service. Any party with a substantial interest or representing a party with substantial interest in the
+   pilotage tariff may file a petition (or notice of petition) with the Board for a rate hearing.

@@ -1,0 +1,455 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/07/12B-2020-Manned-Model-Ship-Handling-RFI_DRAFT-07-15-2020-R.pdf
+TITLE: 2020 Manned Model Ship Handling RFI_DRAFT 07-15-2020
+
+=== PAGE 1 ===
+                              2020 Manned Model Ship Handling
+                                   Request for Information
+
+1.     OBJECTIVE OF THIS REQUEST FOR INFORMATION (RFI)
+
+The purpose of this RFI is for the Board of Pilot Commissioners for the Bays of San Francisco,
+San Pablo, and Suisun (BOPC) to:
+
+A.     Inform interested parties that the BOPC will be seeking to contract with a manned model
+       shiphandling training facility (Training Provider) for training and related services later this
+       year. The BOPC’s current contract for manned model shiphandling training services
+       expires June 30, 2021, and it is the intent of the BOPC to enter into a new multi-year
+       training services contract effective no sooner than July 1, 2021, for training projected to be
+       provided in the Fall of 2021.
+
+B.     Obtain information from Training Providers about facilities, curriculum and teaching staff
+       that may be utilized in the formulation of a Request for Proposal (RFP) contract
+       procurement document.
+
+C.     Assess the interest of Training Providers in submitting a proposal pursuant to an RFP at a
+       later date to offer training that will serve the BOPC’s needs. Upon the issuance of an RFP,
+       Training Providers may submit a proposal to be considered in the selection process for a
+       contract with a new Training Provider. Training Providers are NOT required to submit a
+       response to this RFI in order to participate in the RFP.
+
+As a potential contractor, your input is valuable to the BOPC, and will provide the BOPC with
+assistance with the development of the RFP and contract scope of work and other technical
+requirements. The BOPC cannot guarantee that any future business will result from the
+information provided, nor shall it pay for the information provided.
+
+3.     GENERAL MANNED MODEL SHIPHANDLING TRAINING CURRICULUM
+
+A partial listing of BOPC historical manned model shiphandling training requirements that would
+be required of a Training Provider includes:
+
+       1.     Study of turning in deep and shallow water.
+
+       2.     Study of the role of the pivot point in ship maneuvers.
+
+       3.     Docking/undocking without tugs.
+
+       4.     Maneuvering an Azipod equipped vessel.
+
+       5.     Approach with stern current, turn into current and dock stemming current using
+              anchors and without anchors.
+
+
+
+                                                 1
+
+=== PAGE 2 ===
+       6.      Precision anchoring without tugs or thrusters.
+
+       7.      Maneuvering in and out of a turning basin with current.
+
+       8.      Transit with current abeam and turning in a basin without current.
+
+       9.      Maneuvering into deep water channel.
+
+       10.     Emergency maneuvers, including emergency maneuvers with escort tugs.
+
+       11.     Entering and proceeding through channels and docking.
+
+       12.     Meeting and overtaking in a narrow channel.
+
+       13.     Entering a narrow channel with a ULCV affected by quartering swell.
+
+The above training curriculum listing is not exhaustive, and is meant to provide an interested
+Training Provider with a sample of expected topics to be covered during training. The actual
+required training curriculum will be determined at a later date, and will ultimately be reflected in
+the RFP and sample contract.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+                                                 2
+
+=== PAGE 3 ===
+Training Providers are requested to complete and return the survey below. Please respond to all questions.
+
+Please indicate “YES” or “NO” by checking the boxes on YES/NO questions, and respond with specified details
+on all other questions. The space for each answer will expand to display the entire answer. Additional sheets of
+paper may be used if needed. If using additional sheets of paper, reference the question number for each additional
+page.
+
+                                     SURVEY CONTACT INFORMATION
+  Name of Facility:
+  Address of Facility:
+  Name of Person
+  Completing this Survey:
+  Telephone Number:
+  Fax Number:
+  E-Mail Address:
+
+
+                             Question                                             Response
+                                                    LAKE/FACILITY
+  1     Is the lake bottom contoured and scaled consistent
+        with models?
+                                                                □ YES
+                                                                □ NO
+  2     Is the water level in the lake maintained at
+        constant level while the lake is open for training?
+                                                                □ YES
+                                                                □ NO
+  3     Provide the facility's target or acceptable variation
+        in lake water level.
+  4     What is the size of the lake area available for
+        training (sq. meters)?
+  5     How many manned models can perform exercises
+        simultaneously without interference?
+  6     Does the facility have the ability to simulate
+        current to scale, variable in velocity and
+                                                                □ YES
+        direction?
+                                                                □ NO
+  7     Does the facility have the ability to simulate wind
+        to scale?
+                                                                □ YES
+                                                                □ NO
+  8     Does the facility have the ability to simulate wave
+        action to scale?
+                                                                □ YES
+                                                                □ NO
+  9     Does the facility have a bridge(s) across narrow
+        channels (ditch/Suez canal type)?
+                                                                □ YES
+                                                                □ NO
+  10    What is the number of narrow channels
+        (ditch/Suez canal type) at the facility with straight
+        and curved sections, and length in scale miles?
+
+
+                                                           3
+
+=== PAGE 4 ===
+                           Question                                         Response
+11   What is the size of the facility’s shallow water
+     maneuvering area (% of total area of lake), and
+     the facility's operating under keel clearance in
+     those areas-expressed as % of draft?
+12   Does the facility have a Global Positioning
+     System (GPS) tracking system on models with the
+                                                               □ YES
+     ability to review track in a classroom setting?
+                                                               □ NO
+13   Does the facility have the capability to repair or
+     replace course essential equipment on site and
+                                                               □ YES
+     maintain course curriculum?
+                                                               □ NO
+14   List the number of dedicated repair/technical staff
+     on site.
+15   List the current certifications for the facility (e.g.,
+     Det Norske Veritas, United States Coast Guard,
+     etc.).
+                                                         MODELS
+16   List the following for
+     each ship model (attach
+     additional pages, if
+     necessary):
+
+     • ship model type (if               Model 1               Model 2     Model 3       Model 4
+       some models have
+       multiple
+       configurations please
+       note)
+     • scale
+     • type of propulsion
+     • rudder configurations
+     • two-man operation            □ YES                 □ YES          □ YES         □ YES
+       capability                   □ NO                  □ NO           □ NO          □ NO
+     • bow/stern thrusters          □ YES                 □ YES          □ YES         □ YES
+                                    □ NO                  □ NO           □ NO          □ NO
+     • anchors to scale,            □ YES                 □ YES          □ YES         □ YES
+       controllable from
+       conning position
+                                    □ NO                  □ NO           □ NO          □ NO
+
+
+
+
+                                                          4
+
+=== PAGE 5 ===
+                          Question                                            Response
+     • capability to be           □ YES                 □ YES            □ YES            □ YES
+       ballasted/de-ballasted
+       to simulate loaded or
+                                  □ NO                  □ NO             □ NO             □ NO
+       light conditions
+     • availability of an         □ YES                 □ YES            □ YES            □ YES
+       Azipod ship model
+       suitable for cruise ship
+                                  □ NO                  □ NO             □ NO             □ NO
+       simulation)
+     • availability of a ultra
+       large container vessel
+                                  □ YES—TEU
+                                  or Length/Beam
+                                                        □ YES—TEU
+                                                        or Length/Beam
+                                                                         □ YES—TEU
+                                                                         or Length/Beam
+                                                                                          □ YES—TEU
+                                                                                          or Length/Beam
+       (ULCV) model If yes,
+       provide twenty-foot
+       equivalent unit (TEU)
+       or length/beam
+                                  □ NO                  □ NO             □ NO             □ NO
+17   List the following for
+     each tug model available
+     for training (attach
+     additional pages, if
+     necessary)::
+                                       Model 1              Model 2         Model 3           Model 4
+        •   model type (e.g.,
+            Azimuthing Stern
+            Drive; Voith
+            Schneider, etc.)
+        •   model scale
+
+        •   radio controlled      □ YES                 □ YES            □ YES            □ YES
+            (Yes/No)
+                                  □ NO                  □ NO             □ NO             □ NO
+                                               CURRICULUM
+18   Provide the instructor/student ratio for a 6 student
+     class.
+19   Provide the instructor/student ratio for an 8
+     student class.
+20   Provide the number of instructors who are
+     current/former pilots who will be available to
+     provide training, and each instructor’s years of
+     experience as a pilot.
+21   Can the training include
+     meeting/passing/overtaking in narrow, shallow
+                                                            □ YES
+     channels (ditch/Suez canal type)?
+                                                            □ NO
+
+                                                        5
+
+=== PAGE 6 ===
+                          Question                                  Response
+22   Can the training include a ULCV encountering a
+     quartering swell while entering a narrow channel
+                                                            □ YES
+     such as a bar channel?
+                                                            □ NO
+23   Can the lake and training course be customized to
+     San Francisco Bay specific locations (terminals,
+                                                            □ YES
+     channels, basins, etc.)?
+                                                            □ NO
+24   Can the curriculum offer docking/undocking
+     exercises with current from ahead, astern or
+                                                            □ YES
+     abeam?
+                                                            □ NO
+25   Does the curriculum offer emergency ship
+     handling with anchors?
+                                                            □ YES
+                                                            □ NO
+26   Does the curriculum offer emergency ship
+     handling with tug(s)?
+                                                            □ YES
+                                                            □ NO
+27   Does the curriculum offer working with anchors
+     (docking, and undocking)?
+                                                            □ YES
+                                                            □ NO
+28   Does the curriculum offer working with tugs
+     (docking, undocking and in tethered/escort
+                                                            □ YES
+     mode)?
+                                                            □ NO
+29   Upon completion of a training course, will the
+     BOPC receive a written evaluation of each
+     trainee’s performance covering the following
+     areas?
+        •   Maneuvering
+                                                            □ YES
+                                                            □ NO
+        •   Learning Efficiency
+                                                            □ YES
+                                                            □ NO
+        •   Situational Awareness
+                                                            □ YES
+                                                            □ NO
+        •   Safety Awareness
+                                                            □ YES
+                                                            □ NO
+        •   Qualitative Remarks
+                                                            □ YES
+                                                            □ NO
+                                        TRAVEL REQUIREMENTS
+30   Identify the airport(s) near your facility where air
+     travel from San Francisco could likely terminate.
+31   Provide the ground travel time required from the
+     airport to point of lodging for training.
+
+
+
+
+                                                       6
+
+=== PAGE 7 ===
+                          Question                                                  Response
+32   Provide the total ground travel time required each
+     day between lodging and the training facility
+     (round trip).
+33   Can lodging, meals and transportation costs
+     (to/from airport and to/from lodging to training)
+                                                             □ YES
+     be included with the training fee quote?
+                                                             □ NO. Explain:
+34   Is the facility located outside of the United States?
+     If yes, other than a valid passport, identify any
+                                                             □ YES,
+                                                               NO
+                                                                    Travel Documents Required:
+
+     travel documents you are aware of which are
+                                                             □
+     required by your country for entry of a US citizen
+     (e.g., tourist Visa, etc.).
+                                          TRAINING CAPACITY
+35   Does the facility have available capacity to
+     provide training for up to 18 pilots over two to
+                                                             □ YES
+     three sessions starting in Fall of 2020?
+                                                             □ NO
+36   If yes, what months could the training take place?
+
+37   What is the maximum number of years, up to 5
+     years, the facility is willing to provide a firm
+     quote in a Request for Proposal to provide the
+     requested training?
+38   The BOPC expects to pay for each course
+     participant upon the completion of training and
+                                                             □ YES
+     the issuance of a written evaluation of the pilot’s
+                                                             □ NO. If NO, provide an explanation of how to
+                                                             meet the currency fluctuation over the term of a
+     training performance. Is the facility willing to        multi-year contract.
+     enter into a multi-year contract with the BOPC to
+     be paid in U. S. dollars not adjusted for currency
+     fluctuations during the entire term of a contract?
+
+
+
+
+                                                         7
+
+=== PAGE 8 ===
+                         Question                                                  Response
+39   If awarded a contract for the requested training
+     services, could the facility provide an insurance
+     certificate with the BOPC designated as the
+     additional insured and certificate holder
+     evidencing the following insurances (in U.S.
+     Dollars) with no deductible greater than
+     $1,000.00 for the following types of insurances:
+     • Commercial general liability insurance with a
+       limit not lower than--
+                                                             □ YES
+                                                               NO. If NO, please explain what types and
+        o $1,000,000 per occurrence
+                                                             □
+                                                             amounts of insurance can be provided, and
+        o 2,000,000 aggregate                                deductible amounts.
+
+     • Workers’ compensation and employers’
+                                                             □ YES
+       liability limits of $1,000,000                        □ NO. If NO, please explain what types and
+                                                             amounts of insurance can be provided, and
+                                                             deductible amounts.
+
+     • Automobile Coverage                                   □ YES
+                                                               NO. If NO, please explain what types and
+                                                             □
+                                                             amounts of insurance can be provided, and
+                                                             deductible amounts.
+
+     • Watercraft Liability
+                                                             □ YES
+                                                             □ NO. If NO, please explain what types and
+                                                             amounts of insurance can be provided, and
+                                                             deductible amounts.
+
+40   Would the facility be able to meet the
+     requirements and sign a form containing the
+                                                             □ YES
+     “IRAN CONTRACTING ACT” provisions (see
+                                                             □ NO. If no, explain:
+     ATTACHMENT 3)?
+41   Is the facility a SCRUTINIZED company as
+     defined in the Darfur Contracting Act (see
+                                                             □ YES
+     ATTACHMENT 4)?
+                                                             □ NO.
+
+
+
+
+                                                         8
+
+=== PAGE 9 ===
+ 42    Training Provider’s Intention Regarding a Future Request for Proposal to Contract for Manned
+       Model Shiphandling Training:
+
+               Training Provider DOES NOT intend to submit a proposal to a subsequent Request for Proposal
+        □      for manned model shiphandling training services (please list reasons or concerns in Section 45
+               below).
+               Training Provider IS interested in providing manned model shiphandling training and intends to
+        □      submit a proposal for consideration in response to a subsequent Request for Proposal for training
+               services (please list any concerns or comments in Section 45 below).
+
+               Please send the RFP once issued to:
+
+               Name:
+               Title:
+               Mailing
+               Address:
+               Telephone #:
+               E-mail Address:
+               Fax Number:
+
+ 43    Training Provider Comments: (Please provide any additional comments, issues or concerns about this
+       RFI, or other comments you believe would be helpful to the BOPC in understanding the facility or the
+       preparation of an RFP.)
+
+
+
+
+CERTIFICATION:
+
+I certify that I am an authorized representative of the facility listed above, and that the responses provided are
+true and accurate to the best of my ability.
+
+
+
+
+Signature                                     Printed Name                  Title              Date
+
+
+
+
+                                                          9

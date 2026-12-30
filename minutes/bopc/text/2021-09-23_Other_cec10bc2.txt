@@ -1,0 +1,345 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2021/09/5-3-RSF9-Pier-27.pdf
+TITLE: 5-3 RSF9 Pier 27
+
+=== PAGE 1 ===
+                                                                                                RSF9
+
+NORMANDIE / OTELLO / VOYAGER / CRUISE-MAX
+
+
+
+
+               OBJECTIVE :
+                Docking pier
+
+
+
+
+                               Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 2 ===
+                                                                                            RSF9
+San Francisco : Pier 27
+
+
+
+
+                 Pier 27
+
+
+
+
+                           Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 3 ===
+                                                                                                    RSF9
+
+NORMANDIE container ship and …
+   (ship’s dimensions in meters)
+                        6 000 m2
+                        windage                                                 NORMANDIE
+                                                                                  4 400 TEU
+                                                                                    11,00
+                                   Length o.a
+                                                                                     275
+                                                                                     1,48
+                                   Breadth
+                                                                                    37,10
+                                                                                      0,5
+                                   Loaded draught
+          car carrier and …                                                         12,40
+          cruise ship …                                                              4,67
+                                   Loaded displ.MT
+                                                                                    75 000
+                                                                 F               NO CHANGE
+                                   Ballast draught
+                                                                 A               NO CHANGE
+                                   Ballast displ.MT                              NO CHANGE
+                                                                                     0,66
+                                   Normal S.H.P.
+                                                                                    52 000
+                                                                                     14,0
+                                   Angular rudder rate (Deg/sec)
+                                                                                      2,8
+                                                                               0,050      0,050
+                                   Bow thruster Stern thruster
+                                   S.H.P.       S.H.P.                         3 000          3 000
+
+                                   Chain lenght
+
+                                   Block coefficient                                   0,60
+
+
+                                   Copyright 2017 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 4 ===
+ZONE 7 BIS
+Ech : 1 / 1000ème   VOYAGER / NORMANDIE : Suez Canal S/N to Pier 3.                                                    RSF 9
+
+
+
+
+                                                      Copyright
+                                                      Copyright 2014
+                                                                2014 –– ARTELIA
+                                                                        ARTELIA –– Reproduction
+                                                                                   Reproduction prohibited
+                                                                                                prohibited –– All
+                                                                                                              All rights
+                                                                                                                  rights reserved.
+                                                                                                                         reserved.
+
+=== PAGE 5 ===
+ZONE 15
+Ech : 1 / 300ème   NORMANDIE / OTELLO / VOYAGER / Q-MAX : Pier 27 EBB tide                                                  RSF9
+
+
+
+
+                                                             Copyright 2012– ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 6 ===
+ZONE 15
+Ech : 1 / 300ème   NORMANDIE / OTELLO / VOYAGER / Q-MAX : Pier 27 EBB tide                                                  RSF9
+
+
+
+
+                                                             Copyright 2012– ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 7 ===
+                   NORMANDIE / OTELLO : Pier 27 EBB tide                                                        RSF9
+ZONE 15
+Ech : 1 / 300ème
+
+
+
+
+                                               Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 8 ===
+                   NORMANDIE / OTELLO : Pier 27 EBB tide = current CW                                                   RSF9
+ZONE 15
+Ech : 1 / 300ème
+
+
+
+
+                                                        Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 9 ===
+                                   NORMANDIE : Pier 27 docking stern first                                                         RSF9
+ZONE 15
+Ech : 1 / 300ème
+
+
+
+
+                   Take care ! No current
+                    on the port shoulder
+
+
+
+
+                                                                   Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 10 ===
+                                   NORMANDIE : Pier 27 Emergency docking                                                          RSF9
+ZONE 15
+Ech : 1 / 300ème
+
+
+
+
+                                            Drop two shackles
+                                             starboard side
+
+
+
+
+                   Take care ! No current
+                    on the port shoulder
+
+
+
+
+                                                                  Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 11 ===
+• Diapo suivante CCW
+     • Flood tide
+
+=== PAGE 12 ===
+                   NORMANDIE / OTELLO : Pier 27 FLOOD tide = current CCW                                                RSF9
+ZONE 15
+Ech : 1 / 300ème
+
+
+
+
+                                                        Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 13 ===
+                  Different mode to steer astern                                                                      RSF9
+
+
+
+
+Ergonomies   +            -                 -                       +
+
+
+Wash         -           +                 ++                      --
+
+
+Arm lever    ++          --                 +                       -
+
+
+Rpm          +                +             -                        -
+
+
+Pods    150°stb 150°pt   150°stb 150°pt   30°stb 30°pr          30°pt 30°stb
+
+
+
+
+                                                     Copyright 2010 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 14 ===
+                                                                                                                         RSF9
+
+                                 OTELLO container ship
+                             (ship’s dimensions in meters)
+                                                                                                         OTELLO
+                                                                                                        8 500 TEU
+                                                                                                          13,36
+                                                         Length o.a
+                                                                                                           334
+                                                                                                           1,71
+                                                         Breadth
+                                                                                                          42,80
+                                                                                                           0,58
+                                                         Loaded draught
+                                                                                                          14,50
+                                                                                                           8,64
+                                                         Loaded displ.MT
+      The Otello has variable                                                                            135 000
+      Draught : 10 m to 14.5 m                                                        F
+                                                                                                           0,41
+                                                                                                          10,20
+                                                         Ballast draught
+                                                                                                           0,41
+                                                                                      A
+NB : increasing and decreasing                                                                            10,20
+rpm between half and full                                                                                  0,41
+                                                         Ballast displ.MT
+takes much time …                                                                                         10,20
+                                                                                                           1,19
+                                                         Normal S.H.P.
+                                                                                                          93 000
+           10 000 m2                                                                                       12,5
+                                                         Angular rudder rate (Deg/sec)
+           max windage                                                                                     2,5
+                                                                                                     0,10       0,050
+                                                         Bow thruster       Stern thruster
+                                                         S.H.P.             S.H.P.                  3 500         1 750
+
+                                                                                                            16,5
+                                                         Chain lenght
+                                                                                                           412,5
+                                                         Block coefficient                                  0,67
+
+
+                                                        Copyright 2017 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 15 ===
+                                                                                                RSF9
+
+Cruise-Max LNG carrier
+(ship’s dimensions in meters)
+                                                                                 Q-MAX
+                                                                               266 000 m3
+                                                                                  13,80
+                                 Length o.a
+                                                                                   345
+                                                                                   2,15
+                                 Breadth
+                                                                                  53,80
+                                                                                   0,48
+                                 Loaded draught
+                                                                                  12,00
+                                                                                  11,52
+                                 Loaded displ.MT
+                                                                                180 000
+                                                                                   0,37
+   The Q-Max has twin-screw                                   F
+                                                                                   9,30
+                                 Ballast draught
+   inward turning propellers                                                       0,37
+                                                              A
+   and 9 000 m2 max windage                                                        9,30
+                                                                                   8,45
+                                 Ballast displ.MT
+                                                                                132 000
+                                                                                2 X 0,33
+                                 Normal S.H.P.
+                                                                               2 X 26 000
+                                                                                   13,0
+                                 Angular rudder rate (Deg/sec)
+                                                                                   2,6
+She has twin-screw and                                                       0,10       0,10
+                                 Bow thruster        Stern thruster
+   2 Becker rudders              S.H.P.              S.H.P.                 7 000        7 000
+
+                                                                                   14,70
+                                 Chain lenght
+                                                                                   367,5
+                                 Block coefficient                                  0,79
+
+
+                               Copyright 2017 – ARTELIA – Reproduction prohibited – All rights reserved.
+
+=== PAGE 16 ===
+                                                                                            RSF9
+
+
+VOYAGER podded cruise ship
+(ship’s dimensions in meters)
+                                                                        VOYAGER
+                                                                        5 000 pers
+                                                                           12,44
+                           Length o.a
+                                                                            311
+                                                                           1,54
+                           Breadth
+                                                                           38,60
+                                                                           0,34
+                           Loaded draught
+                                                                           8,60
+                                                                            4,1
+                           Loaded displ.MT
+                                                                          64 000
+                                                                           0,34
+                                                      F
+                               Ballast                                     8,60
+ 2 azimuthing pods             draught                                     0,34
+ 1 fixipod                                            A
+                                                                           8,60
+                                                                            4,1
+                           Ballast displ.MT
+                                                                          64 000
+                                                                           0,47
+              12 000 m2    Normal S.H.P.
+                                                                          37 000
+             max windage   Angular rudder rate                             37,5
+                           (Deg/sec)                                        7,5
+                                                                     0,15          -
+                           Bow thruster Stern thruster
+                           S.H.P.       S.H.P.                      12 000             -
+                                                                              16
+                           Chain lenght
+                                                                             400
+                           Block coefficient                                 0,60
+
+
+
+                           Copyright 2017 – ARTELIA – Reproduction prohibited – All rights reserved.

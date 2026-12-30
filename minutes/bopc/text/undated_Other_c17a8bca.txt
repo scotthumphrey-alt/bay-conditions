@@ -1,0 +1,52 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/simm-25b-website-accessibility-certification-a11y.pdf
+TITLE: This document is also available as a PDF
+
+=== PAGE 1 ===
+                      Website Accessibility Certification
+
+
+Board of Pilot Commissioners (BOPC)
+State Agency or Entity Name
+
+
+
+
+Allen Garfinkle, Allen.Garfinkle@dot.ca.gov
+Contact Name and Email
+
+
+The undersigned certify that, as of
+                                      06/17/2025
+                                                   the website of the
+                                                                                  BOPC
+                                         Date                                               Agency/State Entity Name
+is designed, developed, and maintained to be accessible. This denotes compliance with
+the following:
+
+    •   California Government Code Sections 7405, 11135, and 11546.7
+    •   Web Content Accessibility Guidelines 2.1 published by the Web Accessibility Initiative of
+        the World Wide Web Consortium
+    •   At a minimum Level AA success criteria
+
+
+                                                               Digitally signed by Marcie
+
+Marcie Kahbody                           Marcie Kahbody Kahbody
+                                                        Date: 2025.06.17 11:10:49
+                                                               -07'00'
+                                                                                                 6/17/2025
+Printed Name of CIO                      Signature of CIO                                        Date
+                                                               Digitally signed by Allen
+
+Allen Garfinkle                          Allen Garfinkle       Garfinkle
+                                                               Date: 2025.06.17 12:24:47
+                                                               -07'00'
+                                                                                                 6/17/2025
+Printed Name of Director/Secretary       Signature of Director/Secretary                         Date
+
+
+
+
+California Department of Technology
+Website Accessibility Certification
+SIMM 25B                                                                                                    April 2023

@@ -1,0 +1,385 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/08/25.26-FM12-BOPC-Budget-Analysis.pdf
+TITLE: 12-03 CHP Budget Analysis
+
+=== PAGE 1 ===
+BOARD OF PILOT COMMISSIONERS
+Fund Condition Statement
+Fiscal Year 2025-26
+As of FI$Cal Period 12
+                                                    FUND 0290 CONDITION STATEMENT                                                               FUND 3439 CONDITION STATEMENT
+
+                                                     Board Operations      Trainee Training      Continuing Education    Fund 0290             Pilot Boat Program         Fund 3439
+                                                         2030010             2030019291              2030019292            Total                     2030026                Total
+
+ Beginning Fund Balance 6/30/2025-FM12 Report                  3,279,786             1,589,977                891,861           5,761,624                   14,831,253          14,831,253 Matches 24/25 Year-End Fund Reconciliation
+ Prior Year Expenditure Adjustments                                                                                                                                                      0
+ Prior Year Revenue Adjustments                                                                                                                                                          0
+ Adjusted Beginning Fund Balance-FS                            3,279,786             1,589,977                891,861           5,761,624                   14,831,253          14,831,253
+
+ Actual Revenues to Date                                       2,799,345               478,197                 292,121          3,569,663                     6,722,646          6,722,646
+ Actual Expenditures to Date                                  -1,611,565              -489,121                -129,767         -2,230,453                    -1,830,157         -1,830,157
+ Direct Fund Transfers Out                                                                                                                                                               0
+ Subtotal                                                      1,187,780               -10,923                162,354           1,339,210                     4,892,489          4,892,489
+
+ Ending Fund Balance 4/30/2026                                 4,467,566             1,579,054               1,054,215          7,100,834                   19,723,742          19,723,742
+
+ Pro-Rata                                                       -187,000                     0                       0           -187,000                                                0
+ Future Revenue Projection                                       226,698                44,093                  29,396            300,187                      541,526             541,526
+ Future Expenditure Projection                                         0                     0                       0                  0                            0                   0
+ Actual Encumbrances to Date                                    -512,001              -446,474                -231,800         -1,190,274                            0                   0
+
+ Projected Fund Balance 6/30/2026                              3,995,264             1,176,673                851,810           6,023,747                   20,265,268          20,265,268
+
+
+
+                                                BUDGET AUTHORITY STATEMENT - FUND 0290                                                      BUDGET AUTHORITY STATEMENT - FUND 3439
+
+                                                     Board Operations      Trainee Training      Continuing Education    Fund 0290             Pilot Boat Program         Fund 3439
+                                                         2030010             2030019291              2030019292            Total                     2030026                Total
+
+ Budget Authority                                              4,276,000             1,407,620                417,380           6,101,000                   21,553,899          21,553,899
+
+ Actual Expenditures to Date                                  -1,611,565              -489,121                -129,767         -2,230,453                    -1,830,157         -1,830,157
+ Encumbrances to Date                                           -512,001              -446,474                -231,800         -1,190,274                             0                  0
+ Estimated Future Expenditures                                         0                     0                       0                  0                             0                  0
+ Total Projected Expenditures                                 -2,123,566              -935,594                -361,567         -3,420,727                    -1,830,157         -1,830,157
+
+ Savings/Deficit                                               2,152,434               472,026                 55,813           2,680,273                   19,723,742          19,723,742
+
+=== PAGE 2 ===
+BOARD OF PILOT COMMISSIONERS
+Revenue
+Fiscal Year 2025-26
+As of FI$Cal Period 12
+
+                                                                                                             BOPC Monthly Analysis Revenue
+
+                                                                                                                      FY 2024-25 Revenue
+                                                                                                                       AB - Pilot Trainee
+                                                                                         AA - Operations                (Trainee Trng)       AC - Serving Pilot (Con't                 AD - Pilot Boat      125600-01 Pilot Trainee
+Source: SFBP Wire Transfers                             FY            FM                  4172500001                     4172500003            Educ) 4172500002                         4172500005         Training Application Fee                             Totals
+FM01 @ 5.5% (AA) - Actuals                              24-25         July                          246,146                           47,552                   31,869                              591,708                                                     917,275
+FM02 @ 5.5% (AA) - Actuals                              24-25         Aug                           194,334                           29,450                   20,560                              565,806                                                     810,150
+FM03 @ 5.5% (AA) - Actuals                              24-25         Sept                          189,227                           28,905                   20,410                              541,395                                                     779,936
+FM04 @ 5.5% (AA) - Actuals                              24-25         Oct                           215,838                           25,670                   21,560                              654,063                                                     917,131
+FM05 @ 5.5% (AA) - Actuals                              24-25         Nov                           194,779                           25,400                   21,280                              561,490                                                     802,948
+FM06 @ 5.5% (AA) - Actuals                              24-25         Dec                           213,687                           32,580                   22,610                              607,824                                                     876,701
+FM07 @ 5.75% (AA) - Actuals                             24-25         Jan                           205,256                           38,690                   21,595                              560,351                                                     825,892
+FM08 @ 5.75% (AA) - Actuals                             24-25         Feb                           195,991                           61,180                   23,775                              509,593                                                     790,539
+FM09 @ 5.75% (AA) - Actuals                             24-25         Mar                           167,004                           55,738                   20,902                              462,041                                                     705,684
+FM10 @ 5.75% (AA) - Actuals                             24-25         Apr                           248,630                           89,227                   33,499                              683,145                                                   1,054,501
+FM11 @ 5.75% (AA) - Actuals                             24-25         May                           241,426                           74,382                   30,728                              640,451                                                     986,988
+FM12 @ 5.75% (AA) - Actuals                             24-25         Jun                           189,307                           52,760                   26,685                              471,624                                                     740,375
+Trainee Application Fees Refund                         24-25                                                                                                                                                                                                      -
+Escheat-Unclaimed Check/Warrant                                                                             113                                                                                                                                                    113
+Interest To-Date - Actuals *                            24-25                                          205,718                                                                                      295,347                                                    501,065
+
+Total YTD Revenue/Interest                                                                           2,707,455                        561,535                        295,473                      7,144,837                              -                 10,709,299
+Projected Future Revenue                                                                                                                                                                                                                 -                  1,727,364
+Projected Future Interest                                                                                                                                                                                                                                         -
+
+Total Revenue                                                                                        2,707,455                        561,535                        295,473                      7,144,837                              -                 12,436,663
+
+                                                                                                                      FY 2025-26 Revenue
+                                                                                                                       AB - Pilot Trainee
+                                                                                         AA - Operations                (Trainee Trng)            AC - Serving Pilot (Con't            AD - Pilot Boat           125600-01 Pilot Trainee
+Source: SFBP Wire Transfers                             FY            FM                  4172500001                     4172500003                 Educ) 4172500002                    4172500005              Training Application Fee                         Totals
+
+FM01 @ 6.5% (AA) - Actuals                              25-26         July                             227,840                         50,702                          29,341                       591,472                                                    899,355
+FM02 @ 6.5% (AA) - Actuals                              25-26         Aug                              235,202                         36,740                          27,135                       564,649                                                    863,726
+FM03 @ 6.5% (AA) - Actuals                              25-26         Sept                             217,818                         37,460                          24,615                       540,929                                                    820,823
+FM04 @ 6.5% (AA) - Actuals                              25-26         Oct                              271,012                         52,640                          29,655                       674,000                                                  1,027,306
+FM05 @ 6.5% (AA) - Actuals                              25-26         Nov                              195,413                         39,680                          22,320                       455,257                                                    712,670
+FM06 @ 6.5% (AA) - Actuals                              25-26         Dec                              219,707                         43,840                          24,660                       514,314                                                    802,521
+FM07 @ 6.5% (AA) - Actuals                              25-26         Jan                              224,580                         46,000                          25,875                       543,035                                                    839,490
+FM08 @ 6.5% (AA) - Actuals                              25-26         Feb                              213,033                         41,520                          23,355                       509,170                                                    787,078
+FM09 @ 6.5% (AA) - Actuals                              25-26         Mar                              231,154                         44,640                          26,190                       543,591                                                    845,576
+FM10 @ 6.5% (AA) - Actuals                              25-26         Apr                              206,302                         33,015                          24,155                       506,709                                                    770,181
+FM11 @ 6.5% (AA) - Actuals                              25-26         May                              265,724                         51,960                          34,820                       611,339                                                    963,843
+FM12 @ 6.5% (AA) - Actuals/Projected                    25-26         Jun                              226,698                         44,093                          29,396                       541,526                                                    841,713
+Trainee Application Fees Refund                         25-26                                                                                                                                                                                                      -
+Escheat-Unclaimed Check/Warrant                                                                             514                                                                                                                                                    514
+Interest To-Date - Actuals *                            25-26                                          291,046                                                                                      668,181                                                    959,227
+
+Total YTD Revenue/Interest                                                                           2,799,345                        478,197                        292,121                      6,722,646                              -                   9,328,466
+Projected Future Revenue                                                                               226,698                         44,093                         29,396                        541,526                              -                     841,713
+Projected Future Interest                                                                                                                 -                              -                              -                                -                      87,202
+
+Total Revenue                                                                                        3,026,043                        522,291                        321,516                      7,264,172                              -                 10,257,381
+Notes:
+* SMIF interest prorated between Operations/Support and the Pilot Boat Program based upon net total resources after expenditures.
+AA - Board Operations Surcharge is a percentage of Pilotage fees charged, and does not include temporary transit fees. Pilotage fees are determined by the depth and weight of the vessel and driven by the # of ships coming in/out. Board Operations Surcharge rate was
+AB - Trainee Training Surcharge is based on the # of ship moves and the number of trainees in training. The surcharge rate was changed from $20/trainee/move to $15/trainee/move effective 10/1/2023.
+AC - Continued Education Surcharge is a fixed fee per ship move that uses pilot service. Pilot Continuing Education Surcharge was changed to from $60/move to $50/move effective 10/1/2023.
+AD - Pilot Boat Surcharge is based upon the gross registered tons of a vessel. The Pilot Boat Surcharge was changed from$0.0225 per gross registered ton to $.0200 per gross registered ton effective 10/1/2023.
+
+=== PAGE 3 ===
+BOARD OF PILOT COMMISSIONERS
+Contracts                                                       Numbers come from the Encumbrance tab
+Fiscal Year 2025-26                                                                                                                                                                         The encumbrance amount won't match the summary tab because there are non-contract POs.
+As of FI$Cal Period 12                                                                                                                                                                         Should all POs be reflected here, not just contracts?
+
+                                                                                                                                                                                            Sum of
+Probram                        Category                PO No.   Supplier Name                       Line Item Description                                                                   Encumbered Sum of Expensed Amount Encumbrance Balance
+                                                                                                                                                                                            Amount
+Pilot Continuing Ed            21. Consulting          144      ARTELIA                             Manned Model Traning                                                                        224,000                  80,000            144,000
+Pilot Continuing Ed            21. Consulting          152      SAN FRANCISCO BAR PILOTS            Travel_19292                                                                                   3,224                  1,060              2,164
+Pilot Continuing Ed            21. Consulting          155      CSU MARITIME ACADEMY                Training Services                                                                            93,500                  42,750             50,750
+Pilot Continuing Ed            21. Consulting Total                                                                                                                                             320,724                123,810             196,914
+Pilot Continuing Ed            17. Travel Out          152      SAN FRANCISCO BAR PILOTS            Transportation_19292                                                                         40,843                   5,957             34,886
+Pilot Continuing Ed            17. Travel Out Total                                                                                                                                              40,843                   5,957             34,886
+Pilot Continuing Ed Total                                                                                                                                                                       361,567                 129,767            231,800
+Support                        21. Consulting          145      STATE CONTROLLER                    Expedited Warrant Release Services                                                               167                    167                  0
+Support                        21. Consulting          148      STATE CONTROLLER                    Audit Services                                                                               88,161                       0             88,161
+Support                        21. Consulting          149      DEPT OF THE CA HIGHWAY PATROL       Misc.. Services                                                                             157,550                  52,517            105,033
+Support                        21. Consulting          152      SAN FRANCISCO BAR PILOTS            Surcharges_0010                                                                                8,636                  2,650              5,986
+Support                        21. Consulting          156      REGENTS OF THE UNIV OF CA SF        Medical Fitness Assessments                                                                 165,656                  18,460            147,196
+Support                        21. Consulting          157      SAN JOSE STATE UNIVERSITY           Fatigue Studies                                                                              78,803                       0             78,803
+Support                        21. Consulting          158      SAN FRANCISCO BAR PILOTS            Facility Rental Service                                                                        3,500                  3,476                 24
+Support                        21. Consulting          163      MARINE GROUP GLOBAL SERVICES        Maritime Investigation Services                                                                2,000                      0              2,000
+Support                        21. Consulting Total                                                                                                                                             504,473                  77,270            427,203
+Support                        14. Postage             143      FEDERAL EXPRESS CORPORATION         Delivery Services                                                                                450                    233                217
+Support                        14. Postage Total                                                                                                                                                     450                    233                217
+Support                        19. Facilities          142      GC EM CUBE LLC                      LEASE 6256-001 BOARD OF PILOT COMMISSIONERS 600 DAVIS STREET, SAN FRANCISCO, CA 94111       291,131                 275,246             15,886
+Support                        19. Facilities Total                                                                                                                                             291,131                275,246              15,886
+Support                        23. Info Tech           146      CALIFORNIA DEPT OF TRANS            IT Support Services                                                                          41,257                  26,745             14,512
+Support                        23. Info Tech           147      CALIFORNIA DEPT OF TRANS            IT Support Services                                                                          54,419                     435             53,984
+Support                        23. Info Tech Total                                                                                                                                               95,676                  27,181             68,495
+Support                        11. General Exp         160      RASIX COMPUTER CENTER               HP 213X (W2133X) Original Laser Toner Cartridge - Magenta - 1 Each                               273                    273                  0
+Support                        11. General Exp         160      RASIX COMPUTER CENTER               HP 213X (W2131X) Original Laser Toner Cartridge - Cyan - 1 Each                                  273                    273                  0
+Support                        11. General Exp         160      RASIX COMPUTER CENTER               HP 213X (W2130X) Original Laser Toner Cartridge - Black - 1 Each                                 413                    413                  0
+Support                        11. General Exp         160      RASIX COMPUTER CENTER               HP 213X (W2132X) Original Laser Toner Cartridge - Yellow - 1 Each                                273                    273                  0
+Support                        11. General Exp Total                                                                                                                                              1,232                   1,232                  0
+Support Total                                                                                                                                                                                   892,962                 381,161            511,801
+Trainee Training               21. Consulting          144      ARTELIA                             Trainee Training                                                                             32,000                  16,000             16,000
+Trainee Training               21. Consulting          152      SAN FRANCISCO BAR PILOTS            Meal Servie_19291                                                                            77,441                  11,145             66,296
+Trainee Training               21. Consulting          152      SAN FRANCISCO BAR PILOTS            Dispatch_Servis_19291                                                                        52,660                   7,575             45,085
+Trainee Training               21. Consulting          152      SAN FRANCISCO BAR PILOTS            Admin Support_19291                                                                            2,763                    424              2,339
+Trainee Training               21. Consulting          152      SAN FRANCISCO BAR PILOTS            Internet_19291                                                                                    87                     80                  7
+Trainee Training               21. Consulting          152      SAN FRANCISCO BAR PILOTS            Trainee Training _19291                                                                          461                    212                249
+Trainee Training               21. Consulting          156      REGENTS OF THE UNIV OF CA SF        Medical Fitness Assessments                                                                  27,568                   3,216             24,352
+Trainee Training               21. Consulting          159      AMERICAN MARITIME SAFETY INC        Drug Testing Services                                                                          3,413                      0              3,413
+Trainee Training               21. Consulting          161      DAINIS AND COMPANY INC.             Pilot Trainee Training Program                                                              283,410                  41,605            241,805
+Trainee Training               21. Consulting          162      CSU MARITIME ACADEMY                Pilot Trainee Training Program                                                               44,650                       0             44,650
+Trainee Training               21. Consulting Total                                                                                                                                             524,453                  80,257            444,196
+Trainee Training               17. Travel Out          152      SAN FRANCISCO BAR PILOTS            Transportation Trainee Training                                                                3,476                  1,191              2,285
+Trainee Training               17. Travel Out Total                                                                                                                                               3,476                   1,191              2,285
+Trainee Training Total                                                                                                                                                                          527,929                  81,449            446,480
+Grand Total                                                                                                                                                                                   1,782,458                592,377           1,190,081
+
+=== PAGE 4 ===
+BOARD OF PILOT COMMISSIONERS
+Trainee Stipends
+Fiscal Year 2025-26
+As of FI$Cal Period 12
+
+Trainee Stipends: Multi 3-Year Agreements
+$8,500 per month per trainee
+
+
+
+FY 2024-25                                                                               Actuals             Actuals             Actuals            Actuals             Actuals            Actuals             Actuals             Actuals             Actuals            Actuals             Actuals                  Actuals               Update formulas monthly
+                                                                     New/Remaining                                                                                                                                                                                                                                                                                           Remaining Funds
+   #         Trainee Name and Start Date    Exp. / Graduation Date                             Jul                 Aug                Sept                Oct                Nov                 Dec                 Jan                 Feb                Mar                 Apr                     May                  Jun          YTD Totals      Projected Totals
+                                                                     Contract Amount                                                                                                                                                                                                                                                                                          for FY 2024-25
+        1 Gallo - 8/22/23                  Exp. 8/21/2026                      205,420               8,000               8,000              8,000               8,000              8,000               8,000               8,000               8,000              8,000               8,000                  8,000              8,000           96,000                                 109,420
+        2 Barron - 8/22/23                 Exp. 8/21/2026                      205,420               8,000               8,000              8,000               8,000              8,000               8,000               8,000               8,000              8,000               8,000                  3,871         Graduated            83,871                                     -
+        3 Johnson - 01/09/2024             Exp. 01/08/2027                     242,065               8,000               8,000              8,000               8,000              8,000               8,000               8,000               8,000              8,000               8,000                  8,000              8,000           96,000                                 146,065
+        4 Johnston - 05/08/2024            Exp. 05/07/2027                     273,806               8,000               8,000              8,000               8,000              8,000               8,000               8,000               8,000              8,000               8,000                  8,000         Suspended            88,000                                 185,806
+        5 Ajax - 05/08/2024                Exp. 05/07/2027                     273,806               8,000               8,000              1,067   Resigned                         -                   -                   -                   -                  -                   -                      -                  -             17,067                                     -
+        6 Thinger -10/29/2024              Exp. 10/28/2027                     288,000                 -                   -                  -                  774               8,000               8,000               8,000               8,000              8,000               8,000                  8,000              8,000           64,774                                 223,226
+        7 Ahrens - 12/04/2024              Exp. 12/3/2027                      288,000                 -                   -                  -                  -                   -                 7,226               8,000               8,000              4,533               4,267               Resigned                -             32,026                                     -
+        8                                                                                                                                                                                                                                                                                                                                          -                                       -
+        9                                                                                                                                                                                                                                                                                                                                          -                                       -
+       10                                                                                                                                                                                                                                                                                                                                          -                                       -
+       11                                                                                                                                                                                                                                                                                                                                          -                                       -
+       12                                                                                                                                                                                                                                                                                                                                          -                                       -
+                                           TOTAL                            1,776,516              40,000              40,000              33,067             32,774              40,000             47,226              48,000              48,000              44,533             44,267                    35,871             24,000        477,737                 -               664,516
+
+=== PAGE 5 ===
+BOARD OF PILOT COMMISSIONERS                                                 The Pilot Boat Program has a continous appropriation therefore, previous ENY balances carry over to the next FY until spent.
+Pilot Boat Program - 3439 - 501 - 2030026                                    Currently expenditures reflected in 0290.
+As of FI$Cal Period 12                                                       0290 is by ENY
+                                                                             3439 is by FY
+Appropriation Per FCS                           21,553,899
+Year-end Projected Total                         1,830,157
+Remaining Balance                               19,723,742
+
+
+                                                                                                                             25/26 Actuals                                                                                                                             Projected
+                                                                                                                                                                                                                                                              Balance         Projected
+                                                                                                                                                                                                                          YTD          YTD                   (Proj Budget - Expenditures
+Fund                       Category                          Fiscal Year        July          August    September   October       November December       January     February     March         April      May       Expenditures Encumbrance   YTD Total      YTD)
+  0290                       25. Equipment                            2022                                                                                                                                                                           0
+  0290                       25. Equipment                            2023                                                                                                                                                                           0
+  0290                       25. Equipment                            2024                                                                                                                                                                           0
+  3439                       25. Equipment                            2024                                                                                                                                                                           0
+  3439                       25. Equipment                            2025                    141,932      70,966        70,966     70,966     70,966    1,049,531      70,966       70,966                 141,932     1,830,157                1,830,157             (0)    1,830,157
+  3439                       27. Other Items of Expense               2025                                978,565                                         (978,565)                                                             0                    0                  0
+
+=== PAGE 6 ===
+BOARD OF PILOT COMMISSIONERS                                                                                    0290 is by ENY
+Training                                                                FY 25/26 - Appropria     1,425,000 3439 is by FY
+Fiscal Year 2025-26                                                     Year-end Projected T     1,316,400
+As of FI$Cal Period 12                                                  Remaining Balance         108,600                                                                                                                                                                                                             Balance now reflected in Difference since funding can no longer be encumbred against.
+
+Trainee Training Expenditures - Current Year 2025-26
+                               FY 24/25                                                                                                                                    FY 25/26 Actuals
+                                                                                                                                                                                                                                                                                                                         Balance          Projected                                 Reason for
+                               Past Year                                                                                                                                                                                                                                     YTD                                       (Proj Budget -   Expenditures   Year-end                     Change in
+Category                     Expenditures Category                             July            August               September       October         November         December           January         February         March           April           May             Expenditures YTD Encumbrance   YTD Total           YTD)                       Balance     Difference       Projection
+08. Workers Comp                     1,266 08. Workers Comp                                             1,296                619              619              619              619               367              619            619              619            619          7,234                         7,234                  0         5,400        7,234        (1,834) To align with last years expenditures.
+11. General Exp                          0 11. General Exp                                                                                                                                                                                       7,500          2,500         10,000                        10,000                  0         7,500       10,000        (2,500)
+17. Travel Out                           0 17. Travel Out                                                                                 1,191                                                                                                                                1,191            2,285       10,000                  0         3,500       10,000        (6,500) To align with last years expenditures.
+20. Attorney General (DOJ)               0 20. Attorney General (DOJ)                                                                                    19,095              399                               3,021             1,817                          4,716         31,898                         3,476                  0        23,000        3,476       19,524 To align with encumbrances
+21. Consulting                     144,657 21. Consulting                                                                                16,000                           19,436               3,216                                                           41,605         80,257          444,189       31,898                  0       480,000       31,898      448,103
+26. Other (Stipend)                489,471 26. Other (Stipend)                        25,500        29,065                 34,000        34,000          34,000           34,000              34,000          33,393         25,500          25,500            25,500        358,541                       524,446                  0       400,000      524,446     (124,446) To clear negative
+YTD Expenditures                   635,394 YTD Expenditures                           25,500        30,360                 34,619        51,810          53,714           54,454              37,583          37,033         27,936          33,619            74,940        489,121          446,474      587,054                  0       919,400      738,841      332,346
+
+Pilot Cont Ed Expenditures - Current Year 2025-26
+                               FY 24/25          FY 25/26 Actuals
+                                                                                                                                                                                                                                                                                                                         Balance          Projected
+                               Past Year                                                                                                                                                                                                                                     YTD                                       (Proj Budget -   Expenditures   Year-end
+Category                     Expenditures Category                             July            August               September       October         November         December           January         February         March           April           May             Expenditures YTD Encumbrance   YTD Total           YTD)                       Balance     Difference
+17. Travel Out                      40,800 17. Travel Out                                                                                 5,957                                                                                                                                5,957           34,886       40,843                  0        42,000       40,843        1,157
+18. Training                             0 18. Training                                                                                                                                                                                                                                                           0                 0             0            0            0
+21. Consulting                     352,796 21. Consulting                                                                                80,000                           43,810                                                                                             123,810          196,914      320,724                  0       355,000      320,724       34,276
+27. Other Items of Expense               0 27. Other Items of Expense                                                                                                                                                               0            1,368         (1,368)             0                              0                 0             0            0            0
+47. Travel In-State                      0 47. Travel In-State                                                                                                                                                                                                                                                    0                 0             0            0            0
+YTD Expenditures                   393,596 YTD Expenditures                                                                              85,957                           43,810                                                    0            1,368         (1,368)       129,767          231,800      361,567                  0       397,000      361,567       35,433
+
+=== PAGE 7 ===
+BOARD OF PILOT COMMISSIONERS                    *Includes Employee Assistance charges.                     0290 is by ENY
+Support                                                               FY 25/26 - Appro     4,276,000 3439 is by FY
+Fiscal Year 2025-26                                                   Year-end Project     2,312,888
+As of FI$Cal Period 12                                                Remaining Balan      1,963,112
+                                                                                                                                                                                                                                                                                                                Balance now reflected in Difference since funding can no longer be encumbred against.
+Data comes from Summary Data tab.
+
+Support
+                                FY 24/25                                                                                                                                    FY 25/26 Actuals                                                                                                                                 Projected
+                                                                                                                                                                                                                                                                                                                                                                                         Reason for Change in Projection;
+                                 Past Year                                                                                                                                                                                                                                 YTD          YTD                         Balance             Projected      Year-end                              shifted from other line
+Category                       Expenditures     Category                   01 -July      02 - August 03 - September         04 - October    05 - November 06 - December     07 - January     08 - February   09 - March     10 - April     11 - May      12 -June      Expenditures Encumbrance   YTD Total     (Proj Budget - YTD)   Expenditures      Balance         Difference              items/Comments
+01. Salaries                           606,494 01. Salaries                    50,216          52,232        51,614               51,614           51,614        51,614            51,614           51,614         51,614        51,921         51,921        52,333       619,920                   619,920                     0          606,494        619,920            (13,426)
+02. Board Fee                           27,575 02. Board Fee                    1,200           3,227         5,246                 1,800           2,896          3,444            3,334            3,855          4,676         4,293          2,951         3,772        40,694                    40,694                     0           48,557         40,694              7,863
+05. OASDI                               35,246 05. OASDI                        2,944           3,155         3,229                 3,155           2,422          3,126            3,142            3,142          3,142         3,161          3,161         3,186        36,964                    36,964                     0           38,772         36,964              1,808
+06. Hlth/Dtal/Vsion                     32,747 06. Hlth/Dtal/Vsion              2,800           2,800         2,800                 2,800           2,800          2,989            2,989            2,989          2,989         2,989          2,989         2,989        34,922                    34,922                     0           33,761         34,922             (1,161)
+07. Retirement                         176,328 07. Retirement                  17,187          16,185        16,538               16,161           16,161        16,161            16,161           16,161         16,161        16,257         16,257        16,386       195,773                   195,773                     0          188,398        195,773             (7,375)
+08. Workers Comp                         1,651 08. Workers Comp                                   730                                 390                                            (931)                                          390             14                         593                       593                     0             1,637           593              1,044
+09. Medicare                             8,686 09. Medicare                       706             785           805                   755             771            776              774             782            794            793            773          791          9,306                     9,306                     0           11,044          9,306              1,738
+10. Other Benefits*                     42,145 10. Other Benefits               3,604           3,612         3,612                 3,644           3,612          3,854            3,886           3,854          3,854          3,886          3,854        3,854         45,129                    45,129                     0           54,227         45,129              9,098
+11. General Exp                          1,648 11. General Exp                                    264                                   9           1,848                           1,232             359                                                     1,466          5,178            0        5,178                     0             4,000         5,178             (1,178)
+12. Printing                             1,989 12. Printing                                                                                                                                                                                                     139            139                       139                     0             4,000           139              3,861
+13. Communications                       3,901 13. Communications                                398                  523            402             387            357              362              354            370            372           372           351          4,248                     4,248                     0             5,000         4,248                752
+14. Postage                                 458 14. Postage                                       19                   16             22              80                              21                             251             10            10            59            488          217          705                     0               750           705                 45
+15. Insurance                                 0 15. Insurance                                                                                                                                                                                                                                               0                    0                 0             0                  0
+17. Travel Out                                0 17. Travel Out                                                                                                                                                                      221                                       221                        221                     0             1,000           221                779
+18. Training                                710 18. Training                                                                                                                                                                                                                                                0                    0             1,000             0              1,000
+19. Facilities                         302,851 19. Facilities                  24,619         24,619               24,619         24,619          27,522          26,555          26,355           26,355         26,355        26,355         26,355        27,572       311,899       15,886       327,785                     0          330,000        327,785              2,215
+20. Attorney General (DOJ)              71,676 20. Attorney General (DOJ)                     10,649                              25,556          (5,826)         10,766           7,182            7,264          3,933                       13,968         7,638        81,129                     81,129                     0           90,000         81,129              8,872
+21. Consulting                         423,982 21. Consulting                                  6,235                8,454         25,358          28,383           1,212          18,460              703            273            403        (1,640)          366        88,206      427,403       515,609                     0          520,000        515,609              4,391
+22. Data Ctrs                                 0 22. Data Ctrs                                                                                                                                                                                                                                               0                    0                 0             0                  0
+23. Info Tech                          190,476 23. Info Tech                                   4,233                7,910         10,104          22,749           6,162           9,536           19,138        202,405      (178,881)        16,926         4,190       124,474       68,495       192,968                     0          345,000        192,968           152,032
+25. Equipment                            6,248 25. Equipment                                                                                                                                                                                                                                                0                    0             6,248             0              6,248
+27. Other Items of Expense                 -410 27. Other Items of Expense                             0           18,773        (18,773)              0               0               0                0              0          8,121        (8,121)            0              0                          0                    0           11,000              0             11,000
+46. Insurance                                 0 46. Insurance                                                                                                      5,045                                                                                                     5,045                     5,045                     0             6,000         5,045                955
+47. Travel In-State                      4,410 47. Travel In-State                               615                 268             486             316             381             104              565          1,449          2,171           104           781          7,239                     7,239                     0             6,000         7,239             (1,239)
+YTD Expenditures                     1,938,810 YTD Expenditures              103,277         129,759             144,409         148,101         155,734         132,439         144,220          137,134        318,264        (57,539)      129,894       125,873      1,611,565     512,001     2,123,566                     0        2,312,888      2,123,566           189,322
+
+This chart shows the ITMP portion of #23. Info Tech above.
+
+
+                                                                                                                                                                                                                                                                                                                                                                                         Reason for Change in Projection;
+                                 Past Year                                                                                                                                                                                                                               YTD          YTD                           Balance             Projected      Year-end                              shifted from other line
+Category                       Expenditures     Category                  01 -July       02 - August       03 - September   04 - October    05 - November 06 - December     07 - January     08 - February   09 - March     10 - April     11 - May      12 -June    Expenditures Encumbrance     YTD Total     (Proj Budget - YTD)   Expenditures      Balance         Difference              items/Comments
+02. Board Fee                                 0 02. Board Fee                                                                                       1,096          1,644            1,534            2,055          2,876         2,493          1,151         1,972      14,821                      14,821             (14,821)                                                    0
+09. Medicare                                  0 09. Medicare                                                                                           16             24               22               30             42             36            17            29         215                         215                (215)                                                    0
+21. Consulting                                0 21. Consulting                                                                                     24,907        (24,907)                                             273                                                    273                         273                (273)                                                    0
+23. Info Tech                                 0 23. Info Tech                                                                                      19,617          9,140                           12,848         196,523     (181,911)         3,120                     59,337                         273              38,500             38,772         38,772                   0
+YTD Expenditures                              0 YTD Expenditures                                                                                   45,635        (14,099)          1,556           14,933         199,714     (179,382)         4,287          2,001      74,645                      15,581              23,191             38,772         38,772                   0
+
+=== PAGE 8 ===
+BOARD OF PILOT COMMISSIONERS                            0290 is by ENY
+Summary                                                 3439 is by FY
+Fiscal Year 2025-26
+As of FI$Cal Period 12
+
+                                                           Comparison of Budget Authority with Forecasted Expenditures
+Support - Fund 0290 - 2030010
+                                     FY 24/25                                     FY 25/26
+
+                                                                                                                                 Projected
+                                                                                                                   Projected                  Projected Adjusted   Projected
+Category                        Actual Expenditures     YTD Expenditures YTD Encumbrance           YTD Totals                   Expenditure
+                                                                                                                 Expenditures                 Expenditure Totals    Balance
+                                                                                                                                Adjustments
+01. Salaries                                 606,494                    619,920                        619,920        606,494                           606,494       (13,426)
+02. Board Fee                                 27,575                     40,694                         40,694         48,557                            48,557         7,863
+05. OASDI                                     35,246                     36,964                         36,964         38,772                            38,772         1,808
+06. Hlth/Dtal/Vsion                           32,747                     34,922                         34,922         33,761                            33,761        (1,161)
+07. Retirement                               176,328                    195,773                        195,773        188,398                           188,398        (7,375)
+08. Workers Comp                               1,651                        593                            593          1,637                             1,637         1,044
+09. Medicare                                   8,686                      9,306                          9,306         11,044                            11,044         1,738
+10. Other Benefits                            42,145                     45,129                         45,129         54,227                            54,227         9,098
+11. General Exp                                1,648                      5,178               0          5,178          4,000                             4,000        (1,178)
+12. Printing                                   1,989                        139                            139          4,000                             4,000         3,861
+13. Communications                             3,901                      4,248                          4,248          5,000                             5,000           752
+14. Postage                                      458                        488              217           705            750                               750            45
+15. Insurance                                       -                                                        -          1,000                             1,000         1,000
+17. Travel Out                                      -                      221                             221          1,000                             1,000           779
+18. Training                                     710                                                         -        330,000                           330,000       330,000
+19. Facilities                               302,851                    311,899          15,886        327,785         90,000                            90,000      (237,785)
+20. Attorney General (DOJ)                    71,676                     81,129                         81,129        520,000                           520,000       438,872
+21. Consulting                               423,982                     88,206         427,403        515,609              -                                 -      (515,609)
+22. Data Ctrs                                       -                                                        -        345,000                           345,000       345,000
+23. Info Tech                                190,476                    124,474          68,495        192,968          6,248                             6,248      (186,720)
+25. Equipment                                  6,248                                                         -         11,000                            11,000        11,000
+27. Other Items of Expense                      (410)                     0                                  -          6,000                             6,000         6,000
+46. Insurance                                       -                 5,045                              5,045      2,312,888                         2,312,888     2,307,843
+47. Travel In-State                             4,410                 7,239                              7,239              -                                 -        (7,239)
+ Support Total                             1,938,810              1,611,565             512,001      2,123,566      4,619,775                         4,619,775     2,496,210
+
+=== PAGE 9 ===
+Trainee Training - Fund 0290 - 2030019 - 291
+                                       FY 24/25                             FY 25/26
+
+                                                                                                                             Projected
+                                                                                                               Projected                  Projected Adjusted   Projected
+Category                            Expenditures         YTD Expenditures YTD Encumbrance      YTD Totals                   Expenditure
+                                                                                                             Expenditures                 Expenditure Totals    Balance
+                                                                                                                            Adjustments
+08. Workers Comp                                 1,266            7,234                             7,234          5,400                              5,400        (1,834)
+11. General Exp                                      -           10,000                            10,000          7,500                              7,500        (2,500)
+17. Travel Out                                       -            1,191                2,285        3,476          3,500                              3,500            24
+20. Attorney General (DOJ)                           -           31,898                            31,898         23,000                             23,000        (8,898)
+21. Consulting                                 144,657           80,257           444,189         524,446        480,000                            480,000       (44,446)
+26. Other (Stipend)                            489,471          358,541                           358,541        400,000                            400,000        41,459
+Trainee Training Total                         635,394          489,121           446,474         935,594        919,400                            919,400       (16,194)
+
+Pilot Cont Ed - Fund 0290 - 2030019 - 292
+                                        FY 24/25                            FY 25/26
+
+                                                                                                                             Projected
+                                                                                                               Projected                  Projected Adjusted   Projected
+Category                            Expenditures         YTD Expenditures YTD Encumbrance      YTD Totals                   Expenditure
+                                                                                                             Expenditures                 Expenditure Totals    Balance
+                                                                                                                            Adjustments
+17. Travel Out                                  40,800             5,957           34,886          40,843         42,000                             42,000         1,157
+18. Training                                         -                                                  -              -                                  -             -
+21. Consulting                                 352,796          123,810           196,914         320,724        355,000                            355,000        34,276
+27. Other Items of Expense                                            0                                 -              -                                  -             -
+47. Travel In-State
+Trainee Training Total                         393,596          129,767           231,800         361,567        397,000                            397,000        35,433
+
+Pilot Boats - Fund 3439 - 2030026
+                                       FY 24/25                             FY 25/26
+
+                                                                                                                             Projected
+                                                                                                               Projected                  Projected Adjusted   Projected
+Category                            Expenditures         YTD Expenditures YTD Encumbrance      YTD Totals                   Expenditure
+                                                                                                             Expenditures                 Expenditure Totals    Balance
+                                                                                                                            Adjustments
+25. Equipment                                        -         1,830,157                         1,830,157      1,830,157                         1,830,157            (0)
+27. Other Items of Expense                           -                 0                                 -              -                                 -
+Trainee Training Total                               -         1,830,157                         1,830,157      1,830,157                         1,830,157            (0)

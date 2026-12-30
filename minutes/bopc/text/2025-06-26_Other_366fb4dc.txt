@@ -1,0 +1,71 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/08C-03-2025-06-26-Johnston-Oct-Nov-Log-Comparison.pdf
+TITLE: 20-08 Johnston Oct-Nov Log Comparison (as presented at June 26, 2025, Board meeting)
+
+=== PAGE 1 ===
+     JOHNSTON SUBMITTED WORK LOG 10/10/24-11/27/24                             JOHNSTON CORRECTED WORK LOG 10/10/24-11/27/24
+
+   DATE       CODE          TRIP       TRIP        TRIP                   DATE         CODE        TRIP       TRIP       TRIP
+  10-Oct                    180                                          10-Oct         D/O
+  11-Oct                    181                                          11-Oct                     180        181
+  12-Oct                    182                                          12-Oct         D/O
+  13-Oct                    183                                          13-Oct                     182        183
+  14-Oct       D/O                                                       14-Oct         D/O
+  15-Oct                    184                                          15-Oct                     184
+  16-Oct        E                                                        16-Oct          E
+  17-Oct        F                                                        17-Oct          F
+  18-Oct        F                                                        18-Oct          F
+  19-Oct        F                                                        19-Oct          F
+  20-Oct        F                                                        20-Oct          F
+  21-Oct                    185                                          21-Oct         D/O
+  22-Oct                    186                                          22-Oct                     185        186
+  23-Oct                    187                                          23-Oct                     187
+  24-Oct        S                                                        24-Oct          S
+  25-Oct                    188                                          25-Oct                     188
+  26-Oct        S                                                        26-Oct          S
+  27-Oct        S                                                        27-Oct          S
+  28-Oct        T                                                        28-Oct          T
+  29-Oct        I                                                        29-Oct          I
+  30-Oct        I                                                        30-Oct          I
+  31-Oct        I                                                        31-Oct          I
+  1-Nov                     189        190                                1-Nov                     189        190        191
+  2-Nov                     191                                           2-Nov         D/O
+  3-Nov                     192                                           3-Nov                     192        193
+  4-Nov                     193                                           4-Nov         D/O
+  5-Nov         S                                                         5-Nov          S
+  6-Nov         F                                                         6-Nov          F
+  7-Nov         F                                                         7-Nov          F
+  8-Nov         F                                                         8-Nov          F
+  9-Nov         F                                                         9-Nov          F
+  10-Nov        F                                                        10-Nov          F
+  11-Nov        S                                                        11-Nov          S
+  12-Nov        S                                                        12-Nov          S
+  13-Nov        T                                                        13-Nov          T
+  14-Nov        I                                                        14-Nov          I
+  15-Nov        I                                                        15-Nov          I
+  16-Nov        I                                                        16-Nov          I
+  17-Nov        I                                                        17-Nov          I
+  18-Nov        I                                                        18-Nov          I
+  19-Nov        I                                                        19-Nov          I
+  20-Nov        T                                                        20-Nov          T
+  21-Nov        I                                                        21-Nov          I
+  22-Nov        I                                                        22-Nov          I
+  23-Nov        I                                                        23-Nov          I
+  24-Nov        I                                                        24-Nov          I
+  25-Nov        I                                                        25-Nov          I
+  26-Nov        T                                                        26-Nov          T
+  27-Nov        I                                                        27-Nov          I
+
+
+
+                    SUBMITTED BREAKDOWN                                                    CORRECTED BREAKDOWN
+                       10/10/24-10/27/24                                                      10/10/24-10/27/24
+   EVAL:         1                                                        EVAL:           1
+ TESTING:        4                                                      TESTING:          4
+  FAMILY:        9                                                       FAMILY:          9
+  STUDY:         6                                                       STUDY:           6
+    ILL:        15                                                         ILL:          15
+   D/O:          1                                                        D/O:            6
+  WORK:         13                                                       WORK:            8
+  TOTAL:        49                                                       TOTAL:          49
+
+NOTE: 5 FALSE ENTRIES RECORDED IN THE FIRST 26 DAYS OF THE RECORDING PERIOD.

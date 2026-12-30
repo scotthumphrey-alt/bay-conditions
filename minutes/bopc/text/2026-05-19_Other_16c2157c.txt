@@ -1,0 +1,979 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/05/FINAL_Finance-Committee-05-19-2026-Meeting-Documents.pdf
+TITLE: Slides
+
+=== PAGE 1 ===
+                                                       STATE OF CALIFORNIA
+
+
+
+
+Board of Pilot Commissioners
+for the Bays of San Francisco, San Pablo, and Suisun
+
+
+
+
+Finance Committee
+May 19, 2026, at 9:30 a.m.
+
+=== PAGE 2 ===
+Board of Pilot Commissioners
+
+MEETING AGENDA — OPEN MEETING
+1.   Call to Order and Roll Call. (Chair Rodriguez)                                  B)   Review Trainee Training Surcharge rate (currently at
+                                                                                          $25/trainee/move, effective April 1, 2026), and the revenues,
+2.   Public comments on matters on the agenda or not on the agenda.                       expenditures, and reserve balance. Possible recommendation
+3.   Review and approval of Finance Committee meeting minutes.                            to the Board to adjust the Trainee Training Surcharge rate,
+     (Chair Rodriguez)                                                                    if warranted.
+
+     Possible Committee action to approve the minutes from the                       C)   Review Pilot Continuing Education Surcharge rate (currently at
+     Finance Committee meeting held on February 10, 2026.                                 $50/move, effective April 1, 2026), and the revenues,
+                                                                                          expenditures, and reserve balance. Possible recommendation
+4.   Update on status of shipping activity and discussion of shipping trends              to the Board to adjust the Pilot Continuing Education
+     and possible impacts for the remainder of the Fiscal Year (FY)/calendar              Surcharge rate, if warranted.
+     year. (Committee Member Jacob, Committee Member McIntyre, and
+     Assistant Director Millspaugh)                                                  D)   Review Pilot Boat Surcharge rate (currently at $0.020 per gross
+                                                                                          registered ton, effective April 1, 2025), and the revenues,
+5.   Review and discussion of San Francisco Bar Pilots and Benevolent                     expenditures, and reserve balance. Possible recommendation
+     and San Francisco Bar Pilots Benevolent and Protective Association                   to the Board to adjust the Pilot Boat Surcharge rate, if
+     Consolidated Financial Statements for the years ended December 31,                   warranted.
+     2025, and 2024. (Committee Member McIntyre)
+                                                                               8.   Updates and discussion regarding the new Pilot Station Boat Build
+6.   Update and discussion on key Board projects for FY 27/28: IT                   Project (PB0000007). (Committee Member McIntyre)
+     Modernization Project, BOPC Facilities, Legal Matters, and the Board
+     Operations funds in support of the projects. (Assistant Director          9.   Comments from the public and Committee Members on matters not on
+     Millspaugh)                                                                    the agenda. (Chair Rodriguez)
+
+7.   Review year-to-date (FY 2025-26) and projected (FY 2026-27) Board         10. Schedule the next Committee meeting, and proposals for the next
+     fund condition, revenue and expenditure projections and monthly data          Committee meeting agenda. (Chair Rodriguez)
+     for all pilotage fees and vessel moves and their effect on Board-         11. Adjournment. (Chair Rodriguez)
+     approved surcharges. (Assistant Director Millspaugh)
+
+      A)   Review Board Operations Surcharge rate (currently at 6.5% of
+           all pilotage fees, effective July 1, 2025). Possible
+           recommendation to the Board to adjust the Board
+           Operations Surcharge rate, if warranted.
+
+                                                                                                                                                            2
+
+=== PAGE 3 ===
+4-01. Update on the Status of Shipping Activity: Port of Oakland Snapshot
+
+                                                                                                    Analysis
+
+                                                                                                                                                                             Feb to Mar
+                                                                                                                                             Data Source       Feb     Mar
+                                                                                                                                                                             MoM % Cx
+                                                                                              a    Port of Oakland Calls                     Port of Oakland      72      86      19.4%
+                                                                                         b =c -a   Other Pilotage                            Calculated          122     125       2.5%
+    Container volume rises month over month, signaling increase in
+                                                                                         c =a+b    Total Inward Pilotage                     SFBP                194     211       8.8%
+    activity heading into second quarter
+    Oakland, Calif. – April 21, 2026: The Port of Oakland handled 198,667 TEUs
+    (twenty-foot containers) in March, up significantly from 163,254 TEUs in February,
+    as vessel calls and cargo activity returned to more typical levels.                  d=a÷c     Port of Oakland as % of Inward Pilotage                     37.1%   40.8%
+
+    The Port recorded 86 vessel calls in March, compared to 72 in February,
+    contributing to the increase in overall containers processed and reflecting
+    improved operational activity following a slower February.
+
+    March imports totaled 99,091 TEUs, while exports reached 99,576 TEUs,
+    maintaining a balanced trade profile for the month.
+
+    On a year-over-year basis, total volume in March was down 8.6%, while year-to-
+                                                                                                    What’s Driving Month-over-Month Changes?
+    date volume through the first quarter totaled 557,859 TEUs, a 7.3% decrease
+    compared to the same period in 2025.
+
+    “March was a stronger month for Oakland, with vessel calls and total container
+    volume improving from February,” said Bryan Brandes, Port of Oakland
+                                                                                                    The month-over-month increase of 19.4% at the Port of Oakland is
+    Maritime Director. “As additional services begin calling in the coming weeks, we                the primary driver of the overall Inward Pilotage increase from
+    will remain focused on sustaining that activity.”
+                                                                                                    February to March.
+    The March increase suggests cargo flow is gaining momentum heading into the
+    second quarter. With additional shipping services expected to begin calling
+    Oakland in the coming weeks, the Port anticipates continued vessel activity and                 “Other Pilotage” growth was relatively flat at 2.5%.
+    steady operations in the near term.
+
+    March 2026 at a Glance                                                                          Without the increase at the Port of Oakland, inward pilotage would
+                                                                                                    likely have been flat overall, underscoring the critical importance of the
+    Total TEUs: 198,667 (up from 163,254 in February)
+    Vessel Calls: 86 (up from 72 in February)   Vessel Call Data Used for Analysis                  Port of Oakland to pilotage on the Bay.
+    Imports: 99,091 TEUs
+    Exports: 99,576 TEUs
+    Year-over-Year: Down 8.6%
+    Year-to-Date: 557,859 TEUs (down 7.3%)
+
+    For more container statistics, visit: Port of Oakland Facts & Figures.
+
+                                                                                                                                                                                          3
+
+=== PAGE 4 ===
+7-01. Summary of Revenue, Fund Condition, and Budget Authority, FY 2025-26, YTD April
+                                                                                                                                                                                            FUND 3439 CONDITION
+                                                                                         FUND 0290 CONDITION STATEMENT
+                                                                                                                                                                                                STATEMENT
+                                                                                                                                                                                            Pilot Boat Program 2030026 /
+                                                                                             Board Operations            Trainee Training         Continuing Education   Fund 0290                   Fund 3439
+                                                                                                 2030010                   2030019291                 2030019292           Total                        Total
+
+                            Beginning Fund Balance 6/30/2025-FM12 Report                                 3,279,786                   1,589,977                 891,861         5,761,624                       14,831,253
+                            Prior Year Expenditure Adjustments                                                                                                                                                          0
+                            Prior Year Revenue Adjustments                                                                                                                                                              0
+                            Adjusted Beginning Fund Balance-FS                                           3,279,786                   1,589,977                 891,861         5,761,624                       14,831,253
+
+                            Actual Revenues to Date                                                      2,257,272                     393,222                 233,146          2,883,641                        5,424,087
+                            Actual Expenditures to Date                                                 -1,357,735                    -384,690                -131,135         -1,873,561                       -1,617,259
+                            Direct Fund Transfers Out                                                                                                                                                                    0
+                            Subtotal                                                                       899,537                        8,532                102,011         1,010,080                         3,806,828
+
+                            Ending Fund Balance 4/30/2026                                                4,179,323                   1,598,509                 993,872         6,771,704                       18,638,081
+
+                            Pro-Rata                                                                      -187,000                           0                       0           -187,000                               0
+                            Future Revenue Projection                                                      670,502                     127,015                  74,155            871,672                       1,648,709
+                            Future Expenditure Projection                                                 -387,026                    -348,081                 -34,065           -769,172                        -212,898
+                            Actual Encumbrances to Date                                                   -568,127                    -488,086                -231,800         -1,288,012                               0
+
+                            Projected Fund Balance 6/30/2026                                             3,707,673                     889,357                 802,162         5,399,192                       20,073,892
+
+                                                                                                                                                                                              BUDGET AUTHORITY
+                                                                                  BUDGET AUTHORITY STATEMENT - FUND 0290
+                                                                                                                                                                                            STATEMENT - FUND 3439
+                                                                                                                                                                                            Pilot Boat Program 2030026 /
+                                                                                             Board Operations            Trainee Training         Continuing Education   Fund 0290                   Fund 3439
+                                                                                                 2030010                   2030019291                 2030019292           Total                        Total
+
+                            Budget Authority                                                             4,276,000                   1,407,620                 417,380         6,101,000                       20,255,340
+
+                            Actual Expenditures to Date                                                 -1,357,735                    -384,690                -131,135         -1,873,561                       -1,617,259
+                            Encumbrances to Date                                                          -568,127                    -488,086                -231,800         -1,288,012                                0
+                            Estimated Future Expenditures                                                 -387,026                    -348,081                 -34,065           -769,172                         -212,898
+                            Total Projected Expenditures                                                -2,312,888                  -1,220,857                -397,000         -3,930,745                       -1,830,157
+
+                            Savings/Deficit                                                              1,963,112                     186,763                  20,380         2,170,255                       18,425,183
+
+Notes: 1.To simplify the presentation of the information in this report, empty and duplicate columns have been removed and/or consolidated.
+                                                                                                                                                                                                                             4
+
+=== PAGE 5 ===
+    7-02. BOPC Estimated Fund Balances for JUNE 30, 2026
+                                                                                                                                                                                                                                FORECASTS: BILLING DATA
+    FY 2025-26 projected year-end amounts, based on year-to-date actuals and forecasts.
+
+
+
+
+Forecasts
+and
+Surcharge
+Units
+of Measure
+
+
+
+
+   Notes: 1. Due to review and approval timelines, projected ITMP expenditures in FY 2025-26 are lower than forecast. All ITMP costs for FY 2025-26 are included in the YTD Actual and Future Expenditures and Encumbrances totals. 2. Projected ITMP Program
+   reimbursements for Trainee Training, Pilot Boat, and Pension reflect anticipated costs for the fiscal year ending June 30, 2026. Actual reimbursement amounts are subject to final review and may differ from amounts shown. Program reimbursements are intended
+   to create transparency and provide the Board with a better understanding of fund balances to support informed surcharge rate adjustment decisions. 3. Trainee enrollment and Surcharge rates are presented as 12-month averages to reflect fluctuating trainee
+   enrollment numbers and periodic surcharge rate adjustments.
+
+
+
+
+                                                                                                                                                                                                                                                                      5
+
+=== PAGE 6 ===
+7-03. Effect of Surcharge Changes on Annual Revenue Projections
+
+                                                                                  Cell Format: Adjusted Surcharge Rate (Annual Revenue Change)
+
+
+
+
+ Narrative Explanation of Surcharge Rate Changes
+
+ The table illustrates the estimated revenue sensitivity to surcharge rate changes by category. The direction of the revenue impact (positive or negative) corresponds to the direction of the rate
+ change.
+
+ • Board Operations: A 0.25% change in the surcharge rate results in an approximate annual revenue impact of $105,305 and a quarterly impact of $26,326.
+
+ • Trainee Training: A $5 change in the surcharge rate results in an approximate annual revenue impact of $208,080 and a quarterly impact of $52,020.
+
+ • Continuing Education: A $5 change in the surcharge rate results in an approximate annual revenue impact of $34,680 and a quarterly impact of $8,670.
+
+ • Pilot Boat: A 0.01 change in the surcharge rate results in an approximate annual revenue impact of $327,249 and a quarterly impact of $81,812.
+
+
+
+
+Notes: 1. All surcharge rate calculations are based on forecasts that assume Gross Pilotage Revenue, Gross Tonnage, and Moves remain flat relative to FY 2025-26 projected year-end amounts, based on year-to-date actuals and forecasts. Trainee enrollment
+numbers reflect the average number of trainees expected in the program (6 active trainees) for the 12-month period ending June 30, 2027.
+
+                                                                                                                                                                                                                                                               6
+
+=== PAGE 7 ===
+     7-04. BOPC Estimated Fund Balance Projections for JUNE 30, 2027
+     Projections for FY 2026-27. Forecasts based on Billing data.                                                                                                                                                                   FORECASTS: BILLING DATA
+
+
+
+
+Forecasts
+and
+Surcharge
+Units
+of Measure
+
+
+
+
+     Notes: 1. Projected ITMP Program reimbursements for Trainee Training, Pilot Boat, and Pension reflect anticipated costs for the fiscal year ending June 30, 2027. Actual reimbursement amounts are subject to final review and may differ from amounts shown.
+     Program reimbursements are intended to create transparency and provide the Board with a better understanding of fund balances to support informed surcharge rate adjustment decisions. 2. Future Facilities costs in FY 2027-28 include a one-time Tenant
+     Improvement upfront payment of $250,000 (deposited to the DGS Architecture Revolving Fund), one-time moving costs of $13,000, and a Rent Augmentation of $191,000 in FY 2027-28, with the Rent Augmentation continuing as an ongoing cost in FY 2028-29
+     and subsequent fiscal years.
+
+                                                                                                                                                                                                                                                                     7
+
+=== PAGE 8 ===
+7A-01. Board Operations Expenditures and Encumbrances, FY 2025-26, YTD April
+CHP Reporting Period: FM10
+
+Board Operations
+
+Support
+                                                                                                                              FY 25/26 Actuals                                                                                                                  Projected
+                                                                                                                                                                                                                                                         Balance
+                                                                                                                                                                                                                  YTD          YTD                     (Proj Budget -   Projected     Year-end
+Category                     Category                     01 -July      02 - August 03 - September    04 - October 05 - November 06 - December    07 - January   08 - February    09 - March     10 - April   Expenditures Encumbrance   YTD Total          YTD)      Expenditures     Balance      Difference
+01. Salaries                 01. Salaries                      50,216         52,232         51,614          51,614        51,614        51,614          51,614         51,614          51,614         51,921     515,666                   515,666           90,828        606,494       606,494             0
+02. Board Fee                02. Board Fee                      1,200           3,227         5,246           1,800         2,896         3,444           3,334           3,855          4,676          4,293      33,971                    33,971           14,586         48,557        21,600        26,957
+05. OASDI                    05. OASDI                          2,944           3,155         3,229           3,155         2,422         3,126           3,142           3,142          3,142          3,161      30,616                    30,616            8,156         38,772        38,772             0
+06. Hlth/Dtal/Vsion          06. Hlth/Dtal/Vsion                2,800           2,800         2,800           2,800         2,800         2,989           2,989           2,989          2,989          2,989      28,945                    28,945            4,816         33,761        33,761             0
+07. Retirement               07. Retirement                    17,187          16,185        16,538          16,161        16,161        16,161          16,161          16,161         16,161         16,257     163,130                   163,130           25,268        188,398       188,398             0
+08. Workers Comp             08. Workers Comp                                     730                           390                                        (931)                                          390         579                       579            1,058          1,637         1,637             0
+09. Medicare                 09. Medicare                        706              785           805             755           771           776             774             782           794             793       7,741                     7,741            3,303         11,044        11,044             0
+10. Other Benefits*          10. Other Benefits                3,604            3,612         3,612           3,644         3,612         3,854           3,886           3,854         3,854           3,886      37,420                    37,420           16,807         54,227        54,227             0
+11. General Exp              11. General Exp                                      264                             9         1,848                         1,232             359                                     3,713            0        3,713              287          4,000         4,000             0
+12. Printing                 12. Printing                                                                                                                                                                                                          0           4,000          4,000         4,000             0
+13. Communications           13. Communications                                 398            523            402            387           357             362             354            370           372        3,524                      3,524            1,476          5,000         5,000             0
+14. Postage                  14. Postage                                         19             16             22             80                            21                            251            10          418          287           705               45            750           750             0
+15. Insurance                15. Insurance                                                                                                                                                                                                         0               0              0             0             0
+17. Travel Out               17. Travel Out                                                                                                                                                             221          221                        221              779          1,000         1,000             0
+18. Training                 18. Training                                                                                                                                                                                                          0           1,000          1,000         1,000             0
+19. Facilities               19. Facilities                   24,619         24,619         24,619          24,619        27,522         26,555         26,355          26,355         26,355        26,355      257,973       66,602       324,575            5,425        330,000       302,851        27,149
+20. Attorney General (DOJ)   20. Attorney General (DOJ)                      10,649                         25,556        (5,826)        10,766          7,182          (1,083)         3,933                     51,175                     51,175           38,825         90,000        90,000             0
+21. Consulting               21. Consulting                                   6,235          8,454          25,358        28,383          1,212         18,460             703            273           403       89,480      425,203       514,683            5,317        520,000       422,094        97,906
+22. Data Ctrs                22. Data Ctrs                                                                                                                                                                                                         0               0              0             0             0
+23. Info Tech                23. Info Tech                                    4,233          7,910          10,104        22,749          6,162          9,536          19,138        202,405      (178,881)     103,357       76,035       179,392          165,608        345,000        82,211       262,789
+25. Equipment                25. Equipment                                                                                                                                                                                                         0           6,248          6,248         6,248             0
+27. Other Items of Expense   27. Other Items of Expense                           0         18,773         (18,773)            0              0              0          10,285              0         8,121       18,406                     18,406           (7,406)        11,000         2,000         9,000
+46. Insurance                46. Insurance                                                                                                5,045                                                                    5,045                      5,045              955          6,000             0         6,000
+47. Travel In-State          47. Travel In-State                                615            268             486           316            381            104             565          1,449         2,171        6,354                      6,354             (354)         6,000         6,000             0
+YTD Expenditures             YTD Expenditures                103,277        129,759        144,409         148,101       155,734        132,439        144,220         139,072        318,264       (57,539)   1,357,735      568,127     1,925,862          387,026      2,312,888     1,883,087       429,801
+
+
+
+
+  Notes: 1. The -$178,881 net adjustment recorded in April reflects $17,409 in new program expenditures offset by a -$196,290 reversal of costs previously misallocated to FY 2025-26. 2.Total program expenditures for March were $318,264, which were
+  overstated due to the misallocation of $196,290 subsequently reversed in April. April expenditures reflect -$57,539 as a result of that reversal. The combined net expenditures for March and April of $260,725 represent an average of approximately $130,363 per
+  month, consistent with the established expenditure run rate of $137,126 per month recorded for the eight-month period of July through February.
+                                                                                                                                                                                                                                                                                                                 8
+
+=== PAGE 9 ===
+7A-02. Board Operations, FY 2025-26, YTD April                                                                                                                                                                                                                           BILLING DATA
+                                                                                                      1. Board Operations and Surcharge Rate Data for Fiscal Year 2025-26
+                                                                                                                                                           ACTUAL
+                                                                     Jul              Aug              Sep              Oct             Nov             Dec              Jan              Feb             Mar              Apr           May             Jun              Total
+Mill Rate--High Gross Reg Ton, $                                       0.09243          0.09243          0.09243            0.09243       0.09243         0.09243         0.09243          0.09243          0.09243         0.09243        0.09243         0.09243                 N/A
+             per Draft Foot, $                                             10.26            10.26            10.26            10.26           10.26           10.26            10.26            10.26           10.26            10.26         10.26           10.26               N/A
+
+
+Moves
+       Inward Pilotage                                                      243              237              219              235             189             223              216              194             211              258                                             2,225
+       Outward Pilotage                                                     242              233              221              235             186             228              208              192             222              254                                             2,221
+       Bay Moves                                                            111              106               88              112             125             120              106              101             104              115                                             1,088
+       River Moves                                                           45               44               45               37              35              30               39               34              38               57                                              404
+          Total Moves                                                       641              620              573              619             535             601              569              521             575              684           -               -                 5,938
+                                                  % of TOTAL                 11%              10%              10%              10%              9%             10%              10%               9%             10%              12%              0%              0%             100%
+Tons (Gross Registered Tonnage)
+       Inward Pilotage Tons                                        14,712,167       14,160,508       13,658,894       14,832,011       11,527,209      13,924,863      14,045,281       11,741,523       12,816,347      14,540,760                                      135,959,563
+       Outward Pilotage Tons                                       14,704,765       13,904,038       13,820,719       14,363,692       11,699,766      14,284,276      13,568,312       11,543,874       13,350,517      14,509,156                                      135,749,115
+          Total Tons                                               29,416,932       28,064,546       27,479,613       29,195,703       23,226,975      28,209,139      27,613,593       23,285,397       26,166,864      29,049,916             -               -        271,708,678
+                                         Average Tons per Move             60,653           59,712           62,454           62,119          61,939          62,548           65,126           60,325          60,432
+Draft Ft.
+       Inward Pilotage Draft                                               7,756          7,595              7,086            7,621         6,195           7,227              7,147            6,352         6,914           8,279                                          72,172
+       Outward Pilotage Draft                                              7,392          7,106              6,726            7,180         5,820           7,095              6,536            5,937         6,922           7,697                                          68,411
+          Total Draft Ft.                                              15,148           14,700           13,811              14,800       12,016          14,322          13,684           12,289           13,836          15,976              -               -           140,583
+                                                  % of TOTAL                 11%              10%              10%              11%              9%             10%              10%               9%             10%              11%              0%              0%             100%
+Pilotage Amounts, $
+       Inward Pilotage Amount, $                                    1,495,901        1,444,669        1,389,885        1,495,491        1,170,210       1,404,579       1,408,538        1,193,812        1,301,843       1,492,325                                       13,797,252
+       Outward Pilotage Amount, $                                   1,488,355        1,419,642        1,396,142        1,463,078        1,176,279       1,437,710       1,356,885        1,175,225        1,354,101       1,484,879                                       13,752,295
+       Bay Moves Amount, $                                            277,500          265,000          220,000             282,500      315,000         302,500         270,000          257,500          260,000         290,000                                         2,740,000
+       Misc Charges, $                                                262,914          232,933          229,069             264,016      286,052         296,077         294,040          233,890          221,339         300,572                                         2,620,903
+       River Moves Amount, $                                          225,000          220,000          225,000             185,000      175,000         150,000         195,000          170,000          190,000         285,000                                         2,020,000
+Total Gross Pilotage Revenue                                        3,749,671        3,582,243        3,460,097        3,690,084        3,122,542       3,590,866       3,524,462        3,030,427        3,327,283       3,852,776             -               -         34,930,450
+                                                  % of TOTAL                 11%              10%              10%              11%              9%             10%              10%               9%             10%              11%              0%              0%             100%
+
+
+Temporary Transit Fees, $ (not in Gross Pilotage)                     527,000          507,450          470,050             512,550      439,450         498,100         467,500          430,950          470,050         560,150              -               -          4,883,250
+
+
+Board Operations Surcharge Rate, % 1                                       6.50%          6.50%              6.50%            6.50%         6.50%             6.50%            6.50%            6.50%           6.50%            6.50%       6.50%             6.50%               N/A
+
+
+SFBP Billed Amount, $                                                 243,744          232,846          224,907             239,856      202,965         233,406         229,090          196,978          216,268         250,431              -               -          2,270,491
+SFBP Cash Amount, $                                                   227,840          235,202          217,818             271,012      195,413         219,707         224,580          213,033          231,154         206,302              -               -          2,242,061
+Variance                                                               (15,904)           2,356           (7,088)            31,156        (7,553)        (13,700)         (4,510)          16,055           14,887         (44,129)            -               -            (28,430)
+
+
+                                                                                                                      2. Prior Year Actuals (Fiscal Year 2024-25)
+                                                                     Jul              Aug              Sep              Oct             Nov             Dec              Jan              Feb             Mar              Apr           May             Jun              Total
+FY 2024-25 Surcharge Rate, %                                               5.50%            5.50%            5.50%            5.50%         5.50%             5.50%            5.75%            5.75%           5.75%            5.75%       5.75%             5.75%               N/A
+FY 2024-25 Actual Gross Pilotage, $                                 3,862,649        3,504,638        3,433,829         3,924,319       3,541,422       3,885,208       3,714,192        3,423,610        2,904,421       4,324,187      4,198,715       3,292,290        44,009,481
+FY 2024-25 Actual Temp Transit Fees, $                                562,068          491,300          493,850             515,739      516,800         549,100         509,150          461,550          394,809         632,948        580,425         504,050          6,211,790
+FY 2024-25 Actual Bd Ops Revenues, $                                  246,146          194,334          189,227             215,838      194,778         213,687         205,256          195,991          167,004         248,630        241,426         189,307          2,501,623
+                                                                                                                                                                                                                                                                                          9
+1
+    Board Operations Surcharge adjusted from 5.50% to 5.75%, effective 1/1/2025. Surcharge adjusted to 6.50% on 7/1/2025.
+
+=== PAGE 10 ===
+    7B-01. Trainee Training Expenditures and Encumbrances, FY 2025-26, YTD April
+     CHP Reporting Period: FM10
+
+
+    Trainee Training
+
+
+Trainee Training Expenditures - Current Year 2025-26
+                                                                                                              FY 25/26 Actuals
+                                                                                                                                                                                                                  Balance       Projected
+                                                                                                                                                                       YTD                                      (Proj Budget -Expenditures Year-end
+Category                     Category          July       August     September    October    November    December     January     February    March      April     Expenditures YTD Encumbrance    YTD Total         YTD)                   Balance Difference
+08. Workers Comp             08. Workers Comp                1,296         619         619        619          619          367         619        619         619       5,996                          5,996           (596)        5,400    13,000    (7,600)
+11. General Exp              11. General Exp                                                                                                                7,500        7,500                          7,500              0         7,500         0     7,500
+17. Travel Out               17. Travel Out                                          1,191                                                                               1,191             2,285        7,500         (4,000)        3,500         0     3,500
+20. Attorney General (DOJ)   20. Attorney General (DOJ)                                         19,095         399                    1,083      1,817                  22,394                          3,476         19,524        23,000    30,000    (7,000)
+21. Consulting               21. Consulting                                         16,000                  19,436        3,216                                         38,652           485,801       22,394        457,607       480,000   230,000   250,000
+26. Other (Stipend)          26. Other (Stip     25,500     29,065       34,000     34,000      34,000      34,000       34,000      33,393     25,500    25,500       308,957                        524,453       (124,453)      400,000   465,841   (65,841)
+YTD Expenditures             YTD Expenditu       25,500     30,360       34,619     51,810      53,714      54,454       37,583      35,095     27,936    33,619       384,690           488,086      571,319        348,081       919,400   738,841   180,559
+
+
+
+
+                                                                                                                                                                                                                                                           10
+
+=== PAGE 11 ===
+7B-02. Trainee Training Program, FY 2025-26, YTD April                                                                                                                                                                                            BILLING DATA
+
+
+                                                                                                           1. Trainee Training and Surcharge Rate Data for Fiscal Year 2025-26
+                                                                                                                                                                 ACTUAL
+                                                                        Jul               Aug                Sep                Oct            Nov           Dec           Jan           Feb           Mar          Apr           May            Jun            Total
+Trainee Training Surcharge Rate, $ 1                                            20                 20                20                   20          20             20             20            20          20            25              25             25           N/A
+
+
+Number of Trainees 2                                                             3                  4                 4                    4           4              4              4             3           3             3                                          N/A
+
+
+Surcharge Rate per Move, $                                                      60                80                 80                   80          80             80             80            60          60            60                                          N/A
+
+
+Moves
+       Trainee Training Moves                                                 620               597                553                 603           517           586            550           507          553          660                                       5,746
+          Total Moves                                                         620               597                553                 603           517           586            550           507          553          660           -              -            5,746
+                                                    % of TOTAL                10.8%             10.4%              9.6%                10.5%         9.0%          10.2%          9.6%          8.8%         9.6%         11.5%         0.0%           0.0%             100%
+
+
+
+
+SFBP Billed Amount, $                                                     37,200             40,680            44,240             48,240        41,360        46,880        44,000        39,900        33,180       49,425             -              -         425,105
+SFBP Cash Amount, $                                                        50,702            36,740             37,460            52,640        39,680        43,840         46,000       41,520        44,640       33,015             -              -         426,237
+Variance                                                                   13,502             (3,940)           (6,780)               4,400      (1,680)       (3,040)           2,000         1,620    11,460       (16,410)           -              -            1,132
+
+
+                                                                                                                             2. Prior Year Actuals (Fiscal Year 2024-25)
+                                                                        Jul               Aug                Sep                Oct            Nov           Dec           Jan           Feb           Mar          Apr           May            Jun            Total
+FY 2024-25 Surcharge Rate, $                                                    10                10                 10                   10          10             10             20            20          20            20              20             20           N/A
+FY 2024-25 Actual Moves                                                        590               622                612                 616          608            646            599           543         465           745          682            593          7,321
+FY 2024-25 Actual Trainee Training Revenues, $                             47,552            29,450             28,905            25,670        25,400         32,580        38,690        61,180       55,738       89,227        74,382         52,760         561,535
+
+1
+    Trainee Training Surcharge adjusted from $15 to $10, effective 7/1/2024. Surcharge adjusted to $20 on 1/1/2025. Surcharge adjusted to $25 on 4/1/2025.
+2
+ Trainee count reflects number of trainess at the END of the month. Trainees during the fiscal year with their respective start and end
+dates (if applicable) and statuses are: Graduated: 1. Gallo (2/26/2026); Active Trainees: 1. Johnson (1/9/2024),
+2. Roberts (8/19/2025), and 3. Thinger (10/29/2024); Dismissed: 1. Johnston (5/8/2024 thru 8/28/2025).
+
+
+
+
+                                                                                                                                                                                                                                                                         11
+
+=== PAGE 12 ===
+7C-01. Continuing Education Expenditures and Encumbrances, FY 2025-26 YTD April
+ CHP Reporting Period: FM10
+
+
+Continuing Education
+
+
+Pilot Cont Ed Expenditures - Current Year 2025-26
+                                                                                                           FY 25/26 Actuals
+                                                                                                                                                                                                               Balance       Projected
+                                                                                                                                                                    YTD                                      (Proj Budget -Expenditures Year-end
+Category                     Category            July     August   September   October     November   December     January    February   March       April      Expenditures YTD Encumbrance   YTD Total          YTD)                   Balance Difference
+17. Travel Out               17. Travel Out                                        5,957                                                                              5,957           34,886       40,843           1,157         42,000   57,000   (15,000)
+18. Training                 18. Training                                                                                                                                                                0              0              0        0         0
+21. Consulting               21. Consulting                                       80,000                 43,810                                                     123,810          196,914      320,724          34,276       355,000   355,000         0
+27. Other Items of Expense   27. Other Items of Expense                                                                                          0      1,368         1,368                         1,368          (1,368)             0        0         0
+47. Travel In-State          47. Travel In-State                                                                                                                                                         0              0              0        0         0
+YTD Expenditures             YTD Expenditures                                     85,957                 43,810                                  0      1,368       131,135          231,800      362,935          34,065       397,000   412,000   (15,000)
+
+
+
+
+                                                                                                                                                                                                                                                       12
+
+=== PAGE 13 ===
+7C-02. Continuing Education Program, FY 2025-26, YTD April                                                                                                                                                                                       BILLING DATA
+
+
+
+                                                                                                    1. Continuing Education and Surcharge Rate Data for Fiscal Year 2025-26
+                                                                                                                                                            ACTUAL
+                                                                      Jul             Aug               Sep              Oct              Nov              Dec             Jan           Feb          Mar          Apr           May            Jun            Total
+Continuing Education Surcharge Rate, $ 1                                       45             45                45                45              45                 45             45          45           45            50              50             50           N/A
+
+
+Moves
+       Pilot Continuing Education Moves                                      620            597               553               603             517                586            550          507          553          660                                       5,746
+          Total Moves                                                        620            597               553               603             517                586            550          507          553          660                                       5,746
+                                                  % of TOTAL                 10.8%          10.4%              9.6%             10.5%            9.0%              10.2%          9.6%         8.8%         9.6%         11.5%         0.0%           0.0%             100%
+
+
+
+
+SFBP Billed Amount, $                                                  27,900            26,865           24,885           27,135           23,265           26,370         24,750        22,815       24,885       32,950                            -         261,820
+SFBP Cash Amount, $                                                     29,341           27,135           24,615           29,655           22,320           24,660          25,875       23,355       26,190       24,155             -              -         257,301
+Variance                                                                    1,441           270               (270)            2,520            (945)            (1,710)         1,125         540      1,305        (8,795)           -              -           (4,519)
+
+
+                                                                                                                      2. Prior Year Actuals (Fiscal Year 2024-25)
+                                                                      Jul             Aug               Sep              Oct              Nov              Dec             Jan           Feb          Mar          Apr           May            Jun            Total
+FY 2024-25 Surcharge Rate, $                                                   35             35                35                35              35                 35             45          45           45            45              45             45           N/A
+FY 2024-25 Actual Moves                                                       590            622               612               616             608                646            599         543          465           745          682            593          7,321
+FY 2024-25 Actual Cont. Ed. Revenues, $                                 31,869           20,560           20,410           21,560           21,280           22,610          21,595        23,775      20,902       33,499        30,728         26,685         295,473
+
+1
+    Continuing Education Surcharge adjusted from $50 to $35, effective 7/1/2024. Surcharge adjusted to $45 on 1/1/2025. Surcharge adjusted to $50 on 4/1/2026.
+
+
+
+
+                                                                                                                                                                                                                                                                       13
+
+=== PAGE 14 ===
+7D-01. Pilot Boat Expenditures and Encumbrances, FY 2025-26, YTD April
+CHP Reporting Period: FM10
+
+
+Pilot Boat
+
+
+
+
+Notes: 1. Due to a timing difference, the monthly loan payment of $70,966 was not recorded as an expenditure for the month of April. As a result, no loan payment expenditure is reflected in April. The payment has been processed and is expected to be paid by
+mid-May, at which time it will be reflected in the following period's report.
+
+                                                                                                                                                                                                                                                                    14
+
+=== PAGE 15 ===
+7D-02. Pilot Boat Program, FY 2025-26, YTD April                                                                                                                                                                                                               BILLING DATA
+
+
+                                                                                                            1. Pilot Boat and Surcharge Rate Data for Fiscal Year 2025-26
+                                                                                                                                                                ACTUAL
+                                                                       Jul              Aug              Sep                 Oct            Nov            Dec             Jan             Feb            Mar             Apr            May            Jun             Total
+Pilot Boat Surcharge Rate, $ 1                                               0.020            0.020            0.020               0.020          0.020          0.020           0.020           0.020          0.020           0.020          0.020          0.020             N/A
+
+
+Tons (Gross Registered Tonnage)
+       Inward Pilotage Tons                                         14,712,167        14,160,508       13,658,894           14,832,011     11,527,209     13,924,863     14,045,281      11,741,523      12,816,347     14,540,760                                    135,959,563
+       Outward Pilotage Tons                                        14,704,765        13,904,038       13,820,719           14,363,692     11,699,766     14,284,276     13,568,312      11,543,874      13,350,517     14,509,156                                    135,749,115
+          Total Tons                                                29,416,932        28,064,546       27,479,613       29,195,703         23,226,975     28,209,139     27,613,593      23,285,397      26,166,864     29,049,916              -              -      271,708,678
+                                                   % of TOTAL                 10.8%           10.3%            10.1%               10.7%           8.5%          10.4%           10.2%            8.6%           9.6%           10.7%           0.0%           0.0%             100%
+
+
+
+
+SFBP Billed Amount, $                                                  588,339           561,291          549,592             583,914        464,540        564,183        552,272         465,708         523,337        580,998                              -        5,434,174
+SFBP Cash Amount, $                                                    591,472           564,649          540,929             674,000        455,257        514,314        543,035         509,170         543,591        506,709               -              -        5,443,126
+Variance                                                                     3,133         3,358            (8,663)            90,086          (9,282)       (49,868)        (9,237)         43,462          20,254        (74,289)             -              -            8,953
+
+
+                                                                                                                        2. Prior Year Actuals (Fiscal Year 2024-25)
+                                                                       Jul              Aug              Sep                 Oct            Nov            Dec             Jan             Feb            Mar             Apr            May            Jun             Total
+FY 2024-25 Surcharge Rate, $                                             0.0210            0.0210           0.0210              0.0210         0.0210         0.0210         0.0210          0.0210          0.0210         0.0200          0.0200         0.0200               N/A
+FY 2024-25 Actual Tons                                              29,400,820        26,994,116       25,798,032           31,145,853     26,737,592     28,943,977     26,683,375      24,266,348      22,001,921     32,655,737      31,915,640     23,581,184     330,124,595
+FY 2024-25 Actual Pilot Boat Surcharge Revenues, $                     591,708           565,806          541,395             654,063         561,489        607,824        560,351         509,593         462,041        683,145        640,451        471,624        6,849,489
+
+1
+    Pilot Boat on Surcharge adjusted from $0.020 to $0.021, effective 7/1/2024. Surcharge adjusted to $0.020 on 4/1/2025.
+
+
+
+
+                                                                                                                                                                                                                                                                                       15
+
+=== PAGE 16 ===
+APPENDIX
+
+
+
+
+           16
+
+=== PAGE 17 ===
+  Supporting Schedule: FY 2025-26 April YTD Revenue Detail, Including Surcharges, Interest, and Misc. Revenue
+
+  CHP Reporting Period: FM10
+
+
+                                                                           FY 2025-26 Revenue
+                                                                           AB - Pilot Trainee    AC - Serving Pilot                         125600-01 Pilot
+                                                      AA - Operations       (Trainee Trng)         (Con't Educ)        AD - Pilot Boat     Trainee Training
+Source: SFBP Wire Transfers            FY      FM      4172500001            4172500003            4172500002           4172500005         Application Fee        Totals
+
+FM01 @ 6.5% (AA) - Actuals             25-26   July             227,840                 50,702                29,341             591,472                         899,355
+FM02 @ 6.5% (AA) - Actuals             25-26   Aug              235,202                 36,740                27,135             564,649                         863,726
+FM03 @ 6.5% (AA) - Actuals             25-26   Sept             217,818                 37,460                24,615             540,929                         820,823
+FM04 @ 6.5% (AA) - Actuals             25-26   Oct              271,012                 52,640                29,655             674,000                       1,027,306
+FM05 @ 6.5% (AA) - Actuals             25-26   Nov              195,413                 39,680                22,320             455,257                         712,670
+FM06 @ 6.5% (AA) - Actuals             25-26   Dec              219,707                 43,840                24,660             514,314                         802,521
+FM07 @ 6.5% (AA) - Actuals             25-26   Jan              224,580                 46,000                25,875             543,035                         839,490
+FM08 @ 6.5% (AA) - Actuals             25-26   Feb              213,033                 41,520                23,355             509,170                         787,078
+FM09 @ 6.5% (AA) - Actuals             25-26   Mar              231,154                 44,640                26,190             543,591                         845,576
+FM10 @ 6.5% (AA) - Actuals/Projected   25-26   Apr              206,302                 33,015                24,155             506,709                         770,181
+FM11 @ 6.5% (AA) - Projected           25-26   May              210,000                 47,000                25,000             571,000                         853,000
+FM12 @ 6.5% (AA) - Projected           25-26   Jun              210,000                 47,000                25,000             571,000                         853,000
+Trainee Application Fees Refund        25-26                                                                                                                         -
+Escheat-Unclaimed Check/Warrant                                      514                                                                                             514
+Interest To-Date - Actuals *           25-26                    221,000                                                          487,670                         708,670
+
+Total YTD Revenue/Interest                                    2,257,272               393,222               233,146            5,424,087                  -    8,307,728
+Projected Future Revenue                                        626,302               127,015                74,155            1,648,709                  -    2,476,181
+Projected Future Interest                                        44,200                   -                     -                 97,534                  -      141,734
+
+Total Revenue                                                 2,927,774               520,237               307,301            7,170,330                  -   10,925,643
+
+
+
+
+                                                                                                                                                                     17
+
+=== PAGE 18 ===
+Supporting Schedule: SMIF Interest Payments to Board Funds 0290 and 3439
+
+Source: CHP
+
+a ee ed
+
+Account 4163000 WT
+
+Sum of Amount Column Labels ~
+
+RowLabels -T 2024 2025 Grand Total
+= 0290 (72,349.04) (220,999.99) (293,349.03)
+7/15/2025 (72,349.04) (72,349.04)
+10/15/2025 (77,298.33) (77,298.33)
+1/15/2026 (75,363.09) (75,363.09)
+4/15/2026 (68,338.57) (68,338.57)
+3439 (143,105.39) (487,669.76) (630,775.15)
+7/15/2025 (143,105.39) (143,105.39)
+10/15/2025 (159,162.42) (159,162.42)
+1/15/2026 (162,861.27) (162,861.27)
+4/15/2026 (165,646.07) (165,646.07)
+Grand Total (215,454.43) (708,669.75) (924,124.18)
+
+18
+
+=== PAGE 19 ===
+Supporting Schedule: BOPC to CHP Ending Fund Balance Summary and Reconciliation
+
+
+                                                                                                                                              BOPC                           CHP                     Variance
+                                         Starting Fund Balance                                                                                 3,279,786                     3,279,786                      -
+                                            Trainee and Pilot Boat Reimbursement for ITMP                                                        230,267                           -                   230,267
+                                            Pension Reimbursement for ITMP                                                                       120,890                           -                   120,890
+                                            Unencumbering Contracts                                                                              127,340                           -                   127,340
+                                            Revenue                                                                                            2,737,932                     2,662,063                   75,869
+                                            Interest                                                                                             293,863                       265,712                   28,151
+                                            Expenditures & Encumbrances                                                                       (2,312,888)                   (2,312,888)                     -
+                                            Pro Rata                                                                                            (187,000)                     (187,000)                     -
+                                         Ending Fund Balance                                                                                   4,290,190                     3,707,673                 582,517
+
+
+
+
+Notes: 1. Projected ITMP Program reimbursements for Trainee Training, Pilot Boat, and Pension reflect anticipated costs for the fiscal year ending June 30, 2026. Actual reimbursement amounts are subject to final review and may differ from amounts shown.
+Program reimbursements are intended to create transparency and provide the Board with a better understanding of fund balances to support informed surcharge rate adjustment decisions. 2. The $75,869 difference in FY 2025-26 revenue is due to a difference
+in forecasting methodology between BOPC and CHP. CHP utilizes an average-based forecasting methodology, while BOPC utilizes the Holt-Winters exponential smoothing method, resulting in a higher revenue forecast for BOPC. 3. The variance in interest
+earnings is currently under review and pending further analysis.
+
+
+
+
+                                                                                                                                                                                                                                                                19
+
+=== PAGE 20 ===
+Supporting Schedule: Budget Authorities and BCP Adjustments
+
+
+                                                    FY 2026-27                                                                          FY 2026-27                                             January to May Variance
+                                                                      Budget Authority                                                                        Budget Authority                        Budget Authority
+                        January 2026 Proposed:                               9,720,000                 May 2026 Proposed:                                          12,722,000                                3,002,000
+                                                                                                                                                                                                                   -
+                        Program                                       Budget Authority                 Program                                                Budget Authority
+                        Pilot Boat                                           6,000,000                 Pilot Boat                                                    6,000,000                                               -
+                        Board Ops                                            2,008,512                 Board Ops                                                     2,008,512                                               -
+                        Trainee Training                                     1,065,000                 Trainee Training                                              1,065,000                                               -
+                        Continuing Ed                                          417,000                 Continuing Ed                                                   417,000                                               -
+                        Subtotal                                             9,490,512                 Subtotal                                                      9,490,512                                               -
+                                                                                                                                                                                                                             -
+                        Subprogram                                    Budget Authority                 Subprogram                         Budget Authority
+                        Legal                                                     -                    Legal                                       150,000                                                            150,000
+                        ITMP-Prior Year BCP                                   229,488                  ITMP-Prior Year BCP + May 2026 BCP        2,702,488                                                          2,473,000
+                        Facilities                                                -                    Facilities                                  379,000                                                            379,000
+                        Subtotal                                              229,488                  Subtotal                                  3,231,488                                                          3,002,000
+                                                                                                                                                                                                                          -
+                        January 2026 Proposed Total:                             9,720,000             May 2026 Proposed Total:                                        12,722,000                                   3,002,000
+
+
+
+
+Notes: 1. Future Facilities costs in FY 2027-28 include a one-time Tenant Improvement upfront payment of $250,000 (deposited to the DGS Architecture Revolving Fund), one-time moving costs of $13,000, and a Rent Augmentation of $191,000 in FY 2027-28,
+with the Rent Augmentation continuing as an ongoing cost in FY 2028-29 and subsequent fiscal years.
+
+
+
+
+                                                                                                                                                                                                                                                             20
+
+=== PAGE 21 ===
+              Supporting Schedule: Board Operations Tonnage and Revenue, FY 2025-26, YTD April
+                                                                                                                                                                                                                                                                    BILLING DATA
+
+
+
+
+                                                                             Actual Total Gross Tonnage and Board Surcharge Revenue (Billing), FY 2023-24 thru FY 2025-26 - April
+ 35,000,000                                                                                                                                                                                                                                                                       $350,000
+
+
+
+
+ 30,000,000                                                                                                                                                                                                                                                                       $300,000
+                                             Average Gross Tonnage: 27.6M per month
+
+
+ 25,000,000                                                                                                                                                                                                                                                                       $250,000
+
+
+
+                            Average Surcharge Revenue: $225K per month
+ 20,000,000                                                                                                                                                                                                                                                                       $200,000
+
+
+
+
+ 15,000,000                                                                                                                                                                                                                                                                       $150,000
+
+
+
+
+ 10,000,000                                                                                                                                                                                                                                                                       $100,000
+
+
+
+
+  5,000,000                                                                                                                                                                                                                                                                       $50,000
+
+
+
+
+         0                                                                                                                                                                                                                                                                        $0
+               Jul   Aug    Sep    Oct    Nov    Dec    Jan    Feb    Mar      Apr   May    Jun    Jul    Aug    Sep      Oct    Nov     Dec       Jan      Feb    Mar    Apr     May   Jun   Jul    Aug    Sep    Oct    Nov    Dec    Jan    Feb    Mar    Apr    May    Jun
+    Sur. Rate 6.0%   6.0%   6.0%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%    6.5%   6.5%   6.5%   5.5%   5.5%   5.5%     5.5%   5.5%   5.5%     5.75% 5.75% 5.75% 5.75% 5.75% 5.75%          6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%   6.5%
+                                                  FY 23-24                                                                                   FY 24-25                                                                             FY 25-26
+
+                                                                                                                       Total Gross Tonnage              Board Surcharge Revenue
+
+Note: July 2023 variance due to a now-resolved Bay Moves billing issue.
+
+
+
+
+                                                                                                                                                                                                                                                                                       21
+
+=== PAGE 22 ===
+Supporting Schedule: Trainee Training Moves and Revenue, FY 2025-26, YTD April
+
+700 5
+
+600
+
+500
+
+400
+
+300
+
+200
+
+100
+
+Jul
+Sur. Rate $20
+Num. Trainees 4
+
+Aug
+$20
+4
+
+Sep
+$20
+3
+
+Oct
+$15
+3
+
+Actual Trainee Training Moves & Monthly Surcharge Revenue, FY 2023-24 thru FY 2025-26 - April
+
+Average Moves: 606 per month
+
+Nov Dec Jan
+$15 $15 «$15 $15 $15
+2 2 3 3 3
+FY 23-24
+
+Feb Mar
+
+Apr
+$15
+3
+
+May
+$15
+5
+
+Jun
+
+$15
+
+Jul
+$10
+
+Aug
+$10
+
+$10
+
+Average Surcharge Revenue: $42K per month
+
+Mar Apr
+
+Oct Nov Dec Jan = Feb
+$10 $10 $10 $20 $20 $20 $20
+5 5 6 6 6 6 5 4
+FY 24-25
+
+WME Total Moves 9—==Monthly Surcharge Revenue
+
+Jun
+
+$20
+
+Jul
+$20
+
+Aug
+$20
+
+$20
+
+Oct
+$20
+
+Nov
+$20
+4
+
+Dec Jan
+$20 $20
+4 4
+FY 25-26
+
+Feb
+$20
+4
+
+Mar
+$20
+4
+
+Apr
+$25
+4
+
+BILLING DATA
+
+May
+$25
+4
+
+Jun
+$25
+4
+
+$110,000
+$100,000
+$90,000
+$80,000
+$70,000
+$60,000
+$50,000
+$40,000
+$30,000
+$20,000
+$10,000
+
+$-
+
+22
+
+=== PAGE 23 ===
+Supporting Schedule: Continuing Education Moves and Revenue, FY 2025-26, YTD April
+
+BILLING DATA
+
+Actual Continuing Education Moves & Monthly Surcharge Revenue, FY 2023-24 thru FY 2025-26 - April
+
+700 r $70,000
+
+Average Moves: 606 per month
+
+600 ee ~ $60,000
+500 $50,000
+400 $40,000
+
+300 Average Surcharge Revenue: $28K per month $30,000
+$20,000
+
+200
+
+100 $10,000
+
+Jul Aug | Sep Oct Nov Dec Jan Feb § Mar | Apr May | Jun Jul Aug Sep Oct | Nov | Dec Jan Feb | Mar Apr May | Jun Jul Aug = Sep | Oct Nov Dec) Jan | Feb = Mar = Apr | May = Jun
+Sur. Rate $50 $50 $50 $50 $50 $50 $50 $50 $50 $50 $50 $50 $35 $35 $35 $35 $35 $35 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $45 $50 $50 $50
+FY 23-24 FY 24-25 FY 25-26
+
+M8 Total Moves §9=—== Monthly Surcharge Revenue
+
+23
+
+=== PAGE 24 ===
+35,000,000
+
+30,000,000
+
+25,000,000
+
+20,000,000
+
+15,000,000
+
+10,000,000
+
+5,000,000
+
+Sur. Rate 9.0225 | 0.0225 0.0225 0.0200 0.0200 0.0200 | 0.0200 0.0200 0.0200 0.0200 0.0200 0.0200 0.0210 | 0.0210 0.0210 0.0210 0.0210 0.0210 0.0210 0.0210 | 0.0210 | 0.0200 0.0200 0.0200 0.0200 | 0.0200 0.0200 0.0200 0.0200 0.0200 0.0200 0.0200 | 0.0200 | 0.0200 0.0200 | 0.0200
+
+Supporting Schedule: Pilot Boat Tonnage and Revenue, FY 2025-26, YTD April
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Actual Total Gross Tonnage & Monthly Surcharge Revenue (Billing), FY 2023-24 thru FY 2025-26 - April
+
+Average Tons: 27.6M per month
+
+Average Surcharge Revenue: $566K per month
+
+Dec Mar Apr May Jun Dec Jan Feb Mar Apr May
+
+FY 23-24
+
+8 Total Gross Tonnage
+
+FY 24-25
+
+Monthly Surcharge Revenue
+
+Jun
+
+Jul
+
+Aug
+
+Sep
+
+Oct
+
+Nov
+
+Dec Jan
+
+FY 25-26
+
+Feb
+
+Mar
+
+Apr
+
+BILLING DATA
+
+May
+
+Jun
+
+$1,000,000
+
+$900,000
+
+$800,000
+
+$700,000
+
+$600,000
+
+$500,000
+
+$400,000
+
+$300,000
+
+$200,000
+
+$100,000
+
+24

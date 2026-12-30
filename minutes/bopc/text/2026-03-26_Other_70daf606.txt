@@ -1,0 +1,477 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/03/22115.01-070-01_General-Arrangement-Tank-Plan_RevA_signed-1.pdf
+TITLE: 15B-05 General Arrangement and Tank Plan
+
+=== PAGE 1 ===
+              8                                                           7                                                            6                                           5                               4                                        3                                                         2                                                           1
+
+
+
+
+D                                                                                                                                                                                                                                                                                                                                                                                                             D
+
+
+
+
+C                                                                                                                     HAZARDOUS AREA @CL                                                                                                                                                                                                                                                                      C
+                                                                                                                           (MAX DIAMETER)
+
+
+
+
+                                                                                                                                           BATTERY ROOM
+                                                                                                                                                EXHAUST
+
+
+
+
+B                                                                                                                                                                                                                                                                                                                                                                                                             B
+
+
+
+
+                                                                                                                                                                               ELEVATION 1-5A
+                                                                                                                                                                               OUTBOARD PROFILE
+                                                                                                                                                                                       1/8" = 1'-0"
+
+
+
+                                             PRINCIPAL CHARACTERISTICS                                                                                           REFERENCES                                                               REVISIONS                                                                              SAN FRANCISCO BAR PILOTS
+A                                                                                                                                                                                                                                                                                                                                        SAN FRANCISCO, CALIFORNIA                                            A
+    LENGTH OVERALL ......................... 110'-2"              FUEL OIL ..................................... 8270 GAL         1. GLOSTEN DOC 22115.01-832-01, TECHNICAL SPECIFICATION, REV. A.    ZONE   REV                         DESCRIPTION                DATE       APPD
+    BEAM - MOLDED ............................ 28'-2"                                                                             2. GLOSTEN, DWG 22115.01-201-01, MACHINERY ARRANGEMENT, REV. A.
+                                                                                                                                                                                                                                                                                                                                       PILOT STATION BOAT
+    BEAM - OVER FENDERS ............... 29'-11"                   FRESH WATER ........................... 1370 GAL                                                                                            -        INITIAL RELEASE                            2024/04/05   GW                                               GENERAL ATTANGEMENT & TANK PLAN
+    DEPTH - MOLDED .......................... 12'-7"                                                                                                                                                                                                                                                                                   OUTBOARD PROFILE
+    DRAFT - MAX. ................................. 9'-0"          CREW .......................................... 4                                                                                                    MACHINERY ROOM EQUIPMENT OUTLINES
+    POWER ........................................... 2x882 bkW   PILOTS ........................................ 8                                                                                   3-5A   A         UPDATED TO MATCH REVISION A OF REFERENCE   2025/09/30   WLM                                                                                   1201 WESTERN AVENUE, SUITE 200
+                                                                                                                                                                                                                                                                                                                                                                     SEATTLE, WASHINGTON 98101
+                                                                                                                                                                                                                       2.                                                                                                                                            T [removed: contact detail] GLOSTEN.COM
+                                                                                                                                                                                                                                                                                      Digitally Signed 30-Sep-2025
+                                                                                                                                                                                                                                                                                                                     Drawn        Checked                 Approved                Date
+                                                                                                                                                                                                                                                                                                                     MAM           JMR                    WLM                         2025/09/30
+                                                                                                                                                                                                                                                                                                                     Scale               Drawing Number                   Sheet           of       Revision
+                                                                                                                                                                                                                                                                                                                     AS NOTED               22115.01-070-001                          1        5      A
+              8                                                           7                                                            6                                           5                               4                                        3                                                         2                                                           1
+
+=== PAGE 2 ===
+    8                                    7                                                                        6                                                                      5                                                    4                                                  3                                                             2                                                               1
+
+
+
+
+                                                                                                                    GALLEY HOOD                                               EXHAUST                              EXHAUST
+                                                                                                                 EXHAUST PLENUM                                              STACK P/S                           GOOSENECK                                      VL
+                                                   HAZARDOUS AREA @31'-0" ABL                                                                                                                                                                                                             ACCESS TO                                                                      LINE OF MAIN
+                                                                                                                                                                                                                                                                DN
+                                                           (EXHAUST OUTLET)                                                                                                                                                                                                               ANTI-ROLL TANK P/S                                                             DECK EDGE
+D                                            HAZARDOUS AREA @23'-2" ABL                                                                                                                                                                                                                                                                                                  (BELOW)                                                                           D
+                                                        (MAX DIAMETER)                                                                                                                                                                                                                               PILOT HOUSE DECK
+                                                                                                                                                                                                                                                            VL
+                                                                                                                                                                                                                                                            UP
+                                                                                                                                                                                                                                                                                                         PILOTHOUSE DECK
+                                                                                                           VL
+                                                                                                           DN                 HANDRAIL
+                                                                                                                                                                                                                                                                 DN
+                                                                                                                                                                                                                                                                                                            HOUSE FRONT
+                                                                                                                                                                                                                  DECKHOUSE TOP                                                                             @ MAIN DECK (BELOW)
+                                                                                                                             BATT RM
+                                                                                                                            EXHAUST
+                                                                                                                                                                                                              BOLTED
+                                                                                                                                                                                                              HATCH
+                     18             17        16             15                                            14               13                            12                       11                    10            9                  8                 7          6                     5                  4            3                            2                1                     0
+                                                                                                                                                                                                                                                            PILOTHOUSE
+                                                                                                                                                                                   HANDRAILS, TYP
+                                                                                                                                                                                                                       BATTERIES
+
+                                                    CREW'S QUARTERS
+                                                      FAN BOX/PLENUM                                                                                                                                                                                        VL
+                                                                                                                                                                                                                                                            UP
+
+
+                                                                                                                                                                                                                                                             VL                       HINGED BOARDING
+                                                                                                                                                                                                      10-PERSON                                              DN                       PLATFORM, P/S
+C                                                                                                                                                                                                  LIFERAFT, P/S                                                                                                                                                                                                                                           C
+
+
+
+
+                                                                                                                                                                                        PLAN 2-5C
+                                                                                                                                                                 PILOTHOUSE DECK & DECKHOUSE TOP
+                                                                                                                                                                                              1/8" = 1'-0"
+
+
+
+
+                                                                                                                                                                                             JASON'S
+                                                                                                                                                                                             CRADLE
+
+
+                                                                                                                                                                                             M.O.B.
+                                                                                                         M.O.B                                           COAMING                             CRANE                                                                                 AREA
+                                                                                                                                                                                                                                                                                          LANDING
+                                                                                                                                                                                                                                                            VL UP
+                                                                                                    LIFE SLING
+                                                                               9x1116
+                                                                         RPM
+                                                                         CAT
+
+
+
+
+                                                                                                    PORT
+                                                                                        TWIN DISC
+                                                                                         EC200
+
+
+
+
+                                                                                                    STBD
+                                                                               9x1116
+                                                                         RPM
+                                                                         CAT
+
+
+
+
+                                                                                                                DECK         ER                                                                                                   OPEN
+     BOARDING             FOLDING                                                                                                                                                                                                 VL DN
+                                                               AFT CONTROL                                      BOX         FAN
+    LADDER P/S            SEAT P/S
+                                                               CONSOLE P/S
+                                                                                                            VL
+
+
+
+
+                                                                                                                                                                              WSHR
+                                                                                                                                                                              DISH
+                                                                                                                        SHELVES
+        18' R.I.B.                                         HOUSE TOP                                        UP                                                                                                                                    UP
+                                                           (OVER)(P/S)
+B                                                                                                                                                                                                                                                                                                                                                                                                                                                          B
+                                                               FLUSH
+                                                               ESCAPE                                                                                                                                                                              LKR
+                                                               HATCH                                                                                                                                                                                                  FLUME TANK
+                                                                                                                                                            CABINETS
+                     18             17        16             15                                            14               13            DN              12                       11                    10            9                  8                 7              6                 5                  4            3                            2                1                     0
+                                                                                                                                                                                                                                                                                                       RAISED
+                                                                                                                                                            TRASH                                                                                                                                     ESCAPE
+                                                                                                                                                                              BOLTED HATCH                        LOUNGE/MESS
+                                                             DECK BOX                                                                                                                                                                                                                                 HATCHES
+                                                                                                                                 10 FT³
+                                                                                                                                 REFR
+
+
+
+
+                                                                                                                      DK                                                                                                   DESK                        DN
+                                                                                                                      LKR                                                               MW
+                                                       EMERGENCY PUMP
+                                                          STOWAGE BOX
+                                                                                                                                               FREEZER
+
+
+
+
+                                                                                                                                                                ICE-CREAM
+                                                                                                                                                                 FREEZER
+                                                                                                                                                22 FT³
+
+
+
+
+                                                                                                                             ER                                             COLD
+                                                                               9x1116
+                                                                         RPM
+                                                                         CAT
+
+
+
+
+                                                                                                    PORT
+
+
+
+
+                                                                                                                            FAN
+                                                                                        TWIN DISC
+
+
+
+
+                                                                                                                                                                            WELL
+                                                                                         EC200
+
+
+
+
+                     FLUSH ESCAPE
+                                                                                                    STBD
+                                                                               9x1116
+                                                                         RPM
+                                                                         CAT
+
+
+
+
+                            HATCH
+
+                                                                  CREW'S QUARTERS
+                                                                  AIR INTAKE (OVER)                                                                      COAMING                                                                                            VL UP                  LANDING AR
+                                                                                                                                                                                                                                                                                                EA
+
+
+
+
+                                                                                                                                                                                                                                                                           BOARDING
+                                                                                                                                                                                                                                                                           PLATFORM
+                                                                                                                                                                                                                                                                           OVER P/S                                                                                            SAN FRANCISCO BAR PILOTS
+A                                                                                                                                                                                                                                                                                                                                                                                     SAN FRANCISCO, CALIFORNIA                                            A
+                                                                                                                                                                                         PLAN 2-5A
+                                                                                                                                                                                             MAIN DECK                                                                                                                                                                              PILOT STATION BOAT
+                                                                                                                                                                                              1/8" = 1'-0"                                                                                                                                                                 GENERAL ATTANGEMENT & TANK PLAN
+                                                                                                                                                                                                                                                                                                                                                                                  MAIN DECK & ABOVE
+                                                                                                                                                                                                                                                                                                                                                                                                                  1201 WESTERN AVENUE, SUITE 200
+                                                                                                                                                                                                                                                                                                                                                                                                                  SEATTLE, WASHINGTON 98101
+                                                                                                                                                                                                                                                                                                                           Digitally Signed 30-Sep-2025                                                           T [removed: contact detail] GLOSTEN.COM
+                                                                                                                                                                                                                                                                                                                                                              Drawn            Checked                 Approved                Date
+                                                                                                                                                                                                                                                                                                                                                              MAM               JMR                    WLM                         2025/09/30
+                                                                                                                                                                                                                                                                                                                                                              Scale                   Drawing Number                   Sheet           of       Revision
+                                                                                                                                                                                                                                                                                                                                                              AS NOTED                   22115.01-070-001                          2        5      A
+    8                                    7                                                                        6                                                                      5                                                    4                                                  3                                                             2                                                               1
+
+=== PAGE 3 ===
+    8                               7                                                       6                                                   5                                                       4                                           3                                                                   2                                                             1
+
+
+
+
+D                                                                                                                                                                                                                                                                                                                                                                                                                 D
+
+
+
+
+                                                                                                            FIREPUMPS
+                                                                                        FO FILTER, P/S
+                                                                                                                                                                       LO TANK        WORKBENCH
+                                                                                   DEF TRANSFER                                                              MSD       (ABV)
+                                                                                        PUMP, P/S
+                STEERING HPU
+        AUXILIARY HPU
+
+C                                                                                                                    DEF                                                                                                                                                                                           WASHER/DRYER                                                                                   C
+                                                  POTABLE                                 DAY TK                      TK
+
+
+                                                                                                                                                                                                                         (1)                                                                                                                          BILGE PUMP
+                                                     SHELF                         SHELF                                                                                                                        WC
+
+
+
+
+                                                                                                         VENT
+                                                                                                         (ABV)
+                                                                                                                                                                                               VL                                      SETTEE                                                                                                         (BELOW)
+                                                          (1)             LKR       (1)                                                                                                                                                                 LKR
+
+                                                                                                                                                                   200 kW                                                                                WT
+                                                   CREW S.R.                    CREW                                                  MAIN                         GENSET
+                                                                                                                                                                                                            L                  (8) PILOT BERTHS
+                                                                                                 LKR                                                                                                                                                    DOOR
+                                                                                 S.R.                                                ENGINE
+                                                  BOOKS
+                   STEERING                                                                                                                                                          BATTERY                                                                                                                                               FOREPEAK
+                                                                VL                         ANTE-                  BILGE PUMP                                                                                                                                                                                 ANCHOR
+                  GEAR ROOM                                                                                      TYP (BELOW)                                                          ROOM                               (1)             (2)
+                                                                                                                                                                                                                                                                                  STORES                                                     VOID
+                                                                                           ROOM                                                                                                                                                                                                                 ROPE
+                                                      WC                  PASSAGE                                                                                                                               UP
+                                                                                                                                                                                                                                                              VL       VL
+                                                                                                                           ENGINE ROOM
+                18           17              16                      15            14       UP         13                  12              11                  10                9                  8                7             6            5                  4                  3                            2              1                     0
+                                                                                                                                                                                                                         (1)             (2)
+                        HELM PUMP
+
+
+
+
+                                                                                                                                                                                                                                                                       SHELVING
+                                                  BOOKS                         CREW                                                  MAIN
+                                                                                                 LKR
+                                                    CREW S.R.                    S.R.                                                ENGINE                        200 kW
+                                        VL                                                                                                                         GENSET             DC SWBD
+                                                                                                                                                                                                                                                                                                   CO2
+                                                                                                         VENT
+                                                                                                         (ABV)
+
+
+
+
+                                                          (1)                       (1)                                                                                          BOLTED                                                SETTEE           LKR
+                                                                          LKR                                                                                                    HATCH
+                                                     SHELF                         SHELF
+                                                                                                                                                                                 (ABV)                          WC       (1)
+
+
+B                                                                                                                                                                                    AC SWBD                                                                                                                                                                                                                      B
+                                                  POTABLE                                 DAY TK
+                                                                                                                     DEF                                               XFMR
+                                                                                                                      TK
+
+
+             POTABLE WATER
+                 EQUIPMENT
+                                                                                                         AIR RECEIVER
+                                                                                                                 (ABV)          CHILLERS
+
+
+
+
+                                                                                                                                                PLAN 3-5A
+                                                                                                                                            BELOW MAIN DECK                 A
+                                                                                                                                                    1/8" = 1'-0"
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                      SAN FRANCISCO BAR PILOTS
+A                                                                                                                                                                                                                                                                                                                                            SAN FRANCISCO, CALIFORNIA                                            A
+                                                                                                                                                                                                                                                                                                                                           PILOT STATION BOAT
+                                                                                                                                                                                                                                                                                                                                  GENERAL ATTANGEMENT & TANK PLAN
+                                                                                                                                                                                                                                                                                                                                          BELOW MAIN DECK
+                                                                                                                                                                                                                                                                                                                                                                         1201 WESTERN AVENUE, SUITE 200
+                                                                                                                                                                                                                                                                                                                                                                         SEATTLE, WASHINGTON 98101
+                                                                                                                                                                                                                                                                                    Digitally Signed 30-Sep-2025                                                         T [removed: contact detail] GLOSTEN.COM
+                                                                                                                                                                                                                                                                                                                       Drawn          Checked                 Approved                Date
+                                                                                                                                                                                                                                                                                                                       MAM             JMR                    WLM                         2025/09/30
+                                                                                                                                                                                                                                                                                                                       Scale                 Drawing Number                   Sheet           of       Revision
+                                                                                                                                                                                                                                                                                                                       AS NOTED                 22115.01-070-001                          3        5      A
+    8                               7                                                       6                                                   5                                                       4                                           3                                                                   2                                                             1
+
+=== PAGE 4 ===
+    8        7                                 6                                        5                                            4                                                3                                         2                                                           1
+
+
+
+
+D                                                                                                                                                                                                                                                                                                                       D
+
+
+
+
+C                                                                                                                                                                                                                                                                                                                       C
+                         HAZARDOUS AREA @CL
+                              (MAX DIAMETER)
+
+
+
+
+                                                   BATTERY ROOM
+                                                        EXHAUST
+
+
+
+
+                                                                                                                                                          FLUME TANK
+                                                                                                           LOUNGE
+
+                                                                                                                                                    LKR       LKR
+                                                                                                                                                                                          LKR
+                                                                                                                          BATTERY                                    PILOT BERTHING
+B
+                                                                     DEF   ENGINE                                          ROOM
+                                                                                                                                                                                                        STORES                                     VOID                                                                 B
+                                                                      TK
+                            PASSAGE        ANTE-                            ROOM                                                     ANTE-
+                    WC                                                                                                                              PILOT BERTHING
+         STEERING                          ROOM                                                                               BATT   ROOM                            PILOT BERTHING
+
+                                                                                MAIN                       GENSET
+        GEAR ROOM                                                              ENGINE
+                                                                                                                GRATING
+                                                           GRATING
+
+
+                                                                                                                                         FUEL OIL
+                                                                                                                                           (P/S)
+                                                                                                                           VOID
+
+
+
+
+                                                                                    GREY WATER (P)
+                                                                                       SEWAGE (S)
+
+
+
+
+                                                                                    ELEVATION 4-5A
+                                                                                     INBOARD PROFILE
+                                                                                            1/8" = 1'-0"
+                                                                                                                                                                                                                                           SAN FRANCISCO BAR PILOTS
+A                                                                                                                                                                                                                                                  SAN FRANCISCO, CALIFORNIA                                            A
+                                                                                                                                                                                                                                                 PILOT STATION BOAT
+                                                                                                                                                                                                                                          GENERAL ATTANGEMENT & TANK PLAN
+                                                                                                                                                                                                                                                  INBOARD PROFILE
+                                                                                                                                                                                                                                                                               1201 WESTERN AVENUE, SUITE 200
+                                                                                                                                                                                                                                                                               SEATTLE, WASHINGTON 98101
+                                                                                                                                                                                                Digitally Signed 30-Sep-2025                                                   T [removed: contact detail] GLOSTEN.COM
+                                                                                                                                                                                                                               Drawn        Checked                 Approved                Date
+                                                                                                                                                                                                                               MAM           JMR                    WLM                         2025/09/30
+                                                                                                                                                                                                                               Scale               Drawing Number                   Sheet           of       Revision
+                                                                                                                                                                                                                               AS NOTED               22115.01-070-001                          4        5      A
+    8        7                                 6                                        5                                            4                                                3                                         2                                                           1
+
+=== PAGE 5 ===
+              8                                             7                                            6                                     5                                        4                                         3                                             2                                                            1
+
+
+
+
+D                                                                                                                                                                                                                                                                                                                                                                        D
+
+
+
+
+C                                                                                                                                                                                                                                                                                                                                                                        C
+
+
+
+
+B                                                                                                                                                                                                                                                                                                                                                                        B
+
+
+
+
+                                                                                                                                               PLAN 5-5B
+                                                                                                                                            TANK ARRANGEMENT
+                                                                                                                                                   1/8" = 1'-0"
+
+
+                                         FUEL OIL STORAGE & DAY TANKS                                                                                               MISCELLANEOUS TANKS                                                                                                   GENERAL NOTES
+       TANK                 DESCRIPTION            SPEC.           CAPACITY                CENTER (FT)                FSM           TANK             DESCRIPTION       SPEC.      CAPACITY                  CENTER (FT)                FSM    1. ORIGIN (0,0,0) IS FRAME 0 AT BASE LINE.
+                                                  GRAVITY        GAL       LT     VCG         TCG            LCG     LT-FT                                            GRAVITY   GAL       LT       VCG         TCG        LCG         LT-FT       VCG IS MEASURED ABOVE BASE LINE.
+                                                                                                                                                                                                                                                  TCG IS MEASURED OFF CENTER LINE (P) PORT OR (S) STARBOARD.
+    FODB.P           FUEL OIL DOUBLE BOTTOM (P)    0.78         2884.3    8.38    45.27a      6.01p          5.14    23.4    LO.P            LUBE OIL (P)              0.924    87.2        0.3    57.65a     11.48p      11.38        0          LCG MESURED AFT OF FRAME 0.
+                                                                                                                                                                                                                                              2. CAPACITIES AND CENTERS ARE AT 100% LOAD.
+    FODB.S           FUEL OIL DOUBLE BOTTOM (S)    0.78         2884.3    8.38    45.27a      6.01s          5.14    23.4    WASTEOIL.P      WASTE OIL TANK (P)        0.924    293.8       1.01   53.13a      4.34p       3.8         0.3    3. FREE SURFACE MOMENTS (FSM) ARE AT MAXIMUM.
+                                                                                                                                                                                                                                              4. STRUCTURAL ALLOWANCE 1.5%
+    FODAY.S          FUEL OIL DAY TANK (S)         0.78         1251.1    3.64    77.03a     10.69s          10.81    1      PW.S            POTABLE WATER TANK (S)      1      688.5       2.57   88.66a     10.51s      12.43        0.6
+
+    FODAY.P          FUEL OIL DAY TANK (P)         0.78         1251.1    3.64    77.03a     10.69p          10.81    1      PW.P            POTABLE WATER TANK (P)      1      688.5       2.57   88.66a     10.51p      12.43        0.6
+                                                                                                                                                                                                                                                                                            SAN FRANCISCO BAR PILOTS
+    TOTAL FUEL OIL                                              8270.8    24.0                                               GW.P            GREY WATER TANK (P)       1.025    360.1       1.38   53.14a      1.42p      3.52         0.3                                                          SAN FRANCISCO, CALIFORNIA
+A                                                                                                                                                                                                                                                                                                                                                                        A
+                                                                                                                             SEWAGE.S        SEWAGE TANK (S)           1.08     653.9       2.63   53.13a      2.73s      3.64         3.1                                                        PILOT STATION BOAT
+                                                                                                                             DEFSTORAGE.S    DEF STORAGE TANK (S)      1.093    484.6       1.97   69.67a     10.47s      10.07        0.8                                                 GENERAL ATTANGEMENT & TANK PLAN
+                                                   ANTI-ROLL TANK                                                                                                                                                                                                                                TANK CAPACITY PLAN
+                                                                                                                             DEFSTORAGE.P    DEF STORAGE TANK (P)      1.093    484.6       1.97   69.67a     10.47p      10.07        0.8
+       TANK                 DESCRIPTION            SPEC.           CAPACITY                CENTER (FT)                FSM                                                                                                                                                                                                       1201 WESTERN AVENUE, SUITE 200
+                                                  GRAVITY        GAL       LT     VCG         TCG            LCG     LT-FT   DEFSERVICE.S    DEF SERVICE TANK (S)      1.093    43.3        0.18   69.51a      3.58s      12.43        0                                                                                        SEATTLE, WASHINGTON 98101
+                                                                                                                                                                                                                                                Digitally Signed 30-Sep-2025                                                    T [removed: contact detail] GLOSTEN.COM
+                                                                                                                                                                                                                                                                               Drawn         Checked                 Approved                Date
+     ROLLTK.C              FLUME TANK (C)            1          6945.4    25.88   33.48a        0            18.18   191.1   DEFSERVICE.P    DEF SERVICE TANK (P)      1.093    43.3        0.18   69.51a      3.58p      12.43        0
+                                                                                                                                                                                                                                                                               MAM            JMR                    WLM                         2025/09/30
+                                                                                                                                                                                                                                                                               Scale                Drawing Number                   Sheet           of       Revision
+                                                                                                                                                                                                                                                                               AS NOTED                22115.01-070-001                          5        5      A
+              8                                             7                                            6                                     5                                        4                                         3                                             2                                                            1

@@ -1,0 +1,37 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/09/7-02-2025-09-25-Rolling_24mos_PDF_August-2025.pdf
+TITLE: 7B Rolling_24mos
+
+=== PAGE 1 ===
+SAN FRANCISCO BAR PILOTS
+ROLLING 24 MONTHS - SHIP MOVEMENTS
+END AUGUST 2025
+
+                                                                                                                                                                                                                         TOTAL Rolling
+                         Sep-23 Oct-23 Nov-23 Dec-23 Jan-24 Feb-24 Mar-24 Apr-24 May-24 Jun-24 Jul-24 Aug-24 Sep-24 Oct-24 Nov-24 Dec-24 Jan-25 Feb-25 Mar-25 Apr-25 May-25 Jun-25                       Jul-25 Aug-25     12 MOS
+BAR CROSSINGS               492    502    443    442    451    431    458    463    475    480   440     475    467   464     454    471    418    390    477   456    486     456                         485    470         5,494
+BAY MOVES                   125    125    134    147    136    160    134    110    136    120   126     116    124   127     140    141    143    126    125   132    150     130                         111    106         1,555
+RIVER MOVES                  55     50     48     33     38     31     40     56     47     54     44     60     42     34     46     44     38     37     38     61     42     44                           45     44          515
+TOTAL                      672    677    625    622    625    622    632    629    658    654   610     651    633   625     640    656    599     553    640   649    678     630                         641    620         7,564
+
+                                                                   ROLLING 24 MONTHS - BAR CROSSINGS, BAY AND RIVER MOVES
+
+800
+
+700
+
+600
+
+500
+
+400
+
+300
+
+200
+
+100
+
+  0
+      Sep-23    Oct-23     Nov-23   Dec-23   Jan-24   Feb-24   Mar-24   Apr-24   May-24   Jun-24   Jul-24   Aug-24   Sep-24   Oct-24   Nov-24   Dec-24   Jan-25   Feb-25   Mar-25   Apr-25   May-25   Jun-25   Jul-25    Aug-25
+
+                                                                         BAR CROSSINGS                BAY MOVES               RIVER MOVES                TOTAL             Linear (TOTAL )

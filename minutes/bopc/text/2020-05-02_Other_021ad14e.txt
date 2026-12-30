@@ -1,0 +1,68 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/12/5.2-2020-Nav-Tech-Cost-Breakdown-R.pdf
+TITLE: 12C 2 – 2020 Nav Tech Cost Breakdown
+
+=== PAGE 1 ===
+SFBP Navigation Technology Cost Breakdown                                                                              11/25/2020
+
+
+SEAiq       Pilot Enterprise Software              62 Route Pilot System (RPS) Use rs + 12 Prec ision Docking System (PDS) Use rs
+                                                                                   Supporting Docu ments
+
+
+
+
+                                                     }
+            8/2020 - 7/2023:          79920.00                lnvoice_2322_from_Sakhalin_LLC .pdf
+            74 users - 3 years                                Payment confirmation_ Invoice 2322a (Sakhalin, LLC).pdf
+                                                              Payment confirmation_ Invoice 2322b (Sakhalin, LLC) .pdf
+VERIZON
+Hardware 62 iPads - Route Pilot System                                    SEAiq Software
+                                                                          PDS                12960
+            Each iPad                                                     RPS                66960
+            Unit Price                  1049.99                           total       r 79920
+            Apple Care 2 year            129.97
+            CA local sales tax            28 .75                                   Supportin g Do cum ents
+
+            CA state sales tax            69.00               VZW iPad Receipts x 62.pdf
+            Unit Total                  1277.71               VZW BilISummary_2020 0814 to 0913.pdf
+                                                              Payment Confirmation_Verizon inv#9862789161.pdf
+            x 62 units                79218.02
+            E-Waste Fee                   20.00
+            62 Unit Total             79238 .02
+
+
+                                                                                   Supporting Documents
+
+            62 x $100 credit            6200.00        } - VZW BilISummary_2020 1014 to 1113.pdf
+            (Verizon service agreement discount)
+
+
+             otal Hardware Cost       73038 .02
+
+
+Data Plan   62 Route Pilot iPads + 12 Precision Docking System iPads = 74 Total Devices
+Fees                                                                               Supporting Documents
+
+
+
+
+                                                     }
+            Sept 2020 Data Fees         2553.01               VZW BreakdownTotalCharges 2020 0913 .pdf
+            Oct 2020 Data Fees          1481.77               VZW BilISummary_2020 0814 to 0913.pdf
+            Nov 2020 Data Fees          1485.92               VZW BilISummary_2020 0914 to 1013.pdf
+                         Total Paid     5520.70               VZW BilISummary_2020 1014 to 1113.pdf
+
+
+            Dec 2020 Data Fees          1485.00 est
+            Jan 2021 Data Fees          1485.00 est                       Data Fees
+            Feb 2021 Data Fees          1485.00 est                       PDS             2818.91
+            Mar 2021 Data Fees          1485.00 est                       RPS           14581.79
+            Apr 2021 Data Fees          1485.00 est                       total       ( 17400.70
+            May 2021 Data Fees          1485.00 est
+            June 2021 Data Fees         1485.00 est
+            July 2021 Data Fees         1485.00 est
+            Balance of 1 yr Data      11880.00 est
+                                                                                        Software             Data
+            Total Data 1 Year         17400.70                            PDS           12960.00             2818.91
+                                                                          RPS           66960.00        14581.79
+                                                                                        79920.00        17400.70

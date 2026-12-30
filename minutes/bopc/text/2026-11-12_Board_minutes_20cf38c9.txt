@@ -1,0 +1,841 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/12/2026-11-12-Board-Minutes_DRAFT.pdf
+TITLE: DRAFT Board Minutes (from 11/12/2026 meeting)
+
+=== PAGE 1 ===
+ State of California
+
+ Board of Pilot Commissioners
+ for the Bays of San Francisco, San Pablo, and Suisun
+
+ Minutes of the Meeting of the Board of Pilot Commissioners
+ held on November 12, 2026, at 9:30 a.m.
+ Members of the public are encouraged to participate in meetings of the Board, either in
+ person or via telephone.
+
+ Location:
+ Board of Pilot Commissioners
+ 660 Davis Street
+ San Francisco, California 94111
+
+ To participate via telephone please use:
+ [removed: contact detail]
+ Access Code:
+ 4310981#
+
+
+
+
+                SERVING THE PEOPLE OF CALIFORNIA SINCE 1850
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              0
+
+=== PAGE 2 ===
+                       Board of Pilot Commissioners (Board or BOPC)
+                    for the Bays of San Francisco, San Pablo, and Suisun
+                                        Board Meeting
+                          Thursday, November 12, 2026, at 9:30 a.m.
+
+                                    Board Meeting Minutes
+
+ATTENDANCE
+
+Board Members Present (in person)
+Captain William Benedict, Pilot Member
+Captain Robert Carr, Pilot Member
+Christine Casey, Designee for the Secretary of the California State Transportation Agency (CalSTA)
+Joanne Hayes-White, Vice President, Public Member
+Captain Lynn Korwatch, Dry Cargo Industry Member
+Sam Rodriguez, Public Member
+Karen Tynan, President, Public Member
+
+Board Members Absent
+Captain Roy Mathur, Wet Cargo Industry Member
+
+Board Staff Present (in person)
+Allen Garfinkle, Executive Director
+Alethea Wong, Licensing and Training Programs Manager
+Greg Shepherd, Records Management and Program Support Coordinator
+Mari Ayala, Board Administrative Coordinator
+Patrick Tuck, Board Counsel
+
+Identified Public Present (in person and by phone)
+Captain John Carlier, San Francisco Bar Pilots (SFBP) President and Port Agent
+Mike Jacob, Pacific Merchant Shipping Association (PMSA) President and General Counsel
+Captain Anne McIntyre, SFBP Business Director
+Kevin Baldwin, SFBP General Counsel
+Devin Goodman, Department of Justice (DOJ) Deputy Attorney General
+Captain Paul Ruff, Pilot Evaluation Committee (PEC) Chair (by phone)
+Hemant Patel, Department of Transportation (DOT) Information Technology Supervisor II
+Tam Phan, DOT Information Technology Manager I
+
+
+
+
+   Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              1
+
+=== PAGE 3 ===
+OPEN MEETING
+1. Call to Order and Roll Call. (President Tynan)
+   President Tynan called the meeting to order at 9:31 a.m. Board Administrative
+   Coordinator Ayala called the roll and confirmed a quorum.
+2. Public comments on matters on the agenda or not on the agenda.
+   Mr. Jacob shared that he would be leaving the Board meeting early to attend the Harbor
+   Safety Committee meeting. At this meeting, he planned to raise PMSA’s concerns about
+   the safety and regulation of barge-mounted emissions control systems, specifically the
+   booms and related equipment used to capture diesel exhaust from docked vessels.
+   Mr. Jacob provided the Board with a summary of his planned remarks to the Harbor
+   Safety Committee. Key points included:
+   •   On October 5, 2025, an exhaust-capture boom at the Port of Hueneme collapsed
+       onto the deck of a car carrier (Ro/Ro), narrowly missing several people. The boom
+       caused significant damage to the vessel, piercing a hole in the vessel. There was no
+       cargo damage.
+   •   The Port of Hueneme boom collapse exposed a dangerous failure in California’s
+       environmental regulation.
+   •   The United States Coast Guard (USCG) has been investigating this and other
+       unmanned barge boom failures (including a similar incident in Benicia in
+       September 2026). There have been three similar boom failures at different barges
+       recently; twice with the same company and once with a different company.
+   •   The USCG and California Department of Industrial Relations, Division of
+       Occupational Safety and Health (Cal/OSHA) regulate some aspects of barges but
+       there are numerous issues that neither cover. This gap exists due to a regulatory
+       transition loophole stemming from how the equipment is identified.
+   •   This safety regulation gap has become apparent from the clear pattern of recent
+       safety issues.
+   •   Numerous vessels have been avoiding barges due to fear of property damage (such
+       as exposed piping and spills).
+   •   The safety concerns and regulation gap need to be discussed and resolved.
+   President Tynan asked when Mr. Jacob could provide additional updates regarding the
+   barge safety concerns.
+   Mr. Jacob stated that he will provide an update at the December Board meeting and
+   pilots will be informed through harbor safety participation as well.
+Commissioner Korwatch requested the industry update for agenda item 18 be moved up,
+since Mr. Jacob would be leaving early. The Board agreed to this suggestion and Mr. Jacob
+provided an update on behalf of PMSA.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                 2
+
+=== PAGE 4 ===
+18. Stakeholders’ report on subjects that may be of interest to the Board, including
+    reports on shipping activity regionally and within the Board’s jurisdiction, and the
+    status of the next pilot build. (Mike Jacob, PMSA / Captain Anne McIntyre, SFBP)
+   Mr. Jacob reported on behalf of PMSA that:
+   •   Shipping volumes:
+       o The combined ports of Los Angeles and Long Beach set records for container
+         traffic last month but this did not translate to increases for the Port of Oakland.
+       o The moves for the Port of Oakland were similar to last year.
+       o There have been some congestion issues with rail shipping.
+       o The Port of Los Angeles has been having issues, but they are not expected to
+         translate to shipping reductions.
+       o Strong global shipping volumes are anticipated through the end of the year.
+   Commissioner Korwatch asked if the increased shipping in Southern California has
+   contributed to the flat shipping in the San Francisco Bay area.
+   Mr. Jacob stated that the Ports of Seattle and Tacoma were impacted by the increased
+   shipping in Southern California, but the San Francisco Bay area ports were not
+   impacted because rail shipments are not as heavily used here as they are in the Ports
+   of Seattle and Tacoma.
+3. Review and approval of Board meeting minutes. (President Tynan)
+   Possible Board action to approve the minutes of the Board meeting held on
+   October 22, 2026.
+   Commissioner Carr stated that he had emailed minor non-substantive changes that
+   were integrated into the draft minutes.
+   MOTION: Commissioner Carr moved to approve the draft October 22, 2026, Board
+           meeting minutes. Commissioner Hayes-White seconded the motion.
+   VOTE:   YES: Benedict, Carr, Hayes-White, Korwatch, Rodriguez, Tynan.
+           NO: None.
+           ABSTAIN: None.
+   ACTION: The motion was approved.
+4. President Announcements and Activities. (President Tynan)
+   None.
+5. Commissioner Announcements and Activities. (Commissioners)
+   Commissioner Carr stated that he attended the orientation meeting with Executive
+   Director Garfinkle to introduce the new marine investigators to operations of the Board.
+6. Report on Maritime Workforce Development meeting held by the City of San
+   Francisco and California Labor Agency (Commissioner Rodriguez)
+   Commissioner Rodriguez requested Executive Director Garfinkle share the documents
+   he sent on November 12, 2026:
+   •   “Activation Plan for Transportation Electrification”: This report was presented to the
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                  3
+
+=== PAGE 5 ===
+       Maritime Workforce Development meeting (held the prior week). This public
+       attachment can be shared on the Board website. Governor Newsom allocated over
+       $1.2 billion to this effort. On page 62 of this report, there is a maritime job growth
+       analysis classified by occupation.
+   •   “City of Vallejo A Strategic Plan for Maritime Revitalization”: A report focused on
+       innovative maritime workforce development (with a focus of 60% on land and 40%
+       on water). Caltrans was involved in the input and study for this report.
+7. Directors’ Report. (Executive Director Garfinkle / Assistant Director Millspaugh)
+   Summary of the report presented by Executive Director Garfinkle, including activities
+   and correspondence since the last Board meeting, pilot licensing matters, Board
+   surcharge reporting, and pension fiduciary matters. A copy of the full report, including all
+   supporting documents referenced herein, is available for review at the Board office upon
+   request.
+   A) Correspondence and activities since the Board meeting held on
+      October 22, 2026.
+       Since the Board meeting of October 22, 2026, the following activities and
+       correspondence have occurred:
+       •   On October 29, 2026, the Office of Administrative Law (OAL) notified Board staff
+           that the recommended revisions to the Pilot Trainee Training Program
+           regulations, Section 214 of Title 7 California Code of regulations, were approved.
+           The revised regulations will become effective on January 1, 2027. Among other
+           minor changes, this revision changes the trainee probation period from 12
+           months to 18 months.
+       •   On October 30, 2026, Board staff hosted an orientation meeting for the Board’s
+           maritime investigators, to give the investigators a chance to learn more about the
+           Board’s incident review processes and discuss issues that affect their work.
+           Executive Director Garfinkle thanked Commissioner Carr and Kevin Baldwin for
+           attending.
+       •   On November 4, 2026, Board staff received a summary of a First Circuit decision
+           related to pilot association liability, in which the court upheld that an association
+           is not vicariously liable for a pilot’s negligent navigation unless it controls how the
+           pilot navigates.
+       •   The November 2026 Harbor Safety Committee meeting is being held at the same
+           time as the November Board meeting
+       •   Lastly, just this morning, Board staff received the USCG Significant Port Safety
+           and Security Cases report for October 2026. In October 2026, there were a total
+           of 12 maritime casualties. Among the marine casualties for deep draft vessels,
+           there were two losses of propulsion and one equipment failure, caused by
+           electrical or mechanical component malfunctions.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                     4
+
+=== PAGE 6 ===
+   B) Report on Pilot Licensing Matters, Board Surcharges, and Report of the
+      Pension Fiduciary.
+      LICENSING:
+      Since the October 22, 2026, Board meeting, the Board issued license renewals to
+      two Board licensees: Captains Freese and Meyer.
+      BOARD SURCHARGES:
+      The following is a summary of surcharge billing and collection activity for
+      October 2026:
+      •   TOTAL BILLED AMOUNT: $820,369.
+          This amount was comprised of the following surcharge amounts:
+          o Board Operations Surcharge: $232,014
+          o Pilot Training Surcharge: $30,550
+          o Trainee Training Surcharge: $18,330
+          o Pilot Boat Surcharge: $539,475
+      •   TOTAL CASH COLLECTED AND REMITTED TO THE BOARD: $957,524.
+          This amount was comprised of the following surcharge amounts:
+          o Board Operations Surcharge: $263,551
+          o Pilot Training Surcharge: $32,691
+          o Trainee Training Surcharge: $19,615
+          o Pilot Boat Surcharge: $641,666
+      •   KEY OBSERVATIONS:
+          o Cash collected was $137,155 higher than the billed amount for the month.
+          o The variance is consistent with normal billing and payment cycle activity and
+            is largely determined by the speed with which shipping companies’ accounts
+            payable departments process invoice payments.
+      OCTOBER 2026 PENSION FINANCIAL SUMMARY:
+      •   For October 2026, the cash collected by SFBP was $255,036 higher than the
+          amount distributed to pension plan participants.
+          o Billed Amount: $1,307,418
+          o Cash Collected: $1,562,454
+      •   Surcharge Rate for the Quarter: $0.04847 per gross registered ton
+      •   Rolling Look Back Period: July 2025 through June 2026
+      •   Monthly Tonnage: 26,973,769 tons
+      •   Monthly Administrative Costs: $3,170
+      •   Amount Distributed to Pension Beneficiaries: $1,304,248
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              5
+
+=== PAGE 7 ===
+      •   Total Monthly Target Rates: $1,319,740
+      •   Amount Under Target Baselined on Surcharge Billing: $(12,321)
+      ADDITIONAL DETAILS:
+      •   Total Active Pensioners as of October 31, 2026: 85.
+      •   Most Recent Cost of Living Adjustment (COLA) Increase: April 1, 2026.
+   Commissioner Rodriguez asked if pension beneficiaries were underpaid when the
+   amount was under the baseline.
+   Executive Director Garfinkle stated that target rates were set every quarter utilizing a
+   lookback period of one year of tonnage. The tonnage of the lookback is averaged,
+   applied to the total pension target, and the surcharge is set to meet the target. If the
+   average tonnage for a month falls below the average for the lookback period, the
+   payments are less than the target and if the tonnage is greater than the average for the
+   lookback period, the payments exceed the target. Additionally, recently a pensioner
+   reviewed their pension payments over the last 20 years, and they found that pension
+   payments averaged within 2% of their target.
+   C) SFBP Report of Board Surcharges with Billing and Cash Summary Reports.
+      The Board document was included in the meeting packet to show that Executive
+      Director Garfinkle approved the wire transfer of surcharge funds.
+   D) Report on legislative activities and contractual matters.
+      LEGISLATIVE ACTIVITIES
+      Executive Director Garfinkle (for Assistant Director Millspaugh) reported that Board
+      staff are not currently tracking any bills. The California Legislature will return for the
+      2027–2028 Regular Session on Monday, December 7, 2026.
+      CONTRACTUAL MATTERS
+      Executive Director Garfinkle (for Assistant Director Millspaugh) reported on the
+      status of the following contractual matters:
+      •   Information Technology Modernization Project (ITMP) Information Technology
+          (IT) Solution Request for Proposal (RFP) (Contract # 25M900005): Board staff
+          have not yet received notification regarding the status of the California
+          Department of Technology’s (CDT) review of Project Approval Lifecycle (PAL)
+          Stage 4 Project Readiness and Approval (S4PRA). PAL Stage 4 documents
+          were submitted to CDT on October 7, 2026. Board staff have communicated with
+          CDT and the Department of Finance (DOF) and anticipate receiving an update
+          soon. Upon approval, CDT’s Office of Statewide Technology Procurement will
+          execute the contact, which staff continue to anticipate will occur in November
+          2026.
+      •   Pilot Continuing Education Contract (Contract # To Be Determined): Board staff
+          initially developed an informal survey to assess the ability of facilities providing
+          manned model training to meet Board requirements.
+          Following consultation with the California Highway Patrol's (CHP) Contract Unit
+          and internal discussion, the decision was made to move from an informal survey
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                    6
+
+=== PAGE 8 ===
+          to a formal Request for Information (RFI) which will more effectively support the
+          contract process with the Department of General Services (DGS) when seeking
+          contract approval. Staff are using the work completed on the informal survey to
+          develop the RFI. CHP has advised that review will take two to four weeks. Board
+          staff anticipate releasing the RFI in mid-December 2026.
+      •   Inter-Agency Agreement for Pilot Boat Audit – State Controller’s Office (SCO)
+          (Contract # To Be Determined): Board staff have drafted a Scope of Work
+          (SOW). The draft SOW has been submitted to SCO for their review and
+          comment. Board staff anticipate the agreement will be finalized in January 2027.
+      •   Inter-Agency Agreement for ITMP Implementation Support – Caltrans (Contract #
+          To Be Determined): Upon execution of the contract for an ITMP IT solution,
+          Board staff will develop a SOW for Caltrans staff support toward the
+          implementation of the IT Solution. Board staff anticipate the agreement will be
+          finalized in February 2027.
+      ITMP:
+      As previously reported, Board staff continue to await final review of PAL Stage 4 and
+      the subsequent award of the contract for an IT solution. Upon execution of an
+      agreement, staff anticipate an aggressive implementation timeline, with the solution
+      targeted for deployment by July 2027. Board staff will coordinate implementation
+      efforts with a project team comprising the selected vendor, Caltrans staff providing
+      IT implementation support, and CalSTA staff providing IT project management
+      support.
+      FACILITIES:
+      Board staff continue to work with DGS toward the identification of office space, as
+      the current lease expires in August 2027. DGS employs an in-depth process to vet
+      appropriate facilities and negotiate competitive pricing. Three entities responded to
+      the RFP DGS released in September 2026, and DGS has countered each proposal.
+      Once those responses are received, DGS will perform a cost analysis and advise
+      the Board which entity best fulfills the RFP requirements at the most competitive
+      price. As previously reported, the current property was solicited under this RFP.
+      DGS has estimated a minimum of one year lead time for site identification,
+      permitting, and tenant improvements.
+   Regarding the update Executive Director Garfinkle gave at the beginning of the
+   Directors’ report (agenda item 7A), for October 29, 2026, Commissioner Carr stated that
+   it was a relief to see the revisions to the Pilot Trainee Training Program regulations,
+   Section 214 were approved. Former Commissioner Nyborg spent many years working
+   with Board Counsel to ensure there would be an appropriate probation period for
+   trainees.
+   Commissioner Carr and President Tynan stated that they were happy the revision was
+   finally approved.
+   President Tynan asked if the revised probation period would impact the existing trainee
+   and if the trainee contract would have to be revised to cite the new probation timeline.
+   Board Counsel Tuck stated that, no, the current trainee would not be impacted. The 18-
+   month probation period would start with trainees who join the program January 1, 2027
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026               7
+
+=== PAGE 9 ===
+   or later. The trainee contract language has been revised to include the new probation
+   timeline for trainees that start on or after January 1, 2027.
+8. Port Agent’s Report. (Port Agent Carlier)
+   A) Monthly report on Port Agent updates, including: a list of pilots who have
+      been Absent for Medical Reasons (AFMR) and any Minimum Rest Period
+      (MRP) exceptions, Fatigue Risk Mitigation Report, SFBP Pilot Boat Report, and
+      vessel moves.
+      Port Agent Carlier reported that as of November 12, 2026:
+      •   Absent for Medical Reasons (AFMR)
+          The following pilots were AFMR, and their initial absence dates were:
+          [removed: personal health detail, see original]
+          o Captain Slack since October 28, 2026.
+          o Captain Weber since November 6, 2026.
+      •   Recommended Minimum Rest Period (MRP) Exceptions
+          The SFBP continuously monitors the dispatch list for possible 12-hour MRP
+          exceptions. If the potential exception is likely to result in a rest period of less than
+          10 hours, mitigating measures are employed. These measures include, but are
+          not limited to, suspending continuing professional development protocols,
+          cancelling scheduled meetings or Committee assignments, cancelling previously
+          granted compensation time requests, deferring scheduled training sessions, or
+          calling in off-watch pilots.
+      •   Fatigue Risk Mitigation Report
+          o There are currently 52 licensees on the SFBP roster.
+          o Work periods over 12 hours: 21 occurrences, none exceeded 14 hours.
+          o Night work periods over 10 hours without rest opportunity: Four occurrences.
+          o Night work periods over 18 hours in a 72-hour period: None.
+          o Rest periods of less than 12 hours (MRPs): Five occurrences. The minimum
+            rest period was 10.9 hours.
+   B) Monthly report on SFBP ship piloting business activity.
+      Port Agent Carlier reported that, as of November 12, 2026:
+      •   The status of each of the SFBP-owned pilot boats was reported as:
+          o Pilot Vessel (P/V) CALIFORNIA, DRAKE, GOLDEN GATE, PITTSBURG, and
+            SAN FRANCISCO: normal operations.
+      •   Billed vessel moves, for October 2026, were as follows:
+          o Bar Crossings: 479
+          o Bay Moves: 108
+          o River Moves: 52
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                     8
+
+=== PAGE 10 ===
+          o Total Moves: 639
+      •   Total Gross Registered Tonnage (GRT): 27 million.
+      •   When comparing the same period in 2025, total moves were down 0.8% and
+          GRT was down 1.2%.
+      Board Members and attendees discussed considering AFMR when calculating risk
+      mitigation. Key points included:
+      •   CalSTA Ex-Officio Member Casey asked if the Fatigue Risk Management
+          System (FRMS) should account for active working pilots instead of just pilots on
+          the books, since there are several pilots currently listed under AFMR, leaving
+          only 49 working pilots until they are deemed fit for duty (should AFMR pilots be
+          excluded from the risk mitigation count?).
+      •   Port Agent Carlier stated that SFBP has adjusted pilot schedules to account for
+          the pilots who are AFMR. The number of pilots who are AFMR is minimal, so it
+          does not dramatically impact coverage. In the last couple of years, there has only
+          been one pilot out on extended leave, and it was only six months. It has been
+          several years since there were as many as five pilots out at once. The FRMS
+          was put in place in 2024, and adjustments can be made as needed.
+      •   Executive Director Garfinkle stated that Board staff track the number of pilots on
+          medical leave, but others may be unavailable as well - excused for Committee
+          work and other absences.
+      Board Members and attendees discussed holiday shifts. Key points included:
+      •   President Tynan asked if the SFBP made pilots work the extra shifts on holidays.
+      •   Port Agent Carlier stated that no, some pilots volunteered for the shifts.
+      •   Captain McIntyre stated that SFBP has been following the fatigue regulations
+          and if there were issues it would show in their reports. If any improvement is
+          needed, the focus should be on reducing the time it takes for the University of
+          California San Francisco (UCSF) to approve a Fit for Duty (FFD) determination
+          because pilots are often approved by their primary care physicians long before
+          UCSF approves their return to work.
+   C) Monthly confidential written report of licensed pilots who have been Absent
+      for Medical Reasons (AFMR).
+      The Board may go into closed session to discuss the confidential contents of
+      the Port Agent’s report and other relevant confidential medical information, as
+      authorized by Harbors and Navigation Code (HNC) section 1157.1.
+      None.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                9
+
+=== PAGE 11 ===
+9. Pilot Evaluation Committee Report (PEC). (Committee Chair Ruff)
+   PEC Chair Ruff reported by phone on behalf of the PEC.
+   A) Report on the Pilot Evaluation Committee (PEC) meeting held on
+      November 4, 2026.
+      A summary of items discussed and acted on by the PEC under Agenda Item A, as
+      presented by PEC Chair Ruff, is presented below. A copy of the full report materials,
+      including all supporting documents referenced herein, is available for review at the
+      Board office upon request.
+         PEC MEETING – November 4, 2026
+         The PEC met on Wednesday, November 4, 2026, at 7:30 a.m. The members
+         present were Captains Ruff, Stultz, Bridgman, and Wehr. Executive Director
+         Garfinkle joined the PEC in open session from 7:35 a.m. to 7:47 a.m.
+         •   OPEN SESSION
+             During the open session, the PEC addressed the following matters:
+             o Minutes: The PEC approved the minutes from the prior meeting.
+             o Correspondence received since last PEC meeting, including two phone
+               calls from pilots praising Captain Roberts’ performance on jobs done with
+               them.
+             o Two trainees will be starting, including their orientations, on
+               January 5, 2027.
+             The open session concluded at 7:47 a.m., at which time the PEC moved into
+             closed session.
+         •   CLOSED SESSION REPORT OUT
+             o The PEC reviewed the Pilot Trainee Training Program pilot trainee
+               evaluation cards and monthly progress reports.
+             o There is one active trainee in the program: Captain Roberts. His training
+               time in the program is 15 months. He is observing, performing part
+               handling, and handling ships under the direct supervision of a licensed
+               San Francisco bar pilot.
+             o Captain Roberts holds a First-Class Pilotage (FCP) unlimited
+               endorsement for all areas within the Board’s jurisdiction.
+             o In individual closed session meetings, he talked about issues and/or
+               difficulties encountered, and the PEC attempted to provide strategies to
+               help advance Captain Roberts’ training.
+         •   OPEN SESSION
+             o The next PEC meeting is scheduled for January 20, 2027, at 7:30 a.m. in
+               this office.
+             o On November 4, 2026, the PEC meeting was adjourned at 8:45 a.m.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              10
+
+=== PAGE 12 ===
+   B) Possible PEC recommendation to place one or more Pilot Trainee Training
+      Program trainees on probation, and/or suspend or dismiss one or more
+      trainees from the program. Possible Board action to place one or more Pilot
+      Trainee Training Program trainees on or off probation, and/or suspend or
+      dismiss one or more trainees from the program.
+      The Board may go into closed session to discuss any confidential portions of
+      the PEC Chair’s report and/or other relevant confidential personal information
+      of a pilot or trainee, as authorized by HNC section 1157.1.
+      None.
+   C) Possible PEC recommendation as to whether a trainee has, or trainees have,
+      successfully completed the Pilot Trainee Training Program.
+      Possible Board action to award a Certificate of Completion to a trainee or
+      trainees who has/have completed the Pilot Trainee Training Program.
+      None.
+   D) Possible recommendation from the Executive Director for the Board to issue a
+      state pilot license to a trainee or trainees who hold a Certificate of Completion
+      from the Pilot Trainee Training Program.
+      Possible Board action to accept a recommendation from the Executive
+      Director that a trainee or trainees holding a Certificate of Completion from the
+      Pilot Trainee Training Program be licensed as a state-licensed pilot, and issue
+      said state license.
+      None.
+10. Reported Safety Standard Violations. (Executive Director Garfinkle)
+   (Reported safety standard violations occurring up to the start of the meeting will
+   be included.)
+   Executive Director Garfinkle stated that there were no safety violations between the
+   October and November Board meetings.
+   Commissioner Korwatch stated that ladder issue reported in the October 2026 meeting
+   was resolved. (Captain Weber reported a ship with uneven ladder rungs.)
+   Executive Director Garfinkle stated that issue was resolved the same day it was
+   reported. The ship was attended by both a Board Investigator and the USCG domestic
+   inspection team. The crew said the ladder was faulty and that they replaced it.
+11. Reported Piloting Events from the Incident Review Committee (IRC). (Executive
+    Director Garfinkle / Vice President Hayes-White)
+   (Reportable piloting events occurring up to the start of the meeting will be
+   included.)
+   None.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              11
+
+=== PAGE 13 ===
+12. Update on the status of the Board’s recommended revisions to the Pilot Trainee
+    Training Program regulations, Section 214 of Title 7 California Code of
+    Regulations. (Executive Director Garfinkle)
+   Executive Director Garfinkle stated that the revisions would go into effect on
+   January 1, 2027.
+   Board Counsel Tuck stated that the trainee contract was revised to reference an 18-
+   month probation period in conformance with the updated regulation (previously 12
+   months).
+   Executive Director Garfinkle stated that January 5, 2027, is the projected new trainee
+   orientation date.
+13. Update and discussion on the status of the Board’s Information Technology
+    Modernization Project (ITMP). (Assistant Director Millspaugh)
+   Executive Director Garfinkle stated that Board staff are waiting for CDT to approve PAL
+   stage 4, and then everything will move forward based off that approval. This issue is
+   being tracked at the cabinet level. Secretary Omishakin is very interested in getting the
+   project through before the end of his term. Board staff are hopeful that the contract will
+   be signed before the next Board meeting.
+14. Discussion regarding the date of the 2027 Board Workshop meeting.
+    (Commissioner Carr)
+   Commissioner Carr stated that the 2027 Board Workshop meeting date was voted on
+   and set (in the previous Board meeting) to follow the March 25, 2027 Board meeting.
+   The Committee has not worked on a calendar of events. No further action has been
+   taken since the October 2026 Board meeting.
+   Commissioner Korwatch stated that March 2027 was chosen in the hopes that the
+   Board would have new Commissioners by then.
+   Board Counsel Tuck encouraged Commissioners to suggest topics for the 2027 Board
+   Workshop and Commissioner Carr stated that suggestions could be submitted to
+   Assistant Director Millspaugh.
+   Executive Director Garfinkle stated that he communicated with the Governor’s
+   appointment office to ensure they are aware of all Board vacancies and that they are
+   filled in a timely manner. Board Member renewal applications, including one for
+   Commissioner Mathur, are in place.
+   Captain McIntyre stated that two pilot candidates already have interviews scheduled so
+   SFBP is hopeful one of them will be appointed as a new Board Commissioner before
+   the end of Governor Newsom’s term.
+   Executive Director Garfinkle stated that the Governor’s term ends at noon on the first
+   working day of the year.
+   Commissioner Rodriguez stated that there is a history of Governors making last-minute
+   appointments, with one Governor appointing 200 people at once.
+Recess began at 10:31 a.m.
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026               12
+
+=== PAGE 14 ===
+Meeting resumed at 10:45 a.m.
+15. Update and discussion on the status of the Board’s current office facilities and
+    the process toward identifying new office facilities. (Assistant Director
+    Millspaugh)
+   Executive Director Garfinkle discussed the details with the Commissioners. He stated
+   that he was hopeful the current facility would respond to the Request for Proposals in a
+   positive manner. All three locations being considered are in San Francisco. The statute
+   requires the Board offices be in San Francisco or Alameda County.
+16. Finance Committee Report. (Commissioner Rodriguez)
+   A) Report on the Finance Committee meeting held on November 9, 2026.
+      Commissioner Rodriguez stated, as chair of the Finance Committee, that a Finance
+      Committee meeting was held on November 9, 2026. In attendance was
+      Commissioner Rodriguez, Captain McIntyre, and Mr. Jacob. During the meeting, the
+      Committee decided:
+      a. The Finance Committee recommended that the Board Operations Surcharge rate
+         remain unchanged, currently at 6.5% of all pilotage revenue.
+      b. The Finance Committee recommended that the Trainee Training Surcharge rate
+         be changed from $30 per trainee per move to $40 per trainee per move, effective
+         January 1, 2027.
+      c. The Finance Committee recommended that the Pilot Continuing Education
+         Surcharge rate be changed from $50 per move to $45 per move, effective
+         January 1, 2027.
+      d. The Finance Committee recommended that the Pilot Boat Surcharge rate remain
+         unchanged, currently at $0.020 per gross registered ton.
+   Captain McIntyre stated that the pilot boat projected fund balance would be $26.97
+   million; which aligns with the cost of the new boat.
+   B) Finance Committee recommendations to the Board on the following Board
+      surcharges.
+      a. To adjust or not to adjust the Board Operations Surcharge rate (currently at
+         6.50% of all pilotage fees).
+         Possible Board action to adjust the Board Operations Surcharge rate.
+         None.
+      b. To adjust or not, adjust the Pilot Trainee Training Surcharge rate (currently
+         at $30/trainee/move).
+         Possible Board action to adjust the Pilot Trainee Training Surcharge rate.
+         Commissioner Korwatch asked if increasing the surcharge rate would increase
+         the trainee stipend.
+         President Tynan asked if the money the trainee received is a set amount.
+         Executive Director Garfinkle stated that the Finance Committee proposed
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026              13
+
+=== PAGE 15 ===
+         adjusting the surcharge because there are currently fewer active trainees,
+         resulting in less incoming funds, since the surcharge is charged per trainee per
+         move. The trainee stipend is a set amount that does not change when the
+         surcharge rate is adjusted. He stated that it would be a good idea to start a
+         separate process to increase the stipend amount because the current trainee
+         stipend is $8,500 but the Washington State Board of Pilotage Commissioners
+         pays their trainees $9,500 a month.
+         MOTION:          Commissioner Carr moved to increase the Trainee Training
+                          Surcharge rate from $30 per trainee per move, to $40 per
+                          trainee per move, effective January 1, 2027. Commissioner
+                          Korwatch seconded the motion.
+         VOTE:            YES: Benedict, Carr, Hayes-White, Korwatch, Rodriguez, and
+                          Tynan.
+                          NO: None.
+                          ABSTAIN: None.
+         ACTION:          The motion was approved.
+      c. To adjust or not, adjust the Pilot Continuing Education Surcharge rate
+         (currently at $50 per move).
+         Possible Board action to adjust the Pilot Continuing Education Surcharge
+         rate.
+         MOTION:          Commissioner Benedict moved to decrease the Pilot Continuing
+                          Education Surcharge rate from $50 per move, to $45 per move,
+                          effective January 1, 2027. Commissioner Hayes-White
+                          seconded the motion.
+         VOTE:            YES: Benedict, Carr, Hayes-White, Korwatch, Rodriguez, and
+                          Tynan.
+                          NO: None.
+                          ABSTAIN: None.
+         ACTION:          The motion was approved.
+      d. To adjust or not, adjust the Pilot Boat Surcharge rate (currently at $0.020
+         per gross registered ton).
+         Possible Board action to adjust the Pilot Boat Surcharge rate.
+         None.
+17. Discussion of exempting payment by SFBP of Board Operations Surcharges for
+   training vessels exempt from pilotage fees and surcharges under Harbors and
+   Navigation Code, Section 1193. (Captain Anne Mcintyre)
+   Possible Board action to direct Board staff to pursue statutory changes to
+   exempt SFBP from paying Board Operations Surcharges on vessels exempt from
+   pilotage fees and surcharges under Harbors and Navigation Code, Section 1193,
+   or related Board action.
+   Captain McIntyre stated that SFBP donates pilot services for training vessels exempt
+   from surcharges. Since existing legislation does not exempt Board Operations
+   surcharges from those vessels, and the SFBP accounting software does not
+   accommodate selecting out just one surcharge, SFBP ends up paying the Board all the
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026             14
+
+=== PAGE 16 ===
+   surcharges. SFBP would like the statute revised so donated pilot services provided to
+   training vessels do not require the submittal of Board Operations surcharge payments.
+   Board Members and attendees discussed exempting payment by SFBP of Board
+   Operations surcharges for training vessels exempt from pilotage fees and surcharges
+   under Harbors and Navigation Code, section 1193. Discussion points included:
+   •   President Tynan stated that, in addition to providing services and paying surcharges,
+       the SFBP also covers the cost of fuel consumed to offer the free pilot services.
+   •   Captain McIntyre stated that the SFBP is happy to donate the costs of fuel and pilot
+       services for the training vessels that come through six times a year; but questioned
+       the need to collect Board surcharges for the donated services. She stated that the
+       training vessels provided a good training opportunity, but the surcharge invoices
+       added up to almost $7,000.
+   •   Commissioner Benedict asked if this was a common practice among other Ports.
+   •   Captain McIntyre stated that Oregon waived the fees for training vessels but
+       required notice of training vessels 30 days in advance.
+   •   Commissioner Benedict asked if many training vessels come through the Bay.
+   •   Captain McIntyre stated that there are a handful per year, including a Mexican
+       training vessel and the California Polytechnic State University Maritime Academy
+       (Cal Poly Maritime Academy) training vessel. She also stated it would be nice to
+       have a process to make clean transactions for this donated time.
+   •   President Tynan agreed with the idea of a clean transaction process.
+   •   Commissioner Korwatch asked what military vessels did regarding the surcharges.
+   •   Captain McIntyre said military vessels pay the surcharges.
+   •   Commissioner Rodriguez asked how much the SFBP has been paying for
+       surcharges per training vessel.
+   •   Captain McIntyre stated that SFBP pays approximately $5,000 in surcharges [for all
+       surcharges collected, not just Board Operations] per training vessel [SFBP is only
+       required to collect and remit the Board Operations Surcharge].
+   •   Commissioner Hayes-White asked if the desired exemption would be a case by case
+       or sweeping exemption for training vessels.
+   •   Captain McIntyre stated that it would be best to have a sweeping exemption for
+       training vessels and SFBP would like the Board’s support for amending the existing
+       legislation.
+   •   President Tynan agreed that it didn’t make sense to be charged for a donation.
+   •   CalSTA Ex-Officio Member Casey stated that the legislation being prepared for the
+       upcoming year looks very different and minimal because of the change to a new
+       administration. New legislation must be introduced by January 10, 2027. CalSTA Ex-
+       Officio Member Casey stated that it would also be best if SFBP was willing to carry
+       the proposal for legislative revision since the SFBP is well versed in the existing
+       relevant legislation.
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                15
+
+=== PAGE 17 ===
+   •   Board Counsel Tuck stated that the legislation in question was initially passed when
+       the Board Operations surcharge was only 2.4% but it is 6.5% now.
+   •   Commissioner Kowatch suggested a vote.
+   •   Board Counsel Tuck stated that a vote is not needed to direct staff.
+   •   Commissioner Carr requested staff prepare the numbers comparing the price
+       difference from exempting payment by SFBP of Board Operations surcharges for
+       training vessels exempt from pilotage fees and surcharges under Harbors and
+       Navigation Code, section 1193.
+   •   President Tynan suggested including it on the December 2026 agenda (with a
+       document prepared by Board staff to present the monetary impact calculation).
+   •   Executive Director Garfinkle stated that, in addition to the Board’s vote of support,
+       SFBP could also piggyback the revision on other legislative cleanups.
+   •   Commissioner Rodriguez asked if it was customary for the SFBP to bring every
+       legislative proposal they drafted for the Board’s input.
+   •   Captain McIntyre stated that the SFBP has presented every legislative change
+       proposal (that the SFBP has written) to the Board since she began as the SFBP
+       Business Director but that did not mean all legislative changes from the past (before
+       her time) and future would be presented to the Board. If the SFBP supported
+       something the Board did not (such as controversial issues), they could still submit
+       proposals to the Legislature, but they want to garner the Board’s support whenever
+       possible.
+   •   President Tynan requested Board staff prepare a Board document to present the
+       monetary difference (for exempting surcharges for training ships) in the December
+       2026 Board meeting.
+   •   Executive Director Garfinkle stated that Board staff could work with SFBP to identify
+       the surcharge impact.
+   •   President Tynan requested the agenda item be retained on the December 2026
+       Board meeting agenda with fleshed out numbers so the Board can vote to support
+       SFBP’s request or not after reviewing the numbers.
+18. Stakeholders’ report on subjects that may be of interest to the Board, including
+    reports on shipping activity regionally and within the Board’s jurisdiction, and the
+    status of the next pilot build. (Mike Jacob, Pacific Merchant Shipping Association
+    (PMSA) / Captain Anne McIntyre, SFBP)
+   This item was revisited so that Captain McIntyre could provide SFBP’s report. Captain
+   McIntyre reported that:
+   •   SFBP shares PMSA’s concerns about the safe operation of barge-mounted
+       emissions control systems, specifically the booms and related equipment used to
+       capture diesel exhaust from docked vessels. Captain McIntyre noted that these
+       concerns are shared by terminals and ship operators. SFBP believes the
+       investigation into the October 2026 incident is a step in the right direction.
+   •   SFBP anticipates that shipping for 2026 will finish with totals similar to 2025.
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                  16
+
+=== PAGE 18 ===
+   •   Construction of the new pilot boat has been progressing. The yard has begun
+       welding pieces together, but it does not look like boat yet. The anticipated delivery
+       date is still April 2028.
+Board Counsel Tuck stated that there were no substantive updates required for agenda
+item 19, so Board Members did not go into a closed session.
+19. Closed session for the Board to confer with legal counsel regarding pending
+    litigation against the Board involving a former licensee. (Board Counsel)
+   The Board is authorized to discuss this matter in a closed session pursuant to
+   the Bagley-Keene Open Meeting Act, Government Code section 11126,
+   subdivisions (e)(1) and (e)(2)(A).
+   None.
+20. Proposals for the next Board meeting agenda. (President Tynan)
+   The next Board meeting was announced and confirmed for December 10, 2026, to be
+   followed by the SFBP Holiday Open House.
+   President Tynan asked if the agenda item for the 2027 Board Workshop should be kept
+   on the December 2026 Board meeting agenda.
+   Commissioner Carr stated that agenda item 14, for the 2027 Board Workshop, could be
+   removed from the December 2026 agenda and reintroduced in the January or February
+   2027 Board meeting agendas.
+   All other November 2026 Board agenda items should be kept on the December 2026
+   Board agenda, including agenda item 17 (regarding surcharges for training vessels).
+21. Comments by public and Commissioners on matters not on the agenda.
+   President Tynan asked if the SFBP would gather to build bicycles to give to children
+   again this year.
+   Captain McIntyre stated that the bicycle assembly is scheduled for December 5, 2026.
+   All are welcome and attendees are encouraged to bring a tool bag for assembling the
+   bicycles, but there would also be tools available.
+22. Adjournment.
+   President Tynan adjourned the meeting at 11:22 a.m.
+Submitted by:
+
+
+
+Allen Garfinkle
+Executive Director
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026                17
+
+=== PAGE 19 ===
+ACRONYM INDEX
+
+ Acronyms / Abbreviations     Definition
+ AFMR                         Absent For Medical Reasons
+ BOPC/Board                   Board of Pilot Commissioners
+ Cal/OSHA                     California Department of Industrial Relations, Division of
+                              Occupational Safety and Health
+ Cal Poly                     The California Polytechnic State University
+ CalSTA                       The California State Transportation Agency
+ CARB                         The California Air Resources Board
+ CDT                          The California Department of Technology
+ CHP                          The California Highway Patrol
+ COLA                         Cost of Living Adjustment
+ DGS                          The Department of General Services
+ DOF                          The Department of Finance
+ DOJ                          The Department of Justice
+ DOT                          The Department of Transportation
+ FCP                          First-Class Pilotage (test)
+ FFD                          Fit For Duty
+ FRMS                         Fatigue Risk Management System
+ GRT                          Gross Registered Tons
+ HNC                          Harbors and Navigation Code
+ IRC                          Incident Review Committee
+ IT                           Information Technology
+ ITMP                         Information Technology Modernization Project
+ MRP                          Minimum Rest Period (12 hours)
+ OAL                          The Office of Administrative Law
+ PAL                          Project Approval Lifecycle
+ PEC                          Pilot Evaluation Committee
+ PMSA                         The Pacific Merchant Shipping Association
+ P/V                          Pilot Vessel
+ RFI                          Request for Information
+ RFP                          Request for Proposal
+ RoRo                         Roll-on/Roll-off vessel
+ S4PRA                        Stage 4 Project Readiness and Approval
+ SCO                          The State Controller’s Office
+ SOW                          Scope of Work
+ SFBP                         San Francisco Bar Pilots
+ UCSF                         The University of California San Francisco
+ USCG                         United States Coast Guard
+
+This and other documents for this meeting can be found on the Board’s website
+www.bopc.ca.gov.
+
+
+
+
+Board of Pilot Commissioners | Board Meeting Minutes | November 12, 2026             18

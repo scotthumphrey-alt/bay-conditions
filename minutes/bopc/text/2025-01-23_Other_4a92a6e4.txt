@@ -1,0 +1,162 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/04/6A-06-2025-01-23-SFBP-CARB-Extension_Redacted-a11y.pdf
+TITLE: 6A-06 2025-01-23 SFBP CARB Extension_Redacted
+
+=== PAGE 1 ===
+From:                Garfinkle, Allen@BOPC
+To:                  Wong, Alethea@BOPC; McNeill, Mari@BOPC; Shepherd, Greg@BOPC
+Subject:             FW: SFBP CARB Extension
+Date:                Thursday, December 19, 2024 3:16:02 PM
+Attachments:         FAB24-148 - SF Bar Pilots E3.pdf
+
+
+For the January Board meeting ED correspondence report.
+
+Allen Garfinkle
+Executive Director
+Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and Suisun
+660 Davis Street, San Francisco, California 94111
+
+Phone: [removed: contact detail]
+Fax: [removed: contact detail]
+
+
+From: [removed]
+Sent: Thursday, December 19, 2024 2:35 PM
+To: Garfinkle, Allen@BOPC                                               ; Millspaugh, Matthew@BOPC
+                                   ; Tynan, Karen                                            ; Casey,
+Christine@CalSTA
+Subject: SFBP CARB Extension
+
+EXTERNAL EMAIL. Links/attachments may not be safe.
+Hi Everyone,
+We rec’d notification today that the extension is approved – document attached.
+Happy Holidays!
+Anne
+
+=== PAGE 2 ===
+December 19, 2024
+[removed]
+San Francisco Bar Pilots
+9 Embarcadero, #119a
+San Francisco, California 94111
+Dear Ms. McIntyre,
+This letter is in response to the application San Francisco Bar Pilots submitted to the
+California Air Resources Board (CARB) on May 24, 2024, requesting Extension E3 under the
+Commercial Harbor Craft Regulation (CHC Regulation), as set forth in California Code of
+Regulations, title 17, section 93118.5. As provided in California Code of Regulations, title 17,
+subsection (e)(12)(E)3., CARB’s Executive Ofﬁcer (EO) may grant an applicant a single
+two-year compliance extension, which is renewable, to the compliance date set forth in
+subsection (e)(12) if the applicant demonstrates compliance with the criteria set forth in
+subsection (e)(12)(E)3.b.
+The application submitted for this extension request is based on the criteria of subsection
+(e)(12)(E)3.b., which requires the applicant to demonstrate that there are no suitable engines
+or CARB-veriﬁed Level 3 diesel particulate ﬁlters (DPFs) that can physically ﬁt within the
+existing vessel structure, and that no modiﬁcations can be made to the vessel structure
+without compromising its structural integrity or stability, in order to meet the requirements
+of subsection (e)(12). Additionally, the applicant must demonstrate that removing the vessel
+from service and replacing it with a newly acquired vessel equipped with compliant engines
+by the compliance deadline is ﬁnancially infeasible.
+The application submitted by San Francisco Bar Pilots included a study to evaluate the
+technical feasibility of repowering (replacing) the engines on their three station vessels,
+including addition of a DPF retroﬁt once CARB-veriﬁed Level 3 marine DPFs are available,
+indicating that no modiﬁcations are feasible to repower and retroﬁt the vessels. The
+application also included three years of tax documents and supporting ﬁnancial information
+submitted to CARB for ﬁnancial analysis.
+CARB staff have reviewed San Francisco Bar Pilots’ request, and the EO has
+determined that the request meets the criteria in California Code of Regulations, title
+17, section 93118.5(e)(12)(E)3. CARB is therefore approving San Francisco Bar Pilots’
+request for a two-year compliance extension for engines onboard San Francisco Bar
+Pilots’ vessels P/V California with Unique Vessel Identiﬁer (UVI) CARB02061,
+P/V San Francisco with UVI CARB02060, and P/V Drake with UVI CARB02214. The
+engines receiving the two-year extensions are listed in Table 1 on the following page.
+
+
+
+
+arb.ca.gov           1001 I Street • P.O. Box 2815 • Sacramento, California 95812   [removed: contact detail]
+
+=== PAGE 3 ===
+San Francisco Bar Pilots
+December 19, 2024
+Page 2
+
+Table 1: Engines on Pilot Vessels Included in San Francisco Bar Pilots’ E3 Extension
+Request
+
+Vv I E = Engine | Rated d Current Extended
+esse > Brake- fea Compliance | Compliance
+Name / Denied
+Horsepower Date Date
+
+PV . Main1 2000 1100 Approved | 12/31/2024 | 12/31/2026
+California
+P/V .
+
+. . Main2 2000 1100 Approved | 12/31/2024 | 12/31/2026
+California
+P/V
+
+. . Aux1 2000 125 Approved | 12/31/2024 | 12/31/2026
+California
+P/V
+
+. . Aux2 2000 125 Approved | 12/31/2024 | 12/31/2026
+California
+P/V San rant | 20 1100 Approved | 12/31/2024 | 12/31/2026
+Francisco
+P/V San rane] 20 1100 Approved | 12/31/2024 | 12/31/2026
+Francisco
+
+PV San Aux1 2000 125 Approved | 12/31/2024 | 12/31/2026
+
+Francisco
+
+ind San Aux2 2000 125 Approved | 12/31/2024 | 12/31/2026
+rancisco
+
+P/V Drake 2008 1100 Approved | 12/31/2025 | 12/31/2027
+
+P/V Drake 2008 1100 Approved | 12/31/2025 | 12/31/2027
+
+P/V Drake jauxt | 2008 125 | Approved 12/31/2025 | 12/31/2027
+P/V Drake jaw | 2008 125 | Approved 12/31/2025 | 12/31/2027
+
+
+=== PAGE 4 ===
+San Francisco Bar Pilots
+December 19, 2024
+Page 3
+
+CARB’s contractor, the American Bureau of Shipping (ABS), performed a third-party
+evaluation of the technical feasibility study submitted by the San Francisco Bar Pilots.
+ABS determined, and CARB staff agrees with ABS, that it is technically infeasible to repower
+and retroﬁt the existing vessels, as no suitable, currently available, Tier 4 engines or
+compatible DPFs can physically ﬁt into the existing vessel structure.
+CARB staff conducted a ﬁnancial analysis to evaluate the conclusion submitted by the
+San Francisco Bar Pilots that replacing the three pilot vessels by their compliance dates is
+ﬁnancially infeasible. CARB staff used an economic modeling program provided by the
+U.S. Environmental Protection Agency known as ABEL. This publicly available model uses
+data from various ﬁnancial information including three years of tax documents. ABEL then
+provides an economic analysis and the probability of a company’s ability to purchase
+compliant equipment (if used in the context of regulation implementation).
+The ABEL model performs tests to determine a company’s cash ﬂow, debt capacity, and
+other economic indicators. CARB staff’s analysis of the ﬁnancial documents provided by the
+San Francisco Bar Pilots combined with data from ABEL shows insufﬁcient cash ﬂow to afford
+the purchase of three compliant vessels by the compliance deadlines referenced in Table 1.
+Please note that compliance extensions are not transferable to a subsequent owner upon
+the sale of an engine or vessel. The applicant may apply for additional two-year extensions
+no later than 9 months and no earlier than 12 months before the expiration of the prior
+extension.
+For more information about CARB’s CHC Regulation, please visit CARB’s CHC Website. If
+you have any questions, please contact the Commercial Harbor Craft team at
+harborcraft@arb.ca.gov.
+Sincerely,
+
+
+
+
+Bonnie Soriano, Chief, Freight Activity Branch, Transportation and Toxics Division
+cc:     Tracy Haynes, Staff Air Pollution Specialist, Freight Activity Branch
+        Babak Pazokifard, Manager, Freight Technology Section
+        Zhenlei Wang, Air Resources Engineer, Freight Technology Section
+        Troy Weber, Air Pollution Specialist, Freight Technology Section

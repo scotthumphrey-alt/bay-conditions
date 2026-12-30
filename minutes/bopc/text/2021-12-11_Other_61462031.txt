@@ -1,0 +1,166 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2022/02/3-Draft-fatigue-regulations-12.11.2021_R.pdf
+TITLE: Draft fatigue regulations 12.11.2021
+
+=== PAGE 1 ===
+                     DRAFT FATIGUE REGULATIONS
+                          (December 11, 2021)
+
+                [Additions in underlining. Deletions in strikeover]
+
+
+§ 202. Other Definitions.
+
+ ***
+
+ (m) “FRMS” means fatigue risk management system.
+
+[subsequent definitions re-alphabetized]
+
+§ 210. Incident Review Process.
+
+ ***
+
+  (c) The written report developed by the Incident Review Committee relating to the
+incident, misconduct or other matter shall include but need not be limited to:
+
+ ***
+
+ (12) An assessment of whether fatigue contributed the incident.
+
+§ 214. Pilot Trainee Training Program.
+
+ ***
+
+ (b) The training program prescribed herein shall include the following topics:
+
+ ***
+
+  (24) The causes and hazards of fatigue, the means of avoiding or alleviating
+fatigue, and the right and responsibility of a pilot not to proceed with an
+assignment if the pilot feels impaired by fatigue.
+
+
+
+
+                                           1
+
+=== PAGE 2 ===
+§ 215. Pilot Training.
+
+ ***
+
+ (b) The training program for each pilot shall consist of two parts:
+
+ ***
+
+  (2) Attend a combination course at least five days in length completed at least once
+every five years covering at least the following topics:
+
+ ***
+
+  (E) The causes and hazards of fatigue, the means of avoiding or alleviating fatigue,
+and effective strategies to prevent fatigue while on duty the right and responsibility
+of a pilot not to proceed with an assignment if the pilot feels impaired by fatigue.
+
+§ 218.1. Fatigue Risk Management.
+  (a) This section implements section 1196.5 of the Code, which requires the
+Board to evaluate factors that contribute to pilot fatigue and to adopt regulations
+that will prevent pilot fatigue and thereby ensure the safe operation of vessels.
+  (b) The Port Agent shall prepare and submit to the Board for review and approval
+a fatigue risk management system. The FRMS proposed by the Port Agent shall
+include the specific restrictions on work hours and rest periods mandated by this
+section. The FRMS shall also include the additional elements specified in this
+section. Subject to Board approval, the content of these elements is committed in
+the first instance to the Port Agent. Requiring initial development of the FRMS by
+the Port Agent is based on the premise that the Port Agent is most familiar with the
+day-to-day operations of the pilots and is well situated to evaluate what fatigue-
+management measures will or won’t work in the context of what the pilots do and
+how they do it.
+  (c) Pilots are limited to a maximum work period of 14 hours. A work period
+starts at the time a pilot would need to report to San Francisco Bar Pilots
+headquarters to begin an assignment and ends at the time a pilot, having completed
+the last of one or more assignments, would arrive back at SFBP headquarters. The
+Port Agent may include in the FRMS a maximum work period less than 14 hours,
+stating the rationale for the shorter work period. The Port Agent shall report
+monthly in writing to the Board instances of work periods in excess of 12 hours.
+  (d) Pilots are limited to a maximum night work period of 12 hours without a rest
+opportunity on the offshore station boat between assignments. A night work period
+
+                                          2
+
+=== PAGE 3 ===
+is any work period that includes all or any portion of the hours between 12:00 a.m.
+and 6:00 a.m. The Port Agent may include in the FRMS a maximum night work
+period less than 12 hours, stating the rationale for the shorter night work period.
+The Port Agent shall report monthly in writing to the Board instances of night
+work periods in excess of 10 hours without a rest opportunity on the offshore
+station boat between assignments.
+  (e) Pilots are limited to a maximum of 18 night-time hours worked in any
+72-hour period. A night-time hour is any whole or partial hour worked between
+12:00 a.m. and 6:00 a.m. If a pilot has reached the 18-hour limit, the Port Agent
+shall not assign that pilot to work in any night work period that would include a
+night-time hour worked prior to 6:00 a.m. of the calendar day next following the
+calendar day on which the 18-hour limit was reached. The Port Agent may include
+in the FRMS a limit lower than 18 hours of night-time hours worked in any 72-
+hour period, stating the rationale for the lower limit. The Port Agent shall report
+monthly in writing to the Board the number assignments made in which a pilot was
+assigned to work in a night work period that included a night-time hour worked
+prior to 6:00 a.m. of the calendar day next following the calendar day on which the
+18-hour limit was reached.
+  (f) Pilots are limited to 15 consecutive days on-call. The Port Agent may include
+in the FRMS a protocol for providing pilots who are on-call for 14 or 15
+consecutive days a rest break at or around the midpoint of the 14- or 15-day period,
+stating the rationale for the protocol.
+  (g) The minimum rest period for pilots between work periods is 10 hours. The
+Port Agent shall report monthly in writing to the Board the number and duration of
+rest periods of less than 12 hours.
+  (h) Concerning each of the requirements set forth in subsections (c) through (g),
+circumstances may arise upon or adjacent to waters under the Board’s jurisdiction
+that pose an immediate threat of harm to persons, property, vessels, or the marine
+environment. When, in the opinion of the Port Agent, there is reasonable cause to
+believe that the risk of harm to persons, property, vessels, or the marine
+environment exceeds the risks associated with (1) extending work periods, (2)
+making assignments exceeding the limits on night-time hours, (3) extending the
+number of consecutive days on call, or (4) authorizing exceptions to the minimum
+rest period, the Port Agent may depart from the limitations set forth in subsections
+(c) through (g). For each such departure, the Port Agent shall report monthly in
+writing to the Board the fact of the departure and the circumstances and reasons
+therefor.
+  (i) The Port Agent shall include the following elements in the FRMS:
+  (1) A plan regarding assignment of off-call pilots that minimizes disruption of
+their recovery rest periods.
+
+                                         3
+
+=== PAGE 4 ===
+  (2) Information for pilots, dispatchers, and pilot vessel crews with respect to an
+appropriate recovery period after awakening. The Combination Course provided
+for under Section 215 shall include this topic.
+  (3) Minimum advance notice to the San Francisco Bar Pilots by those ordering
+pilot services, thereby increasing the predictability of pilot schedules.
+  (4) A plan to use various measures to increase the number of pilots available on
+the board at any given time.
+  (5) A plan to educate pilots on the importance of reporting fatigue and removing
+themselves from the roster when they are significantly fatigued.
+  (6) A plan whereby the Pilot Evaluation Committee will educate pilot trainees
+concerning the causes and hazards of fatigue, the means of avoiding or alleviating
+fatigue, and their right and responsibility not to proceed with an assignment if they
+believe they are impaired by fatigue.
+  (7) Measures to mitigate pilot fatigue occasioned by long-distance travel to and
+from mandated training. The Port Agent shall consider:
+  (A) Delaying a pilot’s return to the board following travel.
+  (B) A travel mode that would minimize the number of travel segments, minimize
+total travel time, and enhance rest opportunities, including whether travel by air
+should allow for 180-degree horizontal seating.
+  (8) Any other elements that the Port Agent believes will further the objective of
+preventing pilot fatigue and thereby ensuring the safe operation of vessels.
+  (j) The Port Agent shall submit the FRMS to the Board for review and approval
+not later than 60 days after the effective date of this section. The Port Agent shall
+submit the FRMS to the Board for review and reapproval one year after the initial
+approval, every 24 months thereafter, and whenever the Port Agent makes
+substantive changes to the FRMS.
+
+
+
+
+                                          4

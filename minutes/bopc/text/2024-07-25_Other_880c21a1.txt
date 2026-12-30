@@ -1,0 +1,195 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2024/07/20240725B-14A-04-2023-04-03-CHC-Extensions-Fact-Sheet-ADA-Version-3.pdf
+TITLE: 14A 04 2023-04-03 CHC Extensions Fact Sheet ADA Version 3
+
+=== PAGE 1 ===
+                                                  Commercial Harbor Craft
+                                                    2022 Amendments
+                                  California Code of Regulations, Title 17, Section 93118.5
+
+
+
+CHC Factsheet: Compliance Extensions Guide
+Date: April 3, 2023. Changes since the original version of this factsheet are provided in red
+text.
+Specific details on the extensions and application process can be found in the regulation text
+subsection (e)(12)(E) Compliance Extensions (CCR Title 17, section 93118.5) 1. In the case of
+any discrepancy between this document and the regulation order, the regulation language
+applies.
+
+Background
+The 2022 Amendments to the Commercial Harbor Craft (CHC) Regulation provide several
+compliance deadline extensions for various circumstances that may prevent regulated parties
+from demonstrating compliance with applicable requirements. Parties must request
+extensions through a formal application process. Applications are subject to review and
+approval by the California Air Resources Board’s (CARB’s) Executive Officer.
+The compliance extensions provide compliance deadline flexibility in the following situations:
+    •   Infrastructure delays (E1).
+    •   Equipment unavailability (E2).
+    •   Need for vessel replacement and financial difficulty (E3).
+    •   Tier 3 or better 2 engines by Dec. 31, 2024 in Commercial Passenger Fishing Vessels
+        (CPFV) (E3).
+    •   Diesel particulate filter (DPF) infeasibility and limited annual operation hours (E4).
+    •   Manufacturing delays or overlapping compliance dates (E5).
+Application templates will be made available on the CHC website 3.
+
+
+
+
+1
+  https://ww2.arb.ca.gov/rulemaking/2021/chc2021
+2
+  Tier 3 or better means meeting Tier 3 or more stringent emissions standards
+3
+  https://ww2.arb.ca.gov/our-work/programs/commercial-harbor-craft
+
+arb.ca.gov               1001 I Street • PO Box 2815 • Sacramento, California 95812   [removed: contact detail]
+                                                                                                   1
+
+=== PAGE 2 ===
+     Summary of Extensions
+Extension                                        Eligibility                Length of
+                         Type                                                                     Application Due Date             Renewal Due Date
+  Name                                            Criteria                  Extension
+                                                                                                                               Accepted from 9 to 12
+                                         Shore power, ZEAT            1 year                   At least 9 months prior to
+E1             Infrastructure Delays                                                                                           months before the
+                                         infrastructure               (Maximum of 2 years) 4   compliance dates
+                                                                                                                               expiration of the extension
+                                         Demonstration of lack                                 No later than 9 months and      Accepted from 9 to 12
+                                                                      2 years
+E2             Technology Availability   of certified                                          no earlier than 12 months       months before the
+                                                                      (Unlimited renewals)
+                                         engines/DPFs 5                                        before the compliance date      expiration of the extension
+               Technology Feasibility    Demonstration of Tier 3
+E3 (CPFV)      for CPFV with Tier 3 Or   or better by Dec. 31,        10 years                 By July 1, 2024                 Nonrenewable
+               Better2 Engines           2024
+                                                                                               No later than 18 months
+                                         Demonstration of
+               Technology Feasibility                                 2 years (Maximum of 6    before the compliance date      Accepted from 9 to 12
+                                         technical infeasibility to
+E3             and Financial Hardship                                 years, not beyond Dec.   or no later than nine months    months before the
+                                         repower and financial
+               for All Other Vessels                                  31, 2034) 6              before the December 31,         expiration of the extension
+                                         difficulty
+                                                                                               2023 compliance date
+                                         Tier 4 engine, limited
+                                                                                               No later than 9 months and      Accepted from 9 to 12
+               Tier 4 7 with Limited     operating hours 8, vessel    2 Years
+E4                                                                                             no earlier than 12 months       months before the
+               Operating Hours           replacement necessary        (Unlimited renewals)
+                                                                                               prior to the compliance date    expiration of the extension
+                                         for addition of DPF
+
+
+
+
+     4
+       Any combination of extensions cannot provide an extension for a single engine of more than 6 years, or for CPFV, Excursion Vessels, and
+     Ferries, an extension of more than 8 years; also, no extensions may extend beyond December 31, 2034.
+     5
+       If engines certified to current Tier 3 or better emissions standards are available, but DPFs are not, applicants must repower the vessel with an
+     available engine by applicable compliance dates to receive an extension for DPFs. The repower engine must be certified to the most stringent
+     marine or Final Tier 4 off-road engine standard available for the power and duty cycle rating of their operation.
+     6
+       CPFVs, Excursion Vessels, and Ferries (except short run) can renew Extension E3 for a total of 8 years if they have compliance dates in 2024 or
+     earlier; Workboats operating under Low-Use thresholds may receive an unlimited number of extensions.
+     7
+       For barge and barge mounted dredge vessels, all auxiliary engines must meet Tier 4 marine or Tier 4 Final off-road standards; main propulsion
+     engines will not need to meet these standards. For all other regulated in-use vessel categories, all main propulsion engines must meet Tier 4
+     marine or Tier 4 Final off-road standards, and auxiliary engines will not need to meet these standards. If Tier 4 engines that are granted an E4
+     extension are operated beyond the applicable threshold hours in any calendar year, any compliance extensions granted will be terminated.
+     8
+       Up to 2600 annual hours or 1300 annual hours of operation in or within 2 miles of a DAC
+                                                                                                                                                      2
+
+=== PAGE 3 ===
+                                                                        Commercial Harbor Craft
+                                                                          2022 Amendments
+                                                       California Code of Regulations, Title 17, Section 93118.5
+Extension                                        Eligibility               Length of
+                        Type                                                                     Application Due Date            Renewal Due Date
+  Name                                             Criteria                Extension
+                                         Manufacturer or
+                                                                                                                              Accepted from 9 to 12
+                                         shipyard delays;           1 year
+E5            Scheduling                                                                      Prior to compliance date 10     months before the
+                                         conflicting compliance     (Unlimited)4
+                                                                                                                              expiration of the extension
+                                         dates 9
+
+
+
+
+     9
+       For multiple engines on multiple vessels with the same compliance dates, or for engines on a single vessel with different compliance dates
+     10
+       While E5 applications may be submitted up to the applicable compliance deadlines specified in (e)(12) of the Final Regulation Order, CARB
+     staff recommends that applicants allow 60 days for application review and consideration of approval. Engine operation beyond applicable
+     (e)(12) compliance dates may be considered out of compliance.
+     arb.ca.gov                                 1001 I Street • PO Box 2815 • Sacramento, California 95812                              [removed: contact detail]
+                                                                                                                                                     3
+
+=== PAGE 4 ===
+Which Extension Fits My Situation?
+                             Situation                                                  Extension
+ There are shore power or ZEAT infrastructure delays                  Apply for extension E1 for a one-year
+ preventing my compliance.                                            extension.
+
+ There are no certified Tier 3, Tier 4 marine, or Tier 4 Final off-   Apply for extension E2 for a two-year
+ road engines commercially available for my vessel.                   extension.
+                                                                      Apply for extension E2 for a two-year
+ There aren't certified DPFs commercially available for my            extension. Upgrade to an available Tier 3 or
+ vessel.                                                              better engine(s), whichever meets the most
+                                                                      stringent standard available.
+ I own/operate a CPFV that meets or will meet Tier 3 or more          Apply by July 1, 2024, for extension E3 for a
+ stringent emissions standards by Dec. 31, 2024.                      one-time ten-year extension.
+ There are no suitable engines (Tier 3 or Tier 4 marine, or Tier
+ 4 Final off-road) or DPFs that safely fit within the existing
+ vessel structure. 11
+ AND
+ Modifications to the vessel’s structure to create space for
+                                                                      Apply for extension E3 for a two-year
+ compliant engines would compromise its structural integrity
+                                                                      extension.
+ or stability.11
+ AND
+ I can demonstrate that removing my vessel from service and
+ replacing it with a newly acquired compliant vessel is not
+ financially possible.
+ My vessel is equipped with Tier 4 marine or Tier 4 Final off-
+ road main propulsion engine(s) but adding a DPF is not
+ technically feasible11.
+                                                                      Apply for extension E4 for a two-year
+ AND
+                                                                      extension.
+ I can demonstrate that the vessel has not, and will not,
+ operate above the annual hour thresholds of 2600 hours (or
+ 1300 hours in or within 2 miles of a DAC).
+ My vessel is a barge or barge--mounted dredge with all
+ auxiliary engines meeting Tier 4 marine or Tier 4 Final off-
+ road standards but adding a DPF is not technically feasible.11
+                                                                      Apply for extension E4 for a two-year
+ AND
+                                                                      extension
+ I can demonstrate that the vessel has not, and will not,
+ operate above the annual hour thresholds of 2600 hours (or
+ 1300 hours in or within 2 miles of a DAC).
+ I can demonstrate any of the following:
+      • Equipment manufacturer delays or installation
+          difficulties
+      • New build vessel delays due to shipyard capacities            Apply for extension E5 for a one-year
+      • Multiple engines on multiple vessels with the same            extension.
+          compliance date
+      • Multiple engines on a single vessel with different
+          compliance dates
+                                                                      Apply for a low-use exception. See Table 22
+ I only use my vessel for a limited number of hours per year.
+                                                                      in the regulation text for requirements.
+
+
+
+
+11
+  Modifications that are not feasible include lowering passenger capacity by more than 25% or extending vessel
+length.
+                                                                                                             4

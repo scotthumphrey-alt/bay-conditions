@@ -1,0 +1,880 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/10/Medical-Assessment-Process-Overview-FINAL-1.pdf
+TITLE: Medical Assessment Process: Background, Processing Times, and Guidance for Pilots & Trainees
+
+=== PAGE 1 ===
+Board of Pilot Commissioners
+for the Bays of San Francisco, San Pablo, and Suisun
+
+
+
+
+Medical Assessment Process
+Background, Processing Times,
+and Guidance for Pilots & Trainees
+October 15, 2025
+
+
+
+
+                                                       STATE OF CALIFORNIA
+
+=== PAGE 2 ===
+OVERVIEW & AGENDA
+
+Part 1: Pilot/Trainee Fitness Program Background
+     •   Why Pilot/Trainee Fitness Matters
+     •   Statutes
+     •   2011 Pilot Fitness Study
+     •   Regulations
+
+Part 2: Current Processing Times
+     •   Key Process Steps and Data Analysis
+
+Part 3: Guidance for Pilots & Trainees
+     3a. UCSF Medical Assessment Guidelines
+           •   UCSF Contact Information
+           •   Scheduling Appointments
+           •   Pre-Visit Preparation Guidelines
+           •   UCSF Guidelines for Processing Changes in Medical Condition
+           •   UCSF Guidelines for Processing NFFD/Return to Work (Illness or Injury)
+           •   Medical Documents Needed for NFFD Assessment
+
+     3b. Completing the Coast Guard Form 719K
+          • Completing the Coast Guard CG-719K Form
+
+     3c. Improvement Opportunities
+           • Overview of areas identified as possible steps toward process improvement
+           • Key Takeaways for Pilots/Trainees
+
+           TRANSITION BREAK FOR THREE MINUTES
+
+Part 4: Questions/Discussion
+                                                                                         4
+
+=== PAGE 3 ===
+Part 1: Pilot/Trainee Fitness Program Background
+
+
+
+
+                                                   5
+
+=== PAGE 4 ===
+Why Pilot/Trainee Fitness is Important
+
+                  Pilot/Trainee Personal Safety
+                  Maintaining fitness ensures that pilots and trainees can safely perform the
+                  demanding physical and cognitive tasks required for navigating vessels.
+
+
+
+
+                  Environmental Safety
+                  Fit and alert pilots reduce the risk of accidents that could cause oil spills, collisions, or
+                  other incidents with environmental consequences.
+
+
+
+
+                  Economic/Shipping Industry Safety
+                  Pilot and trainee fitness supports reliable, efficient vessel movements, protecting
+                  global trade flows and minimizing costly disruptions to the shipping industry.
+
+
+
+
+                                                                                                                  6
+
+=== PAGE 5 ===
+Statutes
+Physical Safety and Well-Being of Pilots (HNC 1101(h))                                              HNC 1176 continued
+                                                                                                    • The Board may terminate, suspend, or revoke the license of a pilot (Board
+• The individual physical safety and well-being of pilots is of vital importance in                   licensee) for failures to submit required medication information.
+  providing required pilot services.
+
+                                                                                                    Mandatory Medical Disclosures and Physician Fitness
+Good Health as a Condition of Licensing (HNC 1175)
+• Persons who wish to be licensed as a pilot must be of good mental and                             Determinations; Noncompliance Bars Training or
+  physical health and of good moral character.                                                      Licensure (HNC 1176.5)
+                                                                                                    • At the time of the exam, applicants for a pilot trainee position, trainees, and
+Board-Appointed Physicians with Mandatory Medication                                                  renewing Board-licensees must disclose (if applicable) any prior incapacity to
+                                                                                                      safely operate a vessel or motor vehicle due to:
+Disclosure, Ongoing Reporting, and Fitness-Dependent
+Licensing (HNC 1176)                                                                                       •   alcoholism;
+• The Board must appoint qualified physician(s) to determine whether pilots and                            •   chronic alcohol use;
+  pilot trainees are medically fit for duty.                                                               •   addiction or habitual drug use;
+                                                                                                           •   prior narcotic addiction or participation in narcotic treatment; and
+• Applicants for a pilot trainee position, trainees, and renewing Board-licensees                          •   any history of disorders with lapses of consciousness, recent lapses or
+  must have a physical exam by a Board-appointed physician and submit a                                        episodes of marked confusion from new or recurrent medical condition,
+  complete list of prescribed medications within 30 days before the exam.                                      or any physical/mental condition that could affect safe operation.
+
+• The physician evaluates the exam and the effects of listed medications,                           • The Board-appointed physician determines fitness
+  reports whether the person is fit to the Board, and fitness is required for
+  license renewal.                                                                                         • The Board may refuse admission to training, continuation in training,
+                                                                                                             issuance, or renewal of a license if the physician finds
+• Any new medication, dosage change, or cessation must be reported to the                                    excessive/habitual use or addiction to alcohol, narcotics, or dangerous
+  Board-appointed physician within 10 days for reassessment; the physician                                   drugs.
+  notifies the Board if the person becomes unfit.
+                                                                                                    • The Board will not admit, continue, issue, or renew a license for any person
+                                                                                                      who fails to submit the required information.
+
+
+
+
+ This summary is for informational purposes only; consult the full statute for the complete text: CHAPTER 4. LICENSING OF PILOTS Article 1. Issuance of License [1170-1179].
+                                                                                                                                                                                         7
+
+=== PAGE 6 ===
+Pilot Fitness Study
+                              Pilot Fitness Study Overview
+
+                              In 2011,UCSF’s Dr. Robert Kosnik conducted the study for the BOPC to
+                              develop recommended updates to pilot fitness rules, so they meet or exceed
+                              U.S. Coast Guard standards and comply with Harbors and Navigation Code
+                              (HNC) §1176.
+
+                                      • Scope: The study reviewed existing physical and medical fitness
+                                        standards, evaluated accepted diagnostic techniques for assessing
+                                        mental acuity, situational awareness, and physical fitness, and
+                                        identified gaps in current procedures.
+
+                                      • Physician/MRO standards: The study provided recommendations
+                                        for qualifications and duties of examining physicians and for a
+                                        Medical Review Officer (MRO) role to provide peer review, quality
+                                        assurance, clinical guidance on conditions/medications, and to
+                                        serve on appeals.
+
+                                      • Outcomes: The study produced concrete recommendations to
+                                        help the Pilot Fitness Committee and BOPC revise examination
+                                        procedures, physician qualifications, and fitness standards used for
+                                        trainee admission, license issuance, and renewal.
+
+
+
+
+                               Note: The Board’s medical fitness assessment is conducted solely for
+                               licensing purposes and does not replace routine annual medical
+                               evaluations by your primary care provider.
+
+
+                      This summary is for informational purposes only; consult the full report for the complete text: Pilot
+                      Fitness Report.
+                                                                                                                              8
+
+=== PAGE 7 ===
+    Regulations
+    Medical Assessment Purpose (7 CCR § 217(a))
+    • The purpose of this regulation is to ensure that pilots and pilot trainees are mentally and physically fit
+      to perform their duties.
+
+
+
+    Medical Assessment Requirement for Pilots and Trainees (7 CCR § 217.5(a)
+    and (b)(1))
+    • A person applying for an original pilot license, applying for renewal of a pilot license, or holding a
+      pilot license and who is directed to do so shall undergo a medical assessment to determine whether
+      the person is mentally and physically fit to perform the duties of a pilot.
+
+    • A person who has accepted a position in the pilot trainee training program and a pilot trainee shall
+      undergo a medical assessment to determine whether the person is mentally and physically fit to
+      perform the duties of a pilot trainee.
+
+
+
+    Medical Records Requirement (7 CCR § 217(c))
+    • When, to complete a fitness evaluation, a Board-appointed physician needs health information
+      regarding the person being evaluated from that person or from another health care professional,
+      including [but not limited to:]
+
+            o medical records,                                                 Examples of the types of
+            o examination results,                                             medical records that are
+            o results of diagnostic and laboratory tests, and
+            o consultations,                                                   required.
+
+       it is the responsibility of the person being evaluated to provide, or arrange for provision of,
+       the needed information to the Board-appointed physician.
+
+
+
+
+This summary is for informational purposes only; consult the full regulations for the complete text: Division 2. State
+Board of Pilot Commissioners for the Bays of San Francisco, San Pablo and Suisun.                                        9
+
+=== PAGE 8 ===
+Part 2: Current Processing Times
+
+
+
+
+                                   10
+
+=== PAGE 9 ===
+Key Process Steps
+There are three key steps to every medical assessment: 1) an examination by UCSF, 2) the completion of a signed FFD form, and 3) confirmation
+of the form’s receipt by BOPC.
+
+Understanding the time required to complete these steps and the factors that influence their duration are key to improving the efficiency of the
+overall medical assessment process.
+
+
+
+
+                                           A                            B                           C
+ Preliminary Steps,                                                                                                              Following Steps,
+ including notification,                                                                                                         including license
+ scheduling, etc.                                                                                                                issuance, etc.
+
+                                         Examination by               Medical Review              BOPC Receives
+                                         UCSF Medical                 Officer (MRO)               Fitness Confirmation
+                                         Staff                        Signs                       from UCSF
+                                                                      FFD Form and
+                                                                      UCSF Sends
+                                                                      Confirmation
+
+
+
+
+Data Collection Period: Board staff collected data on steps A through C for the period for FFDs received from January 2024 through June
+2025.
+
+Number of Observations: The dataset covers appointments for 81 pilots, trainees, and trainee candidates.
+
+Steps Prior to “A”: BOPC has limited data on these steps.
+
+Steps After “C”: BOPC receives FFD confirmation from UCSF and distributes to pilot/trainee, Port Agent, and SFBP HR the same day it
+receives FFD notice from UCSF.
+                                                                                                                                                     11
+
+=== PAGE 10 ===
+Time from Medical Assessment to Medical Review Office (MRO) Signature
+CALENDAR DAYS SHOWN
+
+                                                                                                                                   X = Number of pilots/trainees.
+
+
+                                                                                                                               Process Steps Shown in this Chart:
+                                                                                                                                    A. Examination by                  B. MD/MRO Signs FFD Form
+                                                     Average: 25 days                                                               UCSF Medical Staff                 and UCSF Sends Confirmation
+
+
+
+                                                                                                                               What is this data saying?
+
+                                                                                                                               •    45 pilots/trainees (56%) waited up to 25 days for Medical
+                                                                                                                                    Review Officer (MRO) signature.
+
+                                                                                                                               •    For the remaining 36 pilots/trainees (44%):
+
+                                                                                                                                       •    19 (23%) waited up to 38 days,
+                                                                                                                                       •    12 (15%) waited up to 51 days, and
+                                                                                                                                       •    5 (6%) waited up to 64 days.
+
+                                                                                                                               •    The available data does not explain why waiting times for
+                                                                                                                                    certain pilots/trainees exceed the average.
+
+                                                                                                                               •    Nor does the data explain what subprocesses affect this
+                                                                                                                                    step.
+
+                                                                                                                               •    However, the data would seem to indicate that the time
+                                                                                                                                    required to obtain the MRO signature on the FFD form is
+                                                                                                                                    a significant factor in the overall duration of the medical
+                                                                                                                                    evaluation process.
+
+
+      Notes: Numbers are rounded to the nearest whole number. Data shows FFDs completed between January 2024 thru June 2025.                                                                         12
+
+=== PAGE 11 ===
+Time from MRO Signature to Receipt of Fitness Confirmation at BOPC
+CALENDAR DAYS SHOWN
+                                                                                                                               X = Number of pilots/trainees.
+
+
+                                                                                                                                   Process Steps Shown in this Chart:
+
+                                                                                                                                   B. MD/MRO Signs FFD Form                  C. BOPC Receives Fitness
+                                                                                                                                   and UCSF Sends Confirmation               Confirmation from UCSF
+
+
+                 Average: 3 days
+
+                                                                                                                               What is this data saying?
+
+                                                                                                                               •     In most cases (76 pilots/trainees; 94%), BOPC
+                                                                                                                                     receives a FFD confirmation from UCSF within 8
+                                                                                                                                     days of MD/MRO signature.
+
+                                                                                                                               •     For the remaining 5 (6%) pilots/trainees:
+
+                                                                                                                                       •    4 pilots/trainees (5%) waited up to 16 days
+                                                                                                                                            for the signed form to be received by BOPC,
+                                                                                                                                            and
+                                                                                                                                       •    1 pilot/trainee (1%) waited up to 40 days for
+                                                                                                                                            the signed form to be received by BOPC.
+
+                                                                                                                               •     The available data does not explain why certain
+                                                                                                                                     pilots/trainees face waiting times exceeding 8
+                                                                                                                                     days.
+
+                                                                                                                                       •    The one pilot/trainee who waited up to 40
+                                                                                                                                            days is likely an outlier and not
+                                                                                                                                            representative of the time typically required
+                                                                                                                                            to complete this step.
+      Notes: Numbers are rounded to the nearest whole number. Data shows FFDs completed between January 2024 thru June 2025.                                                                     13
+
+=== PAGE 12 ===
+Time from Medical Assessment to Receipt of Fitness Confirmation at BOPC
+CALENDAR DAYS SHOWN
+                                            Process Steps Shown in this Chart:
+                                            A. Examination by                         C. BOPC Receives Fitness
+                                            UCSF Medical Staff                        Confirmation from UCSF
+
+
+                                                                                                                                                    What is this data saying?
+
+                                                                                                                                                    •    The upward slope of the linear fit
+                                                                                                                                                         line indicates that overall
+                                                                                                                                                         processing times are increasing
+                    Average processing time for FFDs received from    Average processing time for FFDs received starting
+                    January 2024 thru the end of July 2024: 23 days
+                                                                                                                                                         over calendar time, approx. 1 day
+                                                                      from August 2024 thru June 2025: 31 days
+                                                                                                                                                         per month.
+
+                                                                                                                                                    •    Starting in August 2024, there is a
+                                                                                                                                                         change in processing time from the
+                                                                                                                                                         previous period.
+                                                                                                                                                           •    Average processing time for
+                                                                                                                                                                FFDs received from January
+                                                                                                                                                                2024 thru July 2024: 23
+                                                                                                                                                                days.
+                                                                                                                                                           •    Average processing time for
+                                                                                                                                                                FFDs received from August
+                                                                                                                                                                2024 to June 2025: 31 days.
+
+
+                                                                                                                                                        Pilots/trainees whose medical
+                                                                                                                                                        assessment (entire process) was
+                                                                                                                                                        completed within the 27-day average.
+
+
+
+
+    Notes: Data shows FFDs completed between January 2024 thru June 2025. The X-axis of this chart shows when examinations occurred. Some examinations for FFDs received
+    during the January 2024 through June 2025 timeframe were conducted in November 2023. Numbers are rounded to the nearest whole number.
+                                                                                                                                                                                               14
+
+=== PAGE 13 ===
+Part 3a: Guidance for Pilots & Trainees: UCSF Medical
+Assessment
+
+
+
+
+                                                        15
+
+=== PAGE 14 ===
+UCSF Contact Information
+
+Reason for Contacting UCSF                        Contact Person                     Contact Information
+    For license renewals, BOPC recommends giving yourself 90 days to complete the process.
+
+                                                          Robert Aledo
+                                                                                           [removed: contact detail]
+Change in Medication or Condition,                        Coordinator
+Return to Work (Illness or Injury), and
+Scheduling
+                                                         Shelly Liu
+                                                                                              [removed: contact detail]
+                                                     Backup Coordinator
+
+                                                                                          [removed: contact detail]
+To Schedule Agility Testing                         Catherine O’Connor, NP
+
+
+                                                                              [removed: contact detail]
+Initial Contact for Scheduling and Follow up
+                                                  When calling, tell the receptionist you are calling to schedule an
+for Non-response                                  appointment for the San Francisco Bar Pilots Medical Assessment
+                                                  Program.
+
+
+
+If you do not receive a response to your initial request within three business days, follow up with UCSF by both
+email and phone to request a status update.
+                                                                                                                       16
+
+=== PAGE 15 ===
+UCSF Guidance for Scheduling Appointments
+
+According to UCSF, follow these steps to schedule an appointment:
+• Contact Robert Aledo (UCSF Occupational Health Services), Coordinator for the San
+  Francisco Bar Pilot Program.
+• Copy Shelly Liu on your email in case Robert Aledo is not available.
+• The Coordinator will schedule the initial appointment and send a confirmation with the
+  date, time, and location.
+
+
+Appointments take place at:
+    UCSF Occupational Health Services
+    2330 Post Street, Suite 460
+    San Francisco, CA 94117
+
+
+
+
+                                                                                           17
+
+=== PAGE 16 ===
+UCSF Guidelines for Pre-Visit Preparation
+Pre-Visit Preparation:
+•   Arrive 10–15 minutes early for your appointment.
+•   Statement of Fitness for Duty: After the visit, the Coordinator will prepare and forward the required documents to Medical
+    Review Officer for final review and clearance (Timeframe: 10-14 days).
+•   Agility Test: Must be completed before the appointment; if not, contact Catherine O’Connor, NP.
+•   Quest and UCSF Urine Drug Screens (UDS) will be completed during your medical assessment.
+•   Bring a completed CG-719K form
+
+
+Bring the following items so copies can be made:
+•   Completed CG-719K form (including waivers, if any)
+•   Government or State ID
+•   Federal Pilot Credential (aka Federal License)
+•   Medical Certificate including any Waivers provided by the Coast Guard
+
+
+Estimated Appointment Durations:
+•   Drug Screening: 40 minutes
+•   Physical Exam with Provider: 60 minutes
+
+
+                                                                                                                                 18
+
+=== PAGE 17 ===
+UCSF Guidelines for Processing Changes in Medication or Condition
+• Pilot submits the Notice to Board Appointed Physician form via email to the Coordinator and
+  examining physician.
+    • This form always needs to be accompanied by information from the primary care physician or
+      consultant on a new diagnosis, change in medical condition as well as medical evaluations
+      performed. An after-visit summary from a visit is not adequate.
+• Physician reviews and determines if the pilot can remain on duty.
+• Physician updates the coordinator with evaluation results.
+• If additional documentation is required:
+    • Coordinator contacts the pilot to request missing information.
+    • If not received within 24 hours, the pilot is marked Not Fit for Duty (NFFD), and the form is
+      sent to BOPC.
+
+
+
+
+    Link to Form: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/Notice-to-Physician-Form-2020-09-24_R.pdf
+
+
+
+
+                                                                                                                      19
+
+=== PAGE 18 ===
+UCSF Guidelines for Processing NFFD/Return to Work (Illness or
+Injury)
+• Pilot and BOPC notifies the coordinator or physician of illness or injury by email and phone.
+• Pilot submits the Notice to Board Appointed Physician Form.
+• Coordinator schedules:
+    • Schedule 1 Urinary Drug Screen (with RN).
+    • Appointment with examining provider.
+• New medical records from the pilot’s primary or specialist physician must be received prior to the
+  appointment. The primary care physician or specialist must provide a statement regarding the ability of
+  the pilot to undertake the duties as a pilot.
+• If the pilot is NFFD, the Coordinator submits the Fitness for Duty form to BOPC.
+
+
+  Reminder: When submitting the Notice to Board Appointed Physician to UCSF, also submit a completed Notice to
+  Executive Director to BOPC.
+
+
+  Notice to Board Appointed Physician: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/Notice-to-Physician-Form-
+  2020-09-24_R.pdf
+
+  Notice to Executive Director: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/Notice-to-Executive-Director-Form-
+  2020-09-24_R.pdf
+
+
+                                                                                                                             20
+
+=== PAGE 19 ===
+Medical Documents Needed for NFFD Assessment
+
+      A letter from your primary care provider stating you are fit to return to duty is not sufficient documentation. You must
+      provide all the medical records related to your condition to UCSF.
+
+
+
+
+                    RELEVANT MEDICAL RECORDS RELATED TO YOUR NFFD EXAM
+
+               Baseline medical records related to your NFFD condition. UCSF may
+               require additional information. Examples of medical records include
+               but are not limited to the following:
+
+                 • Prescription medications and dosages
+                 • Medications you are allergic to
+                 • Recent test results related to your condition,
+                 • lab tests,
+                 • X-rays,
+                 • MRI and CT scans, and
+                 • information on hazardous exposure (chemical names, products used,
+                   environmental testing).
+
+               Sources: https://www.ucsfhealth.org/clinics/occupational-and-environmental-medicine-clinic# and
+               https://www.ucsfhealth.org/clinics/occupational-and-environmental-medicine-clinic/refer.
+
+
+
+
+                                                                                                                                 21
+
+=== PAGE 20 ===
+Part 3b: Guidance for Pilots & Trainees: Completing the
+Coast Guard CG-719K Form
+
+
+
+
+                                                          22
+
+=== PAGE 21 ===
+Completing the Coast Guard
+CG-719K Form
+Completing the Coast Guard CG-719K Form
+• If a new CG-719K is desired, UCSF will sign a
+  pilot’s/trainee’s form. While UCSF is not required to
+  complete or sign this form as part of their medical
+  assessment, they will do so as a courtesy.
+
+• If UCSF’s signature is required, bring a completed form
+  with you to your medical assessment appointment.
+  Remember to complete every page.
+
+• You should also bring a copy of the prior year’s CG-719K.
+
+• More information is available on the Coast Guard’s
+  website: https://www.dco.uscg.mil/nmc/medical_certificate/
+
+
+
+
+                                                               23
+
+=== PAGE 22 ===
+Detailed Workflow Diagrams
+
+Detailed workflow diagrams are available in the Appendix.
+[removed: personal health detail, see original]
+•   Trainee Joins Training Program (Workflow #2)
+•   Trainee Graduates from Training Program (Workflow #3)
+•   Pilot or Trainee NFFD (Workflow #4)
+
+
+
+
+                                                            24
+
+=== PAGE 23 ===
+Part 3c: Improvement Opportunities
+
+
+
+
+                                     25
+
+=== PAGE 24 ===
+Improvement Opportunities (Preliminary)
+1. Medical Assessment Processing Times
+                  Improvement Opportunity                    Action Owner                                  Notes
+
+                                                                            Currently underway: Discussions regarding feasibility and
+Work with UCSF to create individual patient profiles for
+                                                              BOPC &        implementation are underway with UCSF to create individual
+pilots (known as “MyChart”) to streamline communication
+                                                               UCSF         patient portals for pilots/trainees to streamline submission of
+with UCSF and submission of medical records.
+                                                                            medical records.
+
+Improve data collection processes to create more robust                     Add delay reasons to the existing log to pinpoint process
+                                                               BOPC
+issue tracking.                                                             improvement opportunities.
+
+Report on status of pilots/trainees in medical assessment
+                                                               BOPC         Work with SFBP to improve FFD reporting at Board meetings.
+pipeline.
+                                                                            If processing time is greater than 30 days, contact UCSF for a
+Contact UCSF when processing time reaches 30 days for
+                                                               BOPC         status update, confirm any outstanding documentation, and
+a pilot/trainee.
+                                                                            request an estimated completion date.
+
+Work with UCSF to add additional Medical Review
+                                                                            Determine feasibility of adding additional MROs or MRO
+Officers (MRO) or MRO designees to reduce signature            BOPC
+                                                                            designees to shorten signature wait times.
+wait times.
+
+To expedite processing of your FFD paperwork, drug                          It can take up to 10 days from the provision of a sample to get
+                                                               Pilots /
+testing samples may be provided prior to your                               drug testing results. Pilots / trainees may be able to expedite
+                                                              Trainees
+appointment.                                                                their FFD by providing their samples prior to their appointment.
+
+                                                                            Review pilot/trainee NFFD workflow with SFBP and UCSF to
+Longer term, look at NFFD workflow (most complex) to        BOPC, SFBP,
+                                                                            determine feasibility of streamlining without compromising
+determine if streamlining is possible.                        & UCSF
+                                                                            assessment goals. May require regulation changes.
+
+                                                                                                                                               26
+
+=== PAGE 25 ===
+Improvement Opportunities (Preliminary)
+
+ 2. Billing Errors
+                     Improvement Opportunity             Action Owner                                 Notes
+
+
+                                                           Pilots/      Pilot notifies UCSF and contacts BOPC immediately. Do
+ Pilot/trainee receives a bill for medical assessment.
+                                                          Trainees      not pay bill. Send a copy of the bill to BOPC.
+
+
+
+
+ 3. Sending Medical Records to UCSF
+                     Improvement Opportunity             Action Owner                                 Notes
+
+                                                                        Do not send medical records to BOPC.
+ When possible, ensure that all necessary medical
+                                                           Pilots/
+ records have been submitted to UCSF in advance of the
+                                                          Trainees      Notify BOPC when all documents have been submitted to
+ scheduled appointment.
+                                                                        UCSF for tracking purposes.
+
+                                                                        Currently underway: Discussions regarding feasibility and
+                                                                        implementation are underway with UCSF to create individual
+                                                                        patient portals for pilots/trainees to streamline submission of
+                                                                        medical records.
+ Work with UCSF and SFBP to improve processes             BOPC &
+ related to submitting records.                            UCSF         Identify medium-to-long term changes to help streamline the
+                                                                        process, including identifying a single point of contact for
+                                                                        document submission, identifying document formats that are
+                                                                        unacceptable, and determining the feasibility of UCSF patient
+                                                                        profiles for pilots/trainees.
+                                                                                                                                          27
+
+=== PAGE 26 ===
+Key Takeaways for Pilots/Trainees
+                                 NEVER SEND YOUR PERSONAL MEDICAL INFORMATION TO BOPC
+
+
+After you make your appointment…
+    Notify BOPC so we can track your appointment and follow up with
+    UCSF on status in our weekly meetings.
+
+
+When sending your medical documents to UCSF…
+    Follow up with an email and a phone call to UCSF to confirm the
+    documents have been received.
+    Confirm that UCSF can open the documents you provided.
+          Different medical providers use different medical
+          applications.
+
+If you have contacted UCSF about the status of your FFD
+and have not received a response within 5 business
+days…
+    Notify BOPC so we can follow up with UCSF and start tracking
+    your case in our weekly meetings with UCSF.
+
+If you receive a bill from UCSF…
+    Do not pay the bill. Immediately notify BOPC and send us a copy
+    so we can follow up with UCSF.
+
+
+                                                                                        28
+
+=== PAGE 27 ===
+Comments,
+Suggestions, and
+Questions
+Thank you!
+                   Unless otherwise noted, images are courtesy of the Maritime Research Center at the San Francisco Maritime National Historical
+                       Park and the San Francisco Bar Pilots. Their generous permission to reproduce these materials is gratefully acknowledged.
+
+=== PAGE 28 ===
+Appendix
+
+
+
+
+           32
+
+=== PAGE  [removed: personal health detail, see original] LOW
+
+
+
+
+       PILOT Schedules                                                                      BOPC Notifies
+                           UCSF Completes         UCSF Sends FFD
+      Medical Assessment                                              BOPC Receives FFD   Trainee, SFBP HR,
+                             Assessment            Form to BOPC
+        Appt. at UCSF                                                                       and Port Agent
+
+
+
+
+                                            REQUIRED RECORDS
+                                         Completed CG-719K form (Bring
+                                          waivers, if applicable.)
+
+                                         Government or State ID
+
+                                         Federal Pilot Credential (aka
+                                          Federal License)
+
+                                         Medical Certificate including any
+                                          Waivers provided by the Coast
+                                          Guard
+
+                                         Current Prescriptions
+
+                                                                                                                                         33
+
+=== PAGE 30 ===
+  Trainee Joins Training Program (Workflow #2)                                                                                                         Workflow Complexity: LOW
+
+  Note: Trainees must complete agility test when joining the Training Program and every two years thereafter.
+
+
+
+
+Exec. Dir. Invites         TRAINEE Schedules                                                                                                                      BOPC Notifies
+                                                           UCSF Completes                UCSF Sends FFD                             Exec. Dir. Signs FFD
+ Trainee to Join           Medical Assessment                                                                   BOPC Receives FFD                               Trainee, SFBP HR,
+                                                             Assessment                   Form to BOPC                                 Notification
+Training Program             Appt. at UCSF                                                                                                                        and Port Agent
+
+
+
+
+                                                                         REQUIRED RECORDS
+                                                                   Completed CG-719K form (Bring
+                                                                    waivers, if applicable.)
+
+                                                                   Government or State ID
+
+                                                                   Federal Pilot Credential (aka
+                                                                    Federal License)
+
+                                                                   Medical Certificate including any
+                                                                    Waivers provided by the Coast
+                                                                    Guard
+
+                                                                   Current Prescriptions
+
+                                                                                                                                                                                    34
+
+=== PAGE 31 ===
+Trainee Graduates from Training Program (Workflow #3)                                                              Workflow Complexity: LOW
+
+
+
+
+                     Approx. 1
+                   Month Prior to
+    PEC Notifies                       BOPC                                    Board                   BOPC
+                    Graduation                                                                                       Trainee
+    Trainee and                      Contacts        UCSF      UCSF Sends     Receives       YES      Notifies
+                      TRAINEE                                                                                       Receives
+      BOPC of                         UCSF to     Completes    FFD Form to   FFD Before            Trainee, SFBP
+                     Schedules                                                                                      Original
+      Possible                        Expedite    Assessment     BOPC        Graduation             HR, and Port
+                      Medical                                                                                       License
+    Graduation                      Appointment                                Date?                   Agent
+                    Assessment
+                   Appt. at UCSF
+
+
+
+
+              REQUIRED RECORDS                                                      NO
+
+
+
+     [removed: personal health detail, see original]
+
+      Medical Certificate including any
+       Waivers provided by the Coast
+       Guard
+
+      Current Prescriptions
+                                                                                                                                              35
+
+=== PAGE 32 ===
+       Pilot or Trainee NFFD (Workflow #4)                                                                                                           Workflow Complexity: MEDIUM to HIGH
+
+
+
+                                                                                                                                  [removed: personal health detail, see original]
+
+
+
+
+                                                                                                                                          YES
+
+
+
+                                                                                                                                    Was FFD
+                          PILOT/
+                                                           PILOT/                                                                  signed < 90
+                         TRAINEE                                                                                                                                                     BOPC
+                                           PILOT/         TRAINEE                                                                  Days Before                                                        Pilot /
+                        Completes                                         UCSF      UCSF Sends        Pilot /        YES                                  NO                     Notifies Pilot /
+                                          TRAINEE        Schedules                                                                    License                                                        Trainee,
+                         Notice to                                     Completes    FFD Form to      Trainee                                                                     Trainee, SFBP
+                                        Submits Form      Medical                                                                    Renewal                                                        Returns to
+                          Board                                        Assessment     BOPC            FFD?                                                                        HR, and Port
+                                          to UCSF       Assessment                                                                   (Pilot) or                                                       Work
+                        Physician                                                                                                                                                  Agent FFD
+                                                       Appt. at UCSF                                                                  Trainee
+                           form
+                                                                                                                                     Annual?
+  PILOT/
+TRAINEE is in                                                                                                NO
+NFFD status
+
+
+                          PILOT/
+                                           PILOT/      BOPC notifies
+                         TRAINEE
+                                          TRAINEE        UCSF to
+                        Completes                                                                                                                            BOPC               PILOT/
+                                        Submits Form     Schedule                                     BOPC                  Has Pilot /
+                        Notice to ED                                                                                                                NO   Notifies Pilot /      TRAINEE
+                                          to BOPC      Appointment                                Notifies Pilot /         Trainee Been
+                            form                                                                                                                          Trainee F/U         Schedules
+                                                                                                  Trainee, SFBP             on Medical
+                                                                                                                                                         Appt. Needed        F/U Medical
+                                                                                                   HR, and Port              Disability
+                                                                                                                                                          within 120         Assessment
+                                                                                                   Agent NFFD              > 120 Days?
+                                                                                                                                                              Days          Appt. at UCSF
+
+
+                                       REQUIRED RECORDS
+                                                                                                                                   YES
+
+                 Government or State ID
+
+                 Current Prescriptions                                                                                      BOPC
+                                                                                                                            Extends
+                                                                                                                            Medical
+                                                                                                                            Disability
+                 Provide a Complete set of Medical Records Related to
+                  your Current Condition to UCSF                                                                                                                                                     36

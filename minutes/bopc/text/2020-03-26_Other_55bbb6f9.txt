@@ -1,0 +1,56 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2020/03/12B2_Continuing-Education-Surcharge-a11y.pdf
+TITLE: Continuing Education Surcharge
+
+=== PAGE 1 ===
+                    3/12/2020
+                                                                                                2019-20 CONTINUING EDUCATION SURCHARGE DATA
+
+Black Print = Actual Data from SFBP Summary Cash Report
+Blue Print = Projected Data (based upon same month in prior fiscal year at current surcharge rate)                                                                  2019-20 Training Budget Authority (portion)             $   387,889
+                                                                                                                                                                    Beginning Fund Balance                                  $   740,863
+
+                                                                                                     Actual                                                                                     Projected                      Total
+                                                        Jul           Aug             Sep             Oct            Nov          Dec          Jan        Feb           Mar           Apr         May             June      Fiscal Year
+Surcharge Rate 1                                   $        35 $           35 $            35 $             35 $         35 $         35 $         35 $       35 $           35 $         35 $          35 $          35
+Moves                                                       726            708             631              812          717          752          622        567            699          769           781           606          8390
+Expected Cash Received Amount                      $    25,410 $       24,780 $        22,085 $         28,420 $     25,095 $     26,320 $     21,770 $   19,845 $       24,465 $     26,915 $      27,335 $      21,210
+SFBP Actual Cash Received Amount                   $    18,540    $    24,030     $    21,985    $      28,410   $   25,085   $   26,290   $   21,770 $    19,810   $    24,465   $   26,915    $   27,335   $    21,210 $      285,845
+
+                                                                                                                                                                    Projected Revenues                                      $ 285,845
+                                                                                                                                                                    Projected Expenditures                                  $ (387,889)
+                                                                                                                                                                    Budget Savings/Deficit                                  $      -
+                                                                                                                                                                    Projected Ending Fund Balance                           $ 638,819
+
+Notes:
+1
+    Pilot Continuing Education Surcharge was changed to from $25/move to $35/move effective 7/1/2019.
+
+
+Sensitivity Analysis:
+Rate Change as of 4/1/2020                         $40/move $45/move $50/move
+Projected 2019-20 Revenue                          $ 300,120 $ 314,395 $ 328,670
+Projected Ending Fund Balance                      $ 653,094 $ 667,369 $ 681,644
+
+=== PAGE 2 ===
+                As of: 09/09/2019
+                                                                                                2018-19 CONTINUING EDUCATION SURCHARGE DATA
+
+Black Print = Actual Data from SFBP Summary Cash Report
+                                                                                                                                                           2018-19 Training Budget Authority (portion)             $   424,935
+                                                                                                                                                           Beginning Fund Balance                                  $   964,973
+
+                                                                                                                                        Actual                                                                        Total
+                                                        Jul            Aug            Sep              Oct        Nov        Dec         Jan        Feb         Mar          Apr          May            June      Fiscal Year
+Surcharge Rate 1                                   $        25 $           25 $            25 $            25 $       25 $       25 $        25 $       25 $        25 $         25 $          25 $          25
+Moves                                                       794            810             609             774        727        610         758        728         699          769           781           606          8665
+Expected Cash Received Amount                      $    19,850 $       20,250 $        15,225 $        19,350 $   18,175 $   15,250 $    18,950 $   18,200 $    17,475 $     19,225 $      19,525 $      15,150
+SFBP Actual Cash Received Amount                   $     7,110 $       17,830 $        14,985 $        19,190 $   17,635 $   15,250 $    18,950 $    18,175 $   17,475 $     19,225 $      19,525 $      15,150 $      200,500
+
+                                                                                                                                                           Revenues                                                $ 200,500
+                                                                                                                                                           Expenditures                                            $ (424,610)
+                                                                                                                                                           Budget Savings/Deficit                                  $      325
+                                                                                                                                                           Ending Fund Balance                                     $ 740,863
+
+Notes:
+1
+    Pilot Continuing Education Surcharge was changed to from $5/move to $25/move effective 7/1/2018.

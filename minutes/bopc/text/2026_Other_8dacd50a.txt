@@ -1,0 +1,229 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/08/FY-2026-27-Budget-Galley.pdf
+TITLE: 12-02 Fiscal Year 2026-27 Budget Galley
+
+=== PAGE 1 ===
+TRANSPORTATION                                                                                         2026-27 STATE BUDGET — TRN 1
+
+2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and
+                                   Suisun
+The Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and Suisun (Board) is the oversight body that
+licenses and regulates the maritime pilots who navigate certain large vessels entering or leaving those bays, Monterey Bay,
+and on tributaries to Sacramento and Stockton.
+
+The Board was established in California's first Legislative Session and has been in continuous existence since 1850.
+
+The Board's responsibilities include training and licensing maritime pilots, establishing standards for pilot fitness, incident
+investigation, approval of pilot boat acquisitions and improvements, oversight of the San Francisco Bar Pilot Pension Plan, and
+approving pilotage rates set by an administrative law judge via a hearing process. The Board consists of eight members, seven
+members are appointed by the Governor with the consent of the Senate, the eighth member is the Secretary of the
+Transportation Agency who sits as an ex-officio member.
+
+All Board operational and program expenses are funded by various surcharges set by the Board and are paid by the shipping
+companies that utilize services of Board-licensed maritime pilots. The Board Operations Surcharge funds the cost of Board
+operations and is set as a percentage of pilotage fees. Two separate surcharges are based upon ship movements and fund a
+continuing education program for pilots, and a pilot trainee training program. Two separate surcharges are based on the
+tonnage of the vessel that arrives or leaves the San Francisco Bay and fund pilot boat acquisitions and improvements, and the
+San Francisco Bar Pilot Pension Plan.
+
+
+3-YEAR EXPENDITURES AND POSITIONS
+
+                                                                            Positions                            Expenditures
+                                                                 2024-25    2025-26     2026-27        2024-25*       2025-26*    2026-27*
+  2030         Board of Pilot Commissioners                           5.0        5.0         5.0         $5,396        $11,115    $12,722
+  TOTALS, POSITIONS AND EXPENDITURES (All Programs)                   5.0        5.0         5.0         $5,396        $11,115    $12,722
+  FUNDING                                                                                          2024-25*          2025-26*    2026-27*
+  0290     Board of Pilot Commissioners Special Fund                                                   $3,012          $6,115       $6,722
+  3439     Pilot Boat Surcharge Account, Board of Pilot Commissioners' Special Fund                     2,384           5,000        6,000
+  TOTALS, EXPENDITURES, ALL FUNDS                                                                      $5,396         $11,115     $12,722
+
+
+
+LEGAL CITATIONS AND AUTHORITY
+Harbors and Navigation Code, Section 1150 et seq.
+
+
+
+DETAILED BUDGET ADJUSTMENTS
+
+                                                                            2025-26*                                  2026-27*
+                                                                 General    Other                       General        Other
+                                                                                        Positions                                Positions
+                                                                  Fund      Funds                        Fund          Funds
+  Workload Budget Adjustments                                                                      -                                     -
+   Workload Budget Change Proposals                                                                -                                     -
+     • BOPC IT Modernization                                           $-        $-                -            $-     $2,473            -
+     • BOPC Legal and Office Facilities Costs                           -         -                -             -       529             -
+     • Board of Pilot Commissioners' Operations Support                 -         -                -             -       158             -
+     Totals, Workload Budget Change Proposals                          $-        $-                -            $-     $3,160            -
+   Other Workload Budget Adjustments                                                               -                                     -
+     • Other Post-Employment Benefit Adjustments                        -       -17                -             -        -18            -
+     • Retirement Rate Adjustments                                      -       31                 -             -        31             -
+     • Benefit Adjustments                                              -        1                 -             -          2            -
+     • Miscellaneous Baseline Adjustments                               -      400                 -             -          -            -
+     • Salary Adjustments                                               -        -1                -             -         -1            -
+     Totals, Other Workload Budget Adjustments                         $-     $414                 -            $-       $14             -
+  Totals, Workload Budget Adjustments                                  $-     $414                 -            $-     $3,174            -
+  Totals, Budget Adjustments                                           $-     $414                 -            $-     $3,174            -
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+
+=== PAGE 2 ===
+2026-27 STATE BUDGET — TRN 2                                                                                      TRANSPORTATION
+
+2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and
+                             Suisun - Continued
+
+DETAILED EXPENDITURES BY PROGRAM
+
+                                                                                                   2024-25*    2025-26*    2026-27*
+              PROGRAM REQUIREMENTS
+  2030        BOARD OF PILOT COMMISSIONERS
+              State Operations:
+  0290        Board of Pilot Commissioners Special Fund                                              $3,012      $6,115       $6,722
+  3439        Pilot Boat Surcharge Account, Board of Pilot Commissioners' Special Fund                2,384       5,000        6,000
+                   Totals, State Operations                                                          $5,396     $11,115      $12,722
+              SUBPROGRAM REQUIREMENTS
+  2030010     Board Operations
+              State Operations:
+  0290        Board of Pilot Commissioners Special Fund                                              $1,983      $4,290       $5,240
+                   Totals, State Operations                                                          $1,983      $4,290       $5,240
+              SUBPROGRAM REQUIREMENTS
+  2030019     Trainee Training
+              State Operations:
+  0290        Board of Pilot Commissioners Special Fund                                              $1,029      $1,825       $1,065
+                   Totals, State Operations                                                          $1,029      $1,825       $1,065
+              SUBPROGRAM REQUIREMENTS
+  2030020     Continuing Education
+              State Operations:
+  0290        Board of Pilot Commissioners Special Fund                                                  $-          $-        $417
+                   Totals, State Operations                                                              $-          $-        $417
+              SUBPROGRAM REQUIREMENTS
+  2030026     Pilot Boats
+              State Operations:
+  3439        Pilot Boat Surcharge Account, Board of Pilot Commissioners' Special Fund                2,384       5,000        6,000
+                   Totals, State Operations                                                          $2,384      $5,000       $6,000
+              TOTALS, EXPENDITURES
+              State Operations                                                                        5,396      11,115       12,722
+                   Totals, Expenditures                                                              $5,396     $11,115      $12,722
+
+
+
+EXPENDITURES BY CATEGORY
+
+                       1 State Operations                                    Positions                        Expenditures
+                                                                 2024-25     2025-26     2026-27    2024-25*    2025-26*   2026-27*
+  PERSONAL SERVICES
+  Baseline Positions                                                  5.0         5.0        5.0        $892       $892        $942
+  Other Adjustments                                                      -          -          -        -258        -251        -301
+  Net Totals, Salaries and Wages                                      5.0         5.0        5.0        $634       $641        $641
+  Staff Benefits                                                         -          -          -         298        329         329
+  Totals, Personal Services                                           5.0         5.0        5.0        $932       $970        $970
+  OPERATING EXPENSES AND EQUIPMENT                                                                    $3,975      $4,377      $5,752
+  SPECIAL ITEMS OF EXPENSES                                                                              489       5,768       6,000
+  TOTALS, POSITIONS AND EXPENDITURES, ALL FUNDS
+                                                                                                      $5,396     $11,115     $12,722
+  (State Operations)
+
+
+
+
+DETAIL OF APPROPRIATIONS AND ADJUSTMENTS
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+
+=== PAGE 3 ===
+TRANSPORTATION                                                                                  2026-27 STATE BUDGET — TRN 3
+
+2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and
+                             Suisun - Continued
+      1 STATE OPERATIONS                                                                       2024-25*       2025-26*       2026-27*
+                    0290 Board of Pilot Commissioners Special Fund
+  APPROPRIATIONS
+  001 Budget Act appropriation                                                                    $3,012        $5,701         $6,722
+    Allocation for Employee Compensation                                                                -           -1              -
+    Allocation for Other Post-Employment Benefits                                                       -          -17              -
+    Allocation for Staff Benefits                                                                       -            1              -
+    Item 2670-001-0290, SB 101 (Chapter 4, Statutes of 2025) Provision 2                                -         400               -
+    Section 3.60 Pension Contribution Adjustment                                                        -           31              -
+      Totals Available                                                                            $3,012        $6,115         $6,722
+  TOTALS, EXPENDITURES                                                                            $3,012        $6,115         $6,722
+    3439 Pilot Boat Surcharge Account, Board of Pilot Commissioners' Special Fund
+  APPROPRIATIONS
+  Harbors and Navigation Code 1159.1 (b)                                                          $2,384        $5,000         $6,000
+      Totals Available                                                                            $2,384        $5,000         $6,000
+  TOTALS, EXPENDITURES                                                                            $2,384        $5,000         $6,000
+  Total Expenditures, All Funds, (State Operations)                                               $5,396       $11,115        $12,722
+
+
+
+FUND CONDITION STATEMENTS
+
+                                                                                                 2024-25*     2025-26*       2026-27*
+                                                                           S
+                0290 Board of Pilot Commissioners Special Fund
+  BEGINNING BALANCE                                                                                $4,663       $5,736         $3,069
+    Prior Year Adjustments                                                                            535                -          -
+  Adjusted Beginning Balance                                                                       $5,198       $5,736         $3,069
+  REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+   Revenues:
+     4163000 Investment Income - Surplus Money Investments                                            278          198           198
+      4172500 Miscellaneous Revenue                                                                 3,359        3,420          3,820
+  Total Revenues, Transfers, and Other Adjustments                                                 $3,637       $3,618         $4,018
+  Total Resources                                                                                  $8,835       $9,354         $7,087
+  EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+     2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and Suisun
+                                                                                                    3,012        6,115          6,722
+     (State Operations)
+     9892 Supplemental Pension Payments (State Operations)                                                5              -          -
+      9900 Statewide General Administrative Expenditures (Pro Rata) (State Operations)                 82          170           174
+  Total Expenditures and Expenditure Adjustments                                                   $3,099       $6,285         $6,896
+  FUND BALANCE                                                                                     $5,736       $3,069          $191
+    Reserve for economic uncertainties                                                              5,736        3,069           191
+    3439 Pilot Boat Surcharge Account, Board of Pilot Commissioners' Special Fund S
+  BEGINNING BALANCE                                                                                $8,693      $14,831        $16,269
+    Prior Year Adjustments                                                                          1,235                -          -
+  Adjusted Beginning Balance                                                                       $9,928      $14,831        $16,269
+  REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+   Revenues:
+     4163000 Investment Income - Surplus Money Investments                                            438          438           438
+      4172500 Miscellaneous Revenue                                                                 6,849        6,000          6,000
+  Total Revenues, Transfers, and Other Adjustments                                                 $7,287       $6,438         $6,438
+  Total Resources                                                                                 $17,215      $21,269        $22,707
+  EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+     2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and Suisun
+                                                                                                    2,384        5,000          6,000
+     (State Operations)
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+
+=== PAGE 4 ===
+2026-27 STATE BUDGET — TRN 4                                                                                    TRANSPORTATION
+
+2670 Board of Pilot Commissioners for the Bays of San Francisco, San Pablo, and
+                             Suisun - Continued
+                                                                                                  2024-25*    2025-26*    2026-27*
+  Total Expenditures and Expenditure Adjustments                                                    $2,384      $5,000      $6,000
+  FUND BALANCE                                                                                     $14,831     $16,269     $16,707
+    Reserve for economic uncertainties                                                              14,831      16,269      16,707
+
+
+
+CHANGES IN AUTHORIZED POSITIONS
+
+                                                                 Positions                               Expenditures
+                                                   2024-25       2025-26       2026-27       2024-25*      2025-26*      2026-27*
+  Baseline Positions                                     5.0           5.0          5.0          $892          $892          $942
+  Salary and Other Adjustments                               -             -             -        -258          -251          -301
+  Totals, Adjustments                                        -             -             -       $-258         $-251         $-301
+  TOTALS, SALARIES AND WAGES                             5.0           5.0          5.0          $634          $641          $641
+
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.

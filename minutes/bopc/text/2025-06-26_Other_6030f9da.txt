@@ -1,0 +1,49 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2025/06/08C-04-2025-06-26-Johnston-Mar-April-Log-Comparison.pdf
+TITLE: 20-09 Johnston Mar-April Log Comparison (as presented at June 26, 2025, Board meeting)
+
+=== PAGE 1 ===
+     JOHNSTON SUBMITTED WORK LOG 3/13/25-4/09/25          JOHNSTON CORRECTED WORK LOG 3/13/25-4/09/25
+
+ DATE       CODE        TRIP         TRIP      TRIP    DATE      CODE          TRIP         TRIP   TRIP
+13-Mar       S                                        13-Mar      S
+14-Mar       S                                        14-Mar      S
+15-Mar       S                                        15-Mar      S
+16-Mar       S                                        16-Mar      S
+17-Mar       S                                        17-Mar      S
+18-Mar        T                                       18-Mar       T
+19-Mar        E                                       19-Mar       E
+20-Mar        F                                       20-Mar       F
+21-Mar        F                                       21-Mar       F
+22-Mar        F                                       22-Mar       F
+23-Mar        F                                       23-Mar       F
+24-Mar        F                                       24-Mar       F
+25-Mar        F                                       25-Mar       F
+26-Mar                  235           236             26-Mar                  235           236
+27-Mar                PHYSICAL                        27-Mar                PHYSICAL
+28-Mar                  237           238             28-Mar                  237           238
+29-Mar                  239                           29-Mar      D/O
+30-Mar                  240                           30-Mar                   239          240
+31-Mar                  241                           31-Mar                   241
+ 1-Apr       D/O                                       1-Apr      D/O
+ 2-Apr                   242                           2-Apr                   242
+ 3-Apr                   243                           3-Apr      D/O
+ 4-Apr                   244                           4-Apr                   243          244
+ 5-Apr       D/O                                       5-Apr      D/O
+ 6-Apr                   245                           6-Apr      D/O
+ 7-Apr                   246                           7-Apr                   245          246
+ 8-Apr                   247          248              8-Apr                   247          248
+ 9-Apr                   249          250              9-Apr                   249          250
+
+
+
+               SUBMITTED BREAKDOWN                                   CORRECTED BREAKDOWN
+               3/13/25-4/09/25: 28 DAYS                               3/13/25-4/09/25: 28 DAYS
+  EVAL:        1                                        EVAL:       1
+TESTING:       1                                      TESTING:      1
+ FAMILY:       6                                       FAMILY:      6
+ STUDY:        5                                       STUDY:       5
+   ILL:        0                                         ILL:       0
+   D/O:        2                                         D/O:       5
+  PHYS:        1                                        PHYS:       1
+ WORK:        12                                       WORK:        9
+ TOTAL:       28                                       TOTAL:      28

@@ -1,0 +1,819 @@
+SOURCE: https://bopc.ca.gov/wp-content/uploads/sites/41/2026/03/SFBP-BOPC-PV-Construction-Pre-Authorization-3-23-26-FINAL.pdf
+TITLE: SFBP BOPC PV Construction Pre Authorization
+
+=== PAGE 1 ===
+SFBP Station Boat No. 1
+    Preliminary Authorization Request
+
+  BOPC Joint PV Finance Committee | March 23, 2026
+
+=== PAGE 2 ===
+110’ Hybrid Pilot Station Vessel • EPA Tier 4 + DPF • 20-Year Service Life
+
+=== PAGE 3 ===
+               Agenda
+               Station Boat No. 1 — Preliminary Authorization
+
+
+
+       1     Vessel Design and Particulars
+
+       2     Shipyard and Contracting
+
+       3     Construction Schedule
+
+       4     Financing Structure
+
+       5     Legal Considerations
+
+       6     Project Management
+
+       7     Cost Summary
+
+       8     Preliminary Authorization Request
+
+San Francisco Bar Pilots • Agenda
+
+=== PAGE 4 ===
+               Vessel Characteristics
+               Principal Dimensions, Specifications & Key Features
+
+
+   LOA                                 110'
+   Beam                                28.1'
+   Draft                               9'
+   Full Load Displacement 257 LT
+   Lightship Weight                    205 LT
+   Structural Steel Weight 97 LT                                     Key Design Features
+                                                                     Extended Hull
+   Speed                               12 kts cruise, 15 kts max     104 to 110 ft to accommodate CARB mandated emissions equipment
+                                                                     Hybrid Propulsion
+   Accommodations                      4 crew, 8 pilots              Parallel hybrid with PTO/PTI motors for cleaner operation
+                                       Uninspected, unclassed, ABS   Energy Storage
+   Regulatory                          load line                     240 kWh lithium-ion ESS for pier-side and loiter power
+                                                                     Emission Controls
+                                                                     SCR + DPF on engines and generators
+
+San Francisco Bar Pilots • Vessel Characteristics
+
+=== PAGE 5 ===
+              General Arrangement
+              Outboard Profile
+
+
+
+
+                                           Outboard Profile — 110' LOA with extended hull with hybrid propulsion
+
+
+
+San Francisco Bar Pilots • General Arrangement
+
+=== PAGE 6 ===
+              General Arrangement
+              Main Deck Plan
+
+
+
+
+                           Main Deck Plan — Pilothouse, galley, lounge/mess, and back-deck work area with daughter boat stowage
+
+
+
+San Francisco Bar Pilots • General Arrangement
+
+=== PAGE 7 ===
+              General Arrangement
+              Below-Deck Plan
+
+
+
+
+                          Below-Deck Plan — Engine room, battery room with HVAC/fire suppression, forward berthing, and tank layout
+
+
+
+San Francisco Bar Pilots • General Arrangement
+
+=== PAGE 8 ===
+              General Arrangement
+              Inboard Profile
+
+
+
+
+                             Inboard Profile — Structural arrangement, watertight bulkheads, and machinery/equipment placement
+
+
+
+San Francisco Bar Pilots • General Arrangement
+
+=== PAGE 9 ===
+               Daughter Boat
+               Auxiliary Operations Vessel
+
+
+                                                               Key Functions
+                                                                 Man Overboard
+
+                                                                 Primary MOB rescue and recovery operations
+
+
+                                                                 Odd Vessels
+                                                                 Transfer pilots to/from vessels too small or
+                                                                 positioned for the 110-ft station boat
+
+
+                            Built by Safeboats International     Close-Quarters
+                                                                 Maneuvering in tight anchorages and alongside
+                                                                 difficult hull configurations
+
+
+
+
+San Francisco Bar Pilots • Daughter Boat
+
+=== PAGE 10 ===
+               Propulsion & Steering
+               Arrangement Overview
+
+
+
+
+             Main Engines &                                 Steering                        Control
+               Drivetrain                                   System                          Stations
+
+     Two main engines with close-                                                    Propulsion and steering
+                                                   Twin rudders provide precise
+     coupled gearboxes mated to                                                   controlled from four stations:
+                                                   steerage and maneuverability
+        straight shafts driving 5-                                                   one on each side of the
+                                                    in the demanding conditions
+     bladed propellers for optimal                                                pilothouse and one on either
+                                                         of San Francisco Bay.
+          thrust and efficiency.                                                      side of the back deck.
+
+
+
+San Francisco Bar Pilots • Propulsion & Steering
+
+=== PAGE 11 ===
+               Main Engines
+               EPA Tier 4 MAN 30-Liter Diesel Engines
+
+
+       Engine Configuration                                  Gearbox & Coupling
+
+   Two EPA Tier 4 MAN 30-liter diesel engines with         Close-coupled to 4:1 clutched reduction/trolling
+   integrated SCR + DPF emission controls                  gearboxes with rubber coupling for noise reduction
+
+
+
+
+       Drive System                                          Emission Controls
+
+   Straight shafts drive 5-bladed propellers for optimal   Compact passive Diesel Particulate Filters (DPF)
+   thrust and efficiency                                   installed in the engine room
+
+
+
+
+San Francisco Bar Pilots • Main Engines
+
+=== PAGE 12 ===
+               Main Engines
+               Engine and Drivetrain Configuration
+
+
+
+
+                            Main engine with close-coupled gearbox, PTO/PTI motor, and Lo-Rez shaft vibration isolation system
+
+
+
+San Francisco Bar Pilots • Main Engines
+
+=== PAGE 13 ===
+               Electrical System
+               Power Distribution Architecture
+
+
+
+       DC Bus                                     Main Switchboard                          AC Distribution
+
+
+                                               208 VAC 3-phase switchboard powers
+   Ship service gensets supply power                                                     Subsidiary AC power panels in the
+                                               hotel loads through bidirectional
+   directly to a ~750 VDC bus                                                            pilothouse, fan room, and galley
+                                               inverter
+
+
+
+
+       Bridge Batteries                           Engine Batteries                          Charging
+
+
+   12 VDC and 24 VDC battery banks
+                                               Two 24 VDC battery systems power vital    Each battery bank is continually charged
+   support vital electrical systems on the
+                                               engine controls, starters, and steering   from the AC bus for redundancy
+   bridge
+
+
+
+
+San Francisco Bar Pilots • Electrical System
+
+=== PAGE 14 ===
+               Gensets
+               Electrical Power Generation
+
+
+
+
+                        1                            2                                 3
+
+             Generator Sets                  DC Bus Integration             Emission Filtration
+
+     Two Northern Lights variable-
+                                          Generators supply power        Generator exhaust filtered by
+      speed 200 kW gensets using
+                                        through rectifiers directly to   Diesel Particulate Filters (DPF)
+      Danfoss permanent magnet
+                                        the main DC bus for efficient       to meet environmental
+     alternators for reliable power
+                                                distribution                     requirements
+              generation
+
+
+
+
+San Francisco Bar Pilots • Gensets
+
+=== PAGE 15 ===
+               Energy Storage System
+               Marine Lithium-Ion Battery Packs
+
+
+
+                                                   Marine lithium-ion battery packs installed as part of
+                                                   the electrical integrator’s scope
+
+
+                     240                           Supports hotel loads on the pier, meets power
+                                                   demands when a second genset comes online, and
+                  kWh Capacity                     powers propulsion during loiter operations
+
+
+                                                   Housed in a dedicated battery room with HVAC,
+                                                   firefighting, and gas detection systems
+
+
+
+San Francisco Bar Pilots • Energy Storage System
+
+=== PAGE 16 ===
+              Wheelhouse Design
+              Enhanced Situational Awareness & Navigational Safety
+
+Ergonomic bridge layout based on the configuration our captains already operate, with targeted
+improvements to increase safety and efficiency.
+
+                  Solid-State Radar                           Integrated Monitoring System
+
+                  Enhanced target detection and               Centralized display of propulsion,
+                  reliability for fog-prone San Francisco     auxiliary systems, tanks, CCTV, and
+                  Bay operations                              weather data
+
+
+
+                  FLIR Infrared Camera                        Man Overboard Detection
+                  Improved detection in low-light and         Rapid automated alerting and GPS
+                  reduced-visibility conditions;              tracking for improved MOB response
+                  supports search and MOB recovery            capability
+
+San Francisco Bar Pilots • Wheelhouse Design
+
+=== PAGE 17 ===
+              Onboard Improvements
+              Crew Safety, Comfort & Environmental Stewardship
+
+
+
+
+        Noise & Vibration                                   Hybrid                         HVAC &
+           Reduction                                      Propulsion                      Air Quality
+                                                   Cleaner, quieter propulsion
+   Pilothouse, lounge/mess, and                                                    Modern climate control with
+                                                    reducing emissions. Main
+   forward berthing designed to                                                    high fresh-air exchange rates
+                                                     engines secured during
+   ≤ 65 dB(A). Floating floors and                                                    and advanced filtration
+                                                  loitering with electric power.
+     isolation mounts. Acoustic                                                      throughout all crew and
+                                                     Extended maintenance
+       treatment throughout.                                                            operational spaces.
+                                                            intervals.
+
+
+San Francisco Bar Pilots • Onboard Improvements
+
+=== PAGE 18 ===
+Shipyard & Contracting
+
+=== PAGE 19 ===
+               Nichols Brothers Boat Builders
+               Located in Freeland, WA — Whidbey Island
+
+
+
+             60+ years of U.S. shipbuilding
+             experience
+
+
+             Tugs, workboats, and ferries
+
+
+
+             200+ vessels delivered
+                                                            Representative vessel rendering — Station Boat No. 1
+             Experience with California emissions
+             requirements
+
+
+San Francisco Bar Pilots • Nichols Brothers Boat Builders
+
+=== PAGE 20 ===
+               NBBB – Primary Construction Space
+               Shipyard Facility Overview
+
+
+
+
+                                            NBBB primary construction facility — covered fabrication building
+
+
+San Francisco Bar Pilots • NBBB – Primary Construction Space
+
+=== PAGE 21 ===
+a... NBBB Fabrication Space
+
+ps yy Steel Fabrication and Assembly
+
+Sa
+Hh
+i
+
+Way
+
+San Francisco Bar Pilots * NBBB Fabrication Space
+
+=== PAGE 22 ===
+              NBBB – WETA Ferry
+              Recent Construction Projects
+
+
+
+
+                                               WETA all-electric aluminum ferry under construction
+
+
+San Francisco Bar Pilots • NBBB – WETA Ferry
+
+=== PAGE 23 ===
+                 Construction Schedule
+                 Anticipated 18–22 Month Build Period
+
+
+
+
+     Contract &                Engineering &                              Fabrication &                            Outfitting    Delivery to
+     Financing                 Procurement                                Construction                              & Trials    San Francisco
+
+
+        ~2 mo                      ~4 mo                                      ~12 mo                                 ~3 mo
+
+
+
+       Q2 2026                    Q3 2026                                Q4 2026 – Q3 2027                          Q4 2027        Q1 2028
+
+
+
+
+                                 Contract Signing: June 2026   Construction Start: Sept 2026   Delivery: Q1 2028
+
+
+                                                      Total Build Period: 18–22 Months
+
+
+San Francisco Bar Pilots • Construction Schedule
+
+=== PAGE 24 ===
+Project Management
+
+=== PAGE 25 ===
+               Maritime Consulting Partners
+               Project Management Partner
+
+
+
+                                                          Extensive experience in marine engineering,
+                    MARITIME                              program development, and project management
+                   CONSULTING
+                    PARTNERS                              Engaged on PV Golden Gate project and WETA
+                                                          ferry projects
+
+             maritimeconsultingpartners.com               Well versed in CARB regulations
+                        Pacific Northwest
+
+
+
+                                                          Based in the Pacific Northwest
+
+
+
+
+San Francisco Bar Pilots • Maritime Consulting Partners
+
+=== PAGE 26 ===
+               Project Management Details
+               Scope of Services
+
+
+     1    Administration of the VCA, ensuring shipyard    5   Attendance at project kick-off, weekly,
+          compliance                                          quarterly, and design review meetings
+
+
+     2    Schedule review, oversight, and day-to-day      6   Witness all shipyard testing and quality
+          monitoring of progress and quality                  checkpoints; in-process inspections
+
+
+     3    Review of all payment requests and              7   Attendance at all Dock, Sea, and Acceptance
+          technical/pricing evaluation of change orders       Trials with deficiency documentation
+
+
+     4    Drawing and deliverable review for              8   Shipyard close-out: review of final
+          specification compliance                            deliverables (manuals, as-builts, reports)
+
+
+
+San Francisco Bar Pilots • Project Management Details
+
+=== PAGE 27 ===
+               Legal
+               Anticipated Legal Costs
+
+
+     1      Construction Agreement                                       2     Line of Credit
+
+
+   Negotiation and execution of Vessel Construction Agreement          Negotiation and execution of Vessel Construction Line of Credit
+   between SFBP B&P and NBBB                                           between SFBP B&P and Five Star Bank
+
+
+
+
+     3      Lender Fees                                                  4     Construction Monitoring
+
+
+   SFBP B&P responsible for legal fees incurred by Five Star Bank in   Monitoring of construction and delivery: confidentiality, risk of
+   loan initiation (standard lender practice)                          loss transfer, and warranty issues
+
+
+
+
+San Francisco Bar Pilots • Legal
+
+=== PAGE 28 ===
+               Cost & Contract Structure
+               Milestone-Based Disbursements
+
+
+
+
+                1                                      2                 3                      4
+
+           Define                                  Verify            Release                Steward
+
+      Clearly defined                       Milestone-based      Funds released only   Aligns financing with
+      milestones and                     disbursements tied to    when construction         responsible
+    approval processes                      verified progress    milestones are met    stewardship of funds
+
+
+
+
+San Francisco Bar Pilots • Cost & Contract Structure
+
+=== PAGE 29 ===
+               Financing Structure
+               Construction Line of Credit
+
+
+                                                 Tax implications of receiving revenue without
+                                                 depreciation offset — requires debt-first, accrual-
+                                                 match strategy
+
+
+                     LOC                         Milestone-based disbursements tied to verified
+                                                 progress
+
+                   Construction                  Funds released only when construction milestones
+                   Line of Credit                are met
+
+                                                 Aligns financing with responsible stewardship of
+                                                 funds
+
+
+San Francisco Bar Pilots • Financing Structure
+
+=== PAGE 30 ===
+               Five Star Bank
+               Line of Credit Partner
+
+
+    Bank Overview                               Proposed Terms
+    Founded                                     Rate
+    California-based business bank, est. 1999
+                                                Prime + 0% (currently 6.75%)
+    (NASDAQ: FSBC)
+    Bauer Financial                             Interest
+    Superior Rating — 5 Stars                   Only on funded balances
+    Findley Report                              Loan Fee
+    Super Premier Performer                     0.75%
+    IDC Rating                                  Good Faith Deposit
+    Superior                                    ~$33K (applied to closing costs)
+    SBA Status                                  3rd Party Costs
+    Preferred SBA lender                        TBD — parties work to minimize
+
+San Francisco Bar Pilots • Five Star Bank
+
+=== PAGE 31 ===
+               Milestone Payment Schedule - CONFIDENTIAL
+               Construction Progress-Based Disbursements (1 of 2)
+
+
+   #     Milestone Description                                      Est. Date       %            Amount
+
+   1      Contract Sign                                              6/1/2026      10%               $2,329,453
+
+   2      Receipt of Cut Part Information                           7/16/2026      5%                $1,164,727
+
+   3      Steel Delivery                                            9/15/2026      5%                $1,164,727
+
+   4      Steel Delivery 2                                          10/16/2026     5%                $1,164,727
+
+   5      Bow Module Structure 95%                                  12/8/2026      5%                $1,164,727
+
+   6      Engine Room Module 95%                                    12/22/2026     5%                $1,164,727
+
+   7      Engineering 95% Complete                                  12/29/2026     5%                $1,164,727
+
+   8      Superstructure Module Complete                            1/23/2027      5%                $1,164,727
+
+   9      Hull Modules Joined                                       2/13/2027      5%                $1,164,727
+
+  10      Pipe Spools 50% Complete                                  3/16/2027      5%                $1,164,727
+
+                                                                           Subtotal Milestones 1–10: $13,962,178
+
+
+San Francisco Bar Pilots • Milestone Payment Schedule
+
+=== PAGE 32 ===
+               Milestone Payment Schedule - CONFIDENTIAL
+               Construction Progress-Based Disbursements (2 of 2)
+
+
+   #     Milestone Description                                      Est. Date     %     Amount
+
+  11      Hull Painted                                              4/24/2027     5%       $1,164,727
+
+  12      Main Engines and Gears Received                           6/11/2027     5%       $1,164,727
+
+  13      Cooling, Fuel, Bilge & Air Installed                      7/12/2027     5%       $1,164,727
+
+  14      Engines, Shaft, Prop & Rudder                             7/31/2027     5%       $1,164,727
+
+  15      Danfoss Equipment Received                                8/13/2027     5%       $1,164,727
+
+  16      Pilothouse Outfitting 95%                                 9/27/2027     5%       $1,164,727
+
+  17      Stage 2 Testing Complete                                  11/27/2027    5%       $1,164,727
+
+  18      Delivery to San Francisco                                 1/10/2028     5%       $1,164,727
+
+  19      Acceptance Trials Complete                                2/19/2028     5%       $1,164,727
+
+          Total (All 19 Milestones)                                              100%    $23,294,531
+
+
+
+
+San Francisco Bar Pilots • Milestone Payment Schedule
+
+=== PAGE 33 ===
+               Cost & Contract Structure
+               NBBB Contract Overview
+
+
+
+
+          Fixed-Price                          Performance                   Change-Order                          Quality
+           Contract                                Bond                        Process                             Control
+
+
+
+  Fixed-price construction contract      Performance bond included to    Formal change-order process     Formal quality control processes
+    (~$24M) with clearly defined         protect SFBP B&P investment    ensures transparency and cost    with documented inspections at
+      scope and specifications              throughout construction       control on all modifications           every milestone
+
+
+
+
+San Francisco Bar Pilots • Cost & Contract Structure
+
+=== PAGE 34 ===
+                Milestone Payment Schedule + Financing
+                Construction Progress-Based Disbursements (1 of 2)                      CONFIDENTIAL
+   #    Milestone Description                            Est. Date    %     Amount        Period Interest           Acc. Interest
+
+   1    Contract Sign                                     6/1/2026   10%   $2,329,453                 $0                      $0
+
+   2    Receipt of Cut Part Information                  7/16/2026   5%    $1,164,727            $19,655                 $19,655
+
+   3    Steel Delivery                                   9/15/2026   5%    $1,164,727            $38,654                 $58,309
+
+   4    Steel Delivery 2                                10/16/2026   5%    $1,164,727            $27,080                 $85,389
+
+   5    Bow Module Structure 95%                         12/8/2026   5%    $1,164,727            $56,780                $142,169
+
+   6    Engine Room Module 95%                          12/22/2026   5%    $1,164,727            $18,344                $160,514
+
+   7    Engineering 95% Complete                        12/29/2026   5%    $1,164,727            $10,701                $171,215
+
+   8    Superstructure Module Complete                   1/23/2027   5%    $1,164,727            $41,930                $213,145
+
+   9    Hull Modules Joined                              2/13/2027   5%    $1,164,727            $39,310                $252,454
+
+  10    Pipe Spools 50% Complete                         3/16/2027   5%    $1,164,727            $72,067                $324,522
+
+
+
+                                                                                           Subtotal Milestones 1–10: $13,962,178
+
+
+San Francisco Bar Pilots • Milestone Payment Schedule
+
+=== PAGE 35 ===
+                Milestone Payment Schedule + Financing
+                Construction Progress-Based Disbursements (2 of 2)                        CONFIDENTIAL
+
+   #    Milestone Description                            Est. Date     %      Amount        Period Interest            Acc. Interest
+
+  11    Hull Painted                                     4/24/2027    5%     $1,164,727            $91,285                 $415,807
+
+  12    Main Engines and Gears Received                  6/11/2027    5%     $1,164,727           $123,170                 $538,977
+
+  13    Cooling, Fuel, Bilge & Air Installed             7/12/2027    5%     $1,164,727            $88,010                 $626,987
+
+  14    Engines, Shaft, Prop & Rudder                    7/31/2027    5%     $1,164,727            $58,091                 $685,078
+
+  15    Danfoss Equipment Received                       8/13/2027    5%     $1,164,727            $42,585                 $727,663
+
+  16    Pilothouse Outfitting 95%                        9/27/2027    5%     $1,164,727           $153,744                 $881,407
+
+  17    Stage 2 Testing Complete                        11/27/2027    5%     $1,164,727           $222,754               $1,104,161
+
+  18    Delivery to San Francisco                        1/10/2028    5%     $1,164,727           $169,031               $1,273,192
+
+  19    Acceptance Trials Complete                       2/19/2028    5%     $1,164,727           $161,824               $1,435,016
+
+        Total (All 19 Milestones)                                    100%   $23,294,531                                 $24,729,547
+
+
+
+                                                                                               Total All 19 Milestones: $24,729,547
+
+
+San Francisco Bar Pilots • Milestone Payment Schedule
+
+=== PAGE 36 ===
+               Construction Cost Breakdown
+               Price Breakdown by WBS Category           CONFIDENTIAL
+
+  Category                                                               Price
+
+  General Design and Construction Requirements                      $4,302,922
+
+  Delivery to San Francisco and Acceptance Trials                       $235,833
+
+  Structure                                                         $1,913,941
+
+  Propulsion Plant                                                  $3,096,046
+
+  Electrical                                                        $3,969,282
+
+  Communications, Navigation, and Ship Control                      $1,229,388
+
+  Machinery                                                         $4,577,106
+
+  Outfitting                                                        $3,280,013
+
+  Total                                                             $23,294,531
+
+
+
+San Francisco Bar Pilots • Construction Cost Breakdown
+
+=== PAGE 37 ===
+               Supplementary Costs
+               Additional Project Expenses
+
+
+       Project Management                           Pre-Contract Engineering                 SFBP Oversight
+
+
+   MCP & ad hoc engineering and                  Additional design phase                  Travel and lodging for pilot
+   onsite technical consultant                   engineering for 30L MAN                  staff during construction
+   services                                      engines                                  oversight
+
+
+                                                    Owner-Supplied
+       Legal & Finance                                                                       Fuel
+                                                    Equipment
+   Attorney fees for contract                                                             Fuel costs for sea trials,
+                                                 Miscellaneous equipment provided
+   negotiation, loan initiation,                 directly by SFBP for vessel outfitting
+                                                                                          delivery transit, and
+   and monitoring                                                                         commissioning operations
+
+
+
+
+San Francisco Bar Pilots • Supplementary Costs
+
+=== PAGE 38 ===
+               Total Estimated Construction Costs
+               Station Boat No. 1 — Cost Summary
+
+
+  Item                                                          Estimated Cost
+  Shipyard base contract                                           $23,294,531
+
+  Engine change (est. adjustment)                                     $250,000
+
+  Change order allowance (2%)                                         $466,000
+
+  Daughter boat contract (Safeboats)                                  $256,000
+
+  Miscellaneous owner-supplied items                                   $50,000
+
+  Fuel                                                                 $45,000
+
+  Construction management (MCP)                                       $750,000
+
+  Ad hoc engineering support                                          $250,000
+
+  Pilot and staff travel/expenses                                     $150,000
+
+  Legal                                                                $50,000
+
+  Interest and bank fees                                            $1,500,000
+
+   Total Construction Cost                                       $27,061,531
+
+
+San Francisco Bar Pilots • Total Estimated Construction Costs
+
+=== PAGE 39 ===
+Preliminary Authorization Request
+         BOPC Joint PV Finance Committee | Construction Phase
+
+
+    Project Approval
+1   Approval of the proposed Station Boat No. 1 project as presented
+
+
+
+    Contracting Authorization
+2   Authorization to proceed with shipyard contracting and financing
+
+
+
+    Cost Authorization
+3   Approval of total estimated construction costs of $27.1M
+
+
+      Note: Design and engineering subject to change. Costs and scheduling are best estimates.
+
+=== PAGE 40 ===
+            Station Boat No. 1 — Ready to Proceed
+
+ $27.1M                        110’                        20 Yr              Q1 2028
+Total Estimated Cost       LOA Hybrid Vessel           Planned Service Life   Estimated Delivery
+
+
+
+
+                       San Francisco Bar Pilots • New Construction Program
