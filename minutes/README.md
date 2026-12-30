@@ -24,3 +24,13 @@ Each folder has an `index.csv` that lists every document and links to the origin
 - **No**: nothing stands out at the sensors we have. That does not prove the minutes wrong.
 
 Currents are NOAA predictions. The list covers what the search found, so it can miss events.
+
+### The files behind the comparison
+
+| File | What it is |
+|---|---|
+| `hsc/events-list.csv` | The events, with the causes the minutes name. Add new events here. |
+| `hsc/events.csv` | The result, which the site shows. Do not edit it by hand. |
+| `hsc/worst-wind-days.csv` | The 30 windiest days since 2012, and whether the minutes mention them. |
+
+When `events-list.csv` changes, GitHub runs `tools/compare.py`, which looks up the sensors and writes `events.csv`. It stops if a quote is not on the page it names. New minutes arrive every week by themselves, but someone has to read them and add their events to the list.

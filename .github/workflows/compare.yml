@@ -1,0 +1,33 @@
+name: Compare events with sensors
+on:
+  push:
+    branches: [main]
+    paths: ['minutes/hsc/events-list.csv', 'tools/compare.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: weekly
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3
+      - name: Compare
+        run: python tools/compare.py
+      - name: Save and update the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Event comparison"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add minutes/hsc/events.csv
+          git diff --cached --quiet && echo "Nothing changed" && exit 0
+          git commit -m "Compare events with sensors"
+          git pull -q --rebase
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
