@@ -1,0 +1,33 @@
+name: Road and bridge events
+on:
+  schedule:
+    - cron: '53 13 * * 1'   # Mondays, 13:53 UTC (5:53 AM Pacific standard time)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency: traffic
+jobs:
+  traffic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3
+      - name: Get events from 511 SF Bay
+        id: get
+        env:
+          TOKEN_511: ${{ secrets.TOKEN_511 }}
+        run: |
+          git config user.name "Road and bridge events"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u tools/traffic.py
+      - name: Update the site, and carry on if the first download is not finished
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          if [ "${{ steps.get.outputs.more }}" = "true" ]; then gh workflow run traffic.yml --ref main; fi
