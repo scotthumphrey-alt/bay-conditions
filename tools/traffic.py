@@ -75,8 +75,10 @@ def save(msg):
             else:raise SystemExit('could not push')
 def clock(have):
     """The first day whose times are true UTC, for the web page"""
-    u=[d for d,(a,b) in sorted(state['clock'].items()) if b>a];l=[d for d,(a,b) in sorted(state['clock'].items()) if a>b]
-    with open(f'{BASE}/index.json','w') as f:json.dump({'months':have,'lastLocal':l[-1] if l else '','firstUTC':u[0] if u else '','from':min(state['clock'],default=''),'to':max(state['clock'],default=''),'done':state['done']},f)
+    # a few stray records are dated years before the archive really starts, so count from the first day with regular entries
+    C=sorted(d for d in state['clock'] if d>='2022-12-31');l=[d for d in C if d<'2024-06' and state['clock'][d][0]>=state['clock'][d][1] and sum(state['clock'][d])]
+    last=l[-1] if l else '';u=[d for d in C if d>last and state['clock'][d][1]]
+    with open(f'{BASE}/index.json','w') as f:json.dump({'months':have,'lastLocal':last,'firstUTC':u[0] if u else '','from':C[0] if C else '','to':C[-1] if C else '','done':state['done']},f)
 # 1. the newest events, back to ten days before the last run
 if state['newest']:
     lim=(P(state['newest'])-D.timedelta(days=10)).strftime('%Y-%m-%dT%H:%M');off=0;top=state['newest']
