@@ -5,6 +5,7 @@ Kept events go to data/traffic/YYYY-MM.json as [id, start, end, source, kinds, t
 import collections, datetime as D, glob, json, os, re, subprocess, sys, time
 from zoneinfo import ZoneInfo
 import requests
+import traffic_days
 KEY=os.environ['TOKEN_511'].strip();BASE='data/traffic';PACE=float(os.environ.get('PACE','61'));STOP=time.time()+60*float(os.environ.get('MINUTES','320'))
 PT=ZoneInfo('America/Los_Angeles');UTC=D.timezone.utc
 BR=[('Golden Gate Bridge',r'Golden Gate Bridge'),('Bay Bridge',r'\bBay Bridge'),('Richmond–San Rafael Bridge',r'Richmond[ -]+San Rafael Bridge'),('San Mateo Bridge',r'San Mateo Bridge|Hayward Bridge'),('Dumbarton Bridge',r'Dumbarton Bridge'),('Carquinez Bridge',r'Carquinez Bridge|Zampa'),('Benicia–Martinez Bridge',r'Benicia(?:[ -]+Martinez)? Bridge'),('Antioch Bridge',r'Antioch Bridge')]
@@ -63,7 +64,7 @@ def save(msg):
     for m,r in files.items():
         with open(f'{BASE}/{m}.json','w') as f:f.write('[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in sorted(r.values(),key=lambda x:(x[1],x[0])))+'\n]\n')
     with open(f'{BASE}/state.json','w') as f:json.dump(state,f,separators=(',',':'),sort_keys=True)
-    have=sorted(os.path.basename(p)[:7] for p in glob.glob(f'{BASE}/20*.json'));clock(have)
+    have=sorted(os.path.basename(p)[:7] for p in glob.glob(f'{BASE}/20*.json'));clock(have);traffic_days.main()
     if os.environ.get('GITHUB_ACTIONS'):
         g=lambda *a:subprocess.run(['git',*a],check=True)
         g('add',BASE)
