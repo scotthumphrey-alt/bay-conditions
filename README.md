@@ -14,6 +14,8 @@ A phone-friendly web page that searches NOAA wind, wave, tide and current record
 - `minutes.html` searches that text and lists incidents. `minutes/index` is its search index, made by `tools/index.py`. The weekly job indexes only new files.
 - `dates.html` looks up a month or a date. It uses `data/days.json` (the extremes of each day, from `tools/days.py`) and `minutes/hsc/cases.json` (dated Coast Guard cases, from `tools/cases.py`). The weekly jobs update both.
 - `tools/compare.py` compares events from the minutes with the sensors. `.github/workflows/compare.yml` runs it when the event list changes.
+- `minutes/hsc/events-read.csv` lists the months of minutes already read for events. A weekly Claude task reads any new month, adds its events to `events-list.csv`, and adds the month here. It runs outside GitHub.
+- `tools/traffic.py` saves bridge and weather-related road events from 511 SF Bay in `data/traffic`. `.github/workflows/traffic.yml` runs it every Monday, with the key in the `TOKEN_511` secret.
 - No database or server program is needed.
 
 Data: NOAA Tides and Currents, NOAA National Data Buoy Center, NOAA National Centers for Environmental Information (tsunami database), NOAA S-102 bathymetry, U.S. Census Bureau shorelines. Currents are NOAA predictions. Some 1964 tsunami figures are estimates, and the page marks them.
