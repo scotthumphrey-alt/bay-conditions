@@ -48,7 +48,7 @@ def utcday(d):
             except (requests.RequestException,zipfile.BadZipFile,zstandard.ZstdError,OSError) as e:print(d,type(e).__name__,flush=True);time.sleep(20*(k+1))
         if ok:break
     _c[d]=(P,I) if ok else None
-    for k in sorted(_c)[:-3]:del _c[k]
+    for k in list(_c)[:-3]:del _c[k]   # keep the three loaded last
     return _c[d]
 FT=111200.0;KX=math.cos(math.radians(37.85))
 dist=lambda a,b:math.hypot((a[1]-b[1])*FT,(a[2]-b[2])*FT*KX)
@@ -104,10 +104,12 @@ def main():
                     try:subprocess.run(['git','pull','-q','--rebase'],check=True);subprocess.run(['git','push','-q'],check=True);break
                     except subprocess.CalledProcessError:time.sleep(15)
                 else:raise SystemExit('could not push')
-    n=0;left=len(todo)
+    n=bad=0;left=len(todo)
     for d in todo:
         if time.time()>STOP:break
-        r=build(d,need[d]);left-=1
+        left-=1
+        try:r=build(d,need[d])
+        except Exception as e:print(d,'skipped:',type(e).__name__,e,flush=True);bad+=1;continue   # the next monthly run tries again
         if r is None:
             if d not in ix['none']:ix['none'].append(d);ix['none'].sort()
         else:
@@ -116,6 +118,7 @@ def main():
         n+=1
         if n%30==0:save()
     save()
+    if bad>20 and bad>n:raise SystemExit('most dates failed')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write(f"more={'true' if left>0 else 'false'}\n")
 if __name__=='__main__':main()
