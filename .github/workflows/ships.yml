@@ -1,0 +1,31 @@
+name: Ship positions
+on:
+  schedule:
+    - cron: '37 20 3 * *'   # monthly; Marine Cadastre adds data every few months
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency: ships
+jobs:
+  ships:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3 zstandard==0.23.0
+      - name: Get ship positions from Marine Cadastre
+        id: get
+        run: |
+          git config user.name "Ship positions"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u tools/ships.py
+      - name: Update the site, and carry on if dates are left
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          if [ "${{ steps.get.outputs.more }}" = "true" ]; then gh workflow run ships.yml --ref main; fi
