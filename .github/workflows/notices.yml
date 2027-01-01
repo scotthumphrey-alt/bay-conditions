@@ -17,6 +17,7 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install requests==2.32.3
       - run: python tools/notices.py
+      - run: python tools/aids.py
       - name: Save and update the site
         env:
           GH_TOKEN: ${{ github.token }}
