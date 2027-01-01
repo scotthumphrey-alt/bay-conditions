@@ -17,6 +17,7 @@ A phone-friendly web page that searches NOAA wind, wave, tide and current record
 - `minutes/hsc/events-read.csv` lists the months of minutes already read for events. A weekly Claude task reads any new month, adds its events to `events-list.csv`, and adds the month here. It runs outside GitHub.
 - `tools/traffic.py` saves bridge and weather-related road events from 511 SF Bay in `data/traffic`. `.github/workflows/traffic.yml` runs it every Monday, with the key in the `TOKEN_511` secret.
 - `tools/notices.py` saves the Coast Guard's live notices for the Bay, the Delta and the nearby coast every day (`.github/workflows/notices.yml`). `data/notices/history.json` holds what `tools/aids.py` read from the weekly Local Notices to Mariners, 2011 to 2026. `tools/aids.py` joins the two for `dates.html`, `index.html` and `aids.html`.
+- `ships.js` is the ship viewer. `tools/ships.py` gets the positions from Marine Cadastre AIS for the hours in `data/ships/wanted.json`, from 2015 on, and saves one file a date, without names or identifiers (`.github/workflows/ships.yml`, monthly).
 - No database or server program is needed.
 
 Data: NOAA Tides and Currents, NOAA National Data Buoy Center, NOAA National Centers for Environmental Information (tsunami database), NOAA S-102 bathymetry, U.S. Census Bureau shorelines. Currents are NOAA predictions. Some 1964 tsunami figures are estimates, and the page marks them.
