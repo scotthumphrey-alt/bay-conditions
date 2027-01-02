@@ -19,3 +19,5 @@ jobs:
           git config user.name "Ferry alerts"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -u tools/alerts.py
+          python tools/ferry_days.py
+          python -c "import sys; sys.path.insert(0,'tools'); from ferry_times_save import save; save('Update the daily ferry record')"

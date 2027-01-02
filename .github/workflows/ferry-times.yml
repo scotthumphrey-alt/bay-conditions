@@ -22,8 +22,13 @@ jobs:
         run: |
           git config user.name "Ferry times"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -u tools/ferry_times.py
+          python -u tools/ferry_times.py || echo "bad=1" >> "$GITHUB_ENV"
+          python tools/ferry_days.py
+          python -c "import sys; sys.path.insert(0,'tools'); from ferry_times_save import save; save('Update the daily ferry record')"
       - name: Update the site
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Say so if a month could not be read
+        if: env.bad == '1'
+        run: exit 1

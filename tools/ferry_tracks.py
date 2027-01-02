@@ -22,9 +22,11 @@ def docks(pos):
     return V,C
 def local(d,a,b):
     z=D.datetime(d.year,d.month,d.day,tzinfo=PT).timestamp()/60;V=collections.defaultdict(list);S=collections.Counter()
+    # clock time, so the two days a year when the clocks change come out right
+    off=lambda t:D.datetime.fromtimestamp(t*60,PT).utcoffset().total_seconds()/60;z0=off(z);wall=lambda t:round(t-z+off(t)-z0)
     for v,c in(a,b):
-        for m,x in v.items():V[m]+=[(round(t-z),p) for t,p in x]
-        for k,n in c.items():S[round(k*10-z)]+=n
+        for m,x in v.items():V[m]+=[(wall(t),p) for t,p in x]
+        for k,n in c.items():S[wall(k*10)]+=n
     o=dict(gg=[],al=[],holes=[])
     for m,x in V.items():
         c=[]
