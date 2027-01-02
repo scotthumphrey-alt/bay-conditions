@@ -1,0 +1,153 @@
+[
+{
+"seen": "2027-01-01",
+"timetable": {
+"calendar": [
+{
+"service_id": "day",
+"monday": "1",
+"tuesday": "1",
+"wednesday": "1",
+"thursday": "1",
+"friday": "1",
+"saturday": "1",
+"sunday": "1",
+"start_date": "20261120",
+"end_date": "20270313"
+},
+{
+"service_id": "night",
+"monday": "0",
+"tuesday": "1",
+"wednesday": "1",
+"thursday": "1",
+"friday": "1",
+"saturday": "1",
+"sunday": "0",
+"start_date": "20261120",
+"end_date": "20270313"
+},
+{
+"service_id": "nightpeak",
+"monday": "0",
+"tuesday": "1",
+"wednesday": "1",
+"thursday": "1",
+"friday": "1",
+"saturday": "1",
+"sunday": "0",
+"start_date": "20261124",
+"end_date": "20261128"
+}
+],
+"dates": [
+{
+"service_id": "nightpeak",
+"date": "20261217",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261218",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261219",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261222",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261223",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261226",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261229",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20261230",
+"exception_type": "1"
+},
+{
+"service_id": "nightpeak",
+"date": "20270102",
+"exception_type": "1"
+},
+{
+"service_id": "night",
+"date": "20261224",
+"exception_type": "2"
+},
+{
+"service_id": "night",
+"date": "20261231",
+"exception_type": "2"
+}
+],
+"departures": {
+"day": {
+"Alcatraz Island": [
+"08:40",
+"09:20",
+"09:40",
+"10:10",
+"10:35",
+"11:00",
+"11:30",
+"12:00",
+"12:30",
+"13:05",
+"13:35"
+],
+"Pier 33": [
+"09:40",
+"09:55",
+"10:30",
+"11:00",
+"11:25",
+"11:55",
+"12:25",
+"12:55",
+"13:30",
+"14:00",
+"14:40",
+"15:05",
+"15:45",
+"16:25",
+"18:25",
+"19:25"
+]
+},
+"night": {
+"Alcatraz Island": [
+"15:50"
+],
+"Pier 33": [
+"16:45"
+]
+},
+"nightpeak": {
+"Alcatraz Island": [
+"16:45"
+],
+"Pier 33": [
+"18:45"
+]
+}
+}
+}
+}
+]

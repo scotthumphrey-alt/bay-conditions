@@ -1,0 +1,29 @@
+name: Ferry times
+on:
+  schedule:
+    - cron: '17 12 3,10 * *'   # twice early each month, for the month before
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: ferry-times
+jobs:
+  times:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests==2.32.3
+      - name: Get schedules and actual times from 511 SF Bay
+        env:
+          TOKEN_511: ${{ secrets.TOKEN_511 }}
+        run: |
+          git config user.name "Ferry times"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u tools/ferry_times.py
+      - name: Update the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
