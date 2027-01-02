@@ -3,7 +3,7 @@ Writes data/ferries/times/YYYY-MM.json. Times are minutes after midnight, local:
   sb {date: [[route, from, to, scheduled departure, scheduled arrival, departure, arrival, 1 if the boat was tracked], ...]}   no arrival = null
   ps, ds  SF Bay Ferry schedules, and which one each date used: [[route, from, to, departure, arrival], ...]
   pg, dg  the same for Golden Gate Ferry, one line a leg
-Schedules start January 2020. 511 left the trip tables out of some 2022 months (marked with a note); those have actual times but no full schedule. Key: TOKEN_511 (GitHub secret). Never print it."""
+Schedules start January 2020; actual times start November 4, 2022 (the 511 files from January 2022 on exist, but hold no ferry arrivals until then). 511 left the trip tables out of some 2022 months (marked with a note); those have actual times but no full schedule. Key: TOKEN_511 (GitHub secret). Never print it."""
 import collections, csv, datetime as D, io, json, os, subprocess, sys, time, zipfile
 import requests
 sys.path.insert(0,os.path.dirname(__file__))
